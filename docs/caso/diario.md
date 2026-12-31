@@ -132,3 +132,7 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 ## Mudança de destino do caso (23:27)
 - O Ruiz avisou que ainda não sabe como o caso entra na revista e que a intenção é entregá-lo como bônus do livro sobre agentes e engenharia de software.
   O registro continua igual. A constituição ainda cita a revista; o texto será ajustado quando o formato estiver decidido.
+
+## Aprovação da etapa 4 (2026-12-31, 23:31)
+- O Ruiz aprovou o plano técnico e os dois ajustes na especificação, sem pedir mudanças.
+- O repositório continua público, por decisão do Ruiz, para servir de divulgação.
