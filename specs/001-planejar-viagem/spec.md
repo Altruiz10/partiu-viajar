@@ -155,7 +155,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **FR-003**: O app DEVE mostrar um lugar por vez, só da cidade escolhida e região, que combine com ao menos um interesse, caiba no orçamento e ainda não tenha voto.
 - **FR-004**: A pessoa DEVE poder votar por gesto, por botão e por teclado.
 - **FR-005**: Desfazer DEVE restaurar exatamente a situação anterior ao último voto.
-- **FR-006**: Cada lugar DEVE ter nome, ao menos uma foto e localização. Lugar extinto ou sem interesse turístico NÃO DEVE aparecer.
+- **FR-006**: Cada lugar DEVE ter nome, ao menos uma foto e localização. Lugar extinto ou sem interesse turístico NÃO DEVE aparecer. Exceção: 10 lugares do catálogo próprio não têm foto livre e aparecem com um cartão ilustrado, marcado como "sem foto".
 - **FR-007**: Nenhum tipo de lugar DEVE ocupar mais de um quarto do baralho quando houver outros tipos disponíveis.
 - **FR-008**: Lugar sem preço conhecido DEVE passar em qualquer orçamento e aparecer como "Preço não informado".
 - **FR-009**: Rio de Janeiro, São Paulo, Paris e Nova York DEVEM aparecer como atalhos na tela inicial e ter lugares com dicas próprias. Esses lugares, dicas e fotos, com seus créditos, são reaproveitados da primeira versão, por decisão do Ruiz.
@@ -206,6 +206,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **FR-036**: O app DEVE avisar, na tela inicial, que pode ser instalado, quando o aparelho permitir. "Agora não" DEVE esconder o aviso por 7 dias.
 - **FR-037**: Onde o navegador não oferecer a instalação direta no celular, o app DEVE mostrar o passo a passo.
 - **FR-038**: Depois da primeira visita, o app DEVE abrir sem internet, com as viagens salvas.
+- **FR-046**: Quem usa o app no Safari sem instalar DEVE ser avisado de que o navegador pode apagar as viagens depois de 7 dias sem uso, e de que instalar evita isso. O aviso DEVE dizer também que o app instalado não mostra as viagens criadas antes no Safari.
 
 **Privacidade, acesso e créditos**
 
