@@ -41,8 +41,10 @@ git push -u origin main
 - Lido do repositório da primeira versão: README, AGENTS, PRD, regras, arquitetura, especificação de testes, os textos em português,
   o guia do Brasil, a lista das 4 cidades com catálogo próprio e a descrição dos 4 pull requests. O código das regras, das telas e
   dos testes não foi lido.
-- **Tropeço 3:** o Ruiz pediu também a leitura da conversa do projeto "App de Viagem". O agente não conseguiu: a ferramenta não dá
-  acesso a conversas de outro projeto. O que se sabe das decisões de lá vem dos documentos acima.
+- **Tropeço 3:** o Ruiz pediu também a leitura da conversa do projeto "App de Viagem". O agente que escreve os documentos não tem acesso a
+  outro projeto. O agente coordenador leu a conversa, menos um trecho final, e mandou um resumo com as falas do Ruiz. O resumo chegou depois
+  da primeira redação da constituição e mudou um ponto: a dica de tomada e voltagem não precisa citar norma elétrica.
+- As 21 imagens de referência daquele projeto ainda não foram abertas.
 
 ## Etapa 1: constituição (16:31)
 ```text
@@ -62,3 +64,11 @@ git push -u origin main
   aparelho, três idiomas, uso sem internet e mesmo roteiro para a mesma entrada.
 - Novo em relação à primeira versão: aprovação a cada etapa, acessibilidade WCAG 2.2 AA, largura mínima de 360 px e o princípio do registro do caso.
 - **Situação:** aguarda a revisão do Ruiz. A data de ratificação fica pendente até lá.
+
+## Spec Kit em modo global (16:31)
+```bash
+uv tool install specify-cli --from "git+https://github.com/github/spec-kit.git@v1.5.1"
+specify version   # 1.5.1, chamado de fora da pasta do projeto
+```
+- A pedido do Ruiz, o `specify` foi instalado como ferramenta da máquina em que o agente trabalha agora. A instalação da etapa 0 tinha sido em outra.
+- Essa máquina é temporária. Em uma máquina nova, o comando precisa ser repetido. Os comandos `/speckit-...` não dependem disso: estão no repositório.

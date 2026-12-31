@@ -85,9 +85,8 @@ motivo escrito no plano.
   relação a ela DEVE ser uma decisão visível na especificação.
 - **Marca própria**: o app pode seguir padrões conhecidos de aplicativos de deslizar, mas NÃO DEVE usar
   marca, textos ou imagens de terceiros sem licença.
-- **Conteúdo elétrico**: orientação sobre tomada, voltagem ou instalação elétrica DEVE ser conferida na
-  norma ABNT aplicável e só é publicada depois da revisão do Ruiz. Exceção a isso DEVE ser decidida
-  pelo Ruiz e registrada na especificação.
+- **Conteúdo elétrico**: a dica de tomada e voltagem para o turista não cita norma técnica, por decisão
+  do Ruiz. Ela DEVE ter fonte e data de conferência e só é publicada depois da revisão dele.
 
 ## Fluxo de trabalho e revisão
 
