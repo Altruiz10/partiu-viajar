@@ -31,3 +31,34 @@ cd partiu-viajar
 git remote set-url origin https://github.com/Altruiz10/partiu-viajar.git   # depois que o repositório existir
 git push -u origin main
 ```
+
+## Retomada: repositório no GitHub (2026-12-31, 16:29)
+- O Ruiz criou o repositório, que é público, e o histórico foi enviado para lá.
+- **Tropeço 2:** o repositório estava vazio, e o GitHub adotou como padrão o primeiro ramo recebido, um ramo de trabalho, não o
+  `main`. O `main` foi criado depois, no mesmo ponto. A troca do ramo padrão ficou para o Ruiz, porque o agente não tem essa permissão.
+
+## Leitura da primeira versão (16:30)
+- Lido do repositório da primeira versão: README, AGENTS, PRD, regras, arquitetura, especificação de testes, os textos em português,
+  o guia do Brasil, a lista das 4 cidades com catálogo próprio e a descrição dos 4 pull requests. O código das regras, das telas e
+  dos testes não foi lido.
+- **Tropeço 3:** o Ruiz pediu também a leitura da conversa do projeto "App de Viagem". O agente não conseguiu: a ferramenta não dá
+  acesso a conversas de outro projeto. O que se sabe das decisões de lá vem dos documentos acima.
+
+## Etapa 1: constituição (16:31)
+```text
+/speckit-constitution
+```
+- O agente seguiu o roteiro do arquivo `.claude/skills/speckit-constitution/SKILL.md` passo a passo, em vez de digitar o comando, porque
+  a sessão foi aberta fora da pasta do projeto e o comando não estava na lista dela.
+- Comando que o roteiro manda rodar:
+```bash
+.specify/scripts/bash/resolve-template.sh constitution-template --json
+```
+- Entrada: o pedido do Ruiz e os documentos da primeira versão. O Ruiz não ditou os princípios; o agente os propôs.
+- Gerado: `.specify/memory/constitution.md`, versão 1.0.0, com 7 princípios. Os títulos `Core Principles` e `Governance` ficaram em inglês
+  porque o Spec Kit manda manter os títulos do modelo.
+- O relatório que o Spec Kit pede para apagar antes do commit foi guardado em `docs/caso/etapa-1-relatorio.md`.
+- Reaproveitado da primeira versão, como ideia e com outra redação: não perder lugar curtido, não inventar dado, crédito das fotos, dados só no
+  aparelho, três idiomas, uso sem internet e mesmo roteiro para a mesma entrada.
+- Novo em relação à primeira versão: aprovação a cada etapa, acessibilidade WCAG 2.2 AA, largura mínima de 360 px e o princípio do registro do caso.
+- **Situação:** aguarda a revisão do Ruiz. A data de ratificação fica pendente até lá.
