@@ -18,3 +18,16 @@ specify init partiu-viajar --integration claude --script sh
 - **Tropeço 1:** o agente não tem permissão para criar repositórios na conta do Ruiz (erro 403 do GitHub). O trabalho começou
   em um Git local, e o repositório ficou para o Ruiz criar.
 - `specify init` não iniciou o Git. Foi preciso rodar `git init`.
+
+## Pausa (2026-12-31, 16:15)
+- O Ruiz decidiu levar esta construção para um projeto separado. O trabalho parou aqui de propósito.
+- Feito: instalação do Spec Kit. **Nenhuma etapa do fluxo foi executada ainda**: a constituição continua em branco.
+- Próximo passo: `/speckit-constitution`, depois `/speckit-specify`.
+
+## Como retomar
+```bash
+git clone partiu-viajar.bundle partiu-viajar
+cd partiu-viajar
+git remote set-url origin https://github.com/Altruiz10/partiu-viajar.git   # depois que o repositório existir
+git push -u origin main
+```
