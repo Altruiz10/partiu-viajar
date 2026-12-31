@@ -133,6 +133,8 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **Lugar sem texto no idioma escolhido**: aparece o nome original e uma descrição curta pelo tipo.
 - **Troca de idioma sem internet**: os lugares ficam no idioma anterior, com aviso, até a próxima abertura com rede.
 - **Foto que não carrega**: o cartão continua utilizável, com nome e descrição.
+- **Mudar interesses ou orçamento depois de votar**: os matches já dados continuam valendo, mesmo que não combinem mais com o filtro.
+- **Gerar o roteiro de novo depois de ajustes manuais**: o app avisa que os ajustes serão refeitos e só continua com a confirmação da pessoa.
 - **País sem estados na lista**: a escolha vai direto do país para a cidade.
 - **Viagem que atravessa mês, ano ou horário de verão**: os dias continuam seguidos e corretos.
 
@@ -245,6 +247,8 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **Lugares** vêm de fonte pública e gratuita. Restaurantes serão poucos, e cidades pequenas podem ter poucos cartões.
 - **Deslocamento** é estimado pela distância, sem trânsito.
 - **Clima e feriados**: clima típico só nas quatro cidades da tela inicial; feriados só de Brasil, França e Estados Unidos, como na primeira versão.
+- **Convivência com a primeira versão**: o app novo terá endereço próprio, e a primeira versão continua no ar para a comparação. Viagens salvas em uma não aparecem na outra.
+- **Cidades com catálogo próprio**: o baralho mostra primeiro os lugares do catálogo e completa com os da fonte pública, sem repetir.
 - **Nome**: "Partiu Viajar" é o nome usado aqui. O nome final pode mudar sem afetar os requisitos.
 - **Revisão de idioma**: inglês e espanhol são escritos pelo agente, sem revisão de falante nativo.
 

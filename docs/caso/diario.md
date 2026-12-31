@@ -100,3 +100,12 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 ## Aprovação da etapa 2 (2026-12-31, 23:23)
 - O Ruiz aprovou a especificação e decidiu a dúvida em aberto: os 83 lugares, dicas e fotos de Rio, São Paulo, Paris e Nova York vêm da
   primeira versão. É conteúdo reaproveitado, não código. A lista de qualidade ficou com 16 de 16 itens.
+
+## Etapa 3: esclarecimentos (23:24)
+```text
+/speckit-clarify
+```
+- O comando varre a especificação atrás de pontos vagos e faz no máximo 5 perguntas, uma por vez.
+- O agente fez uma pergunta ao Ruiz: medir ou não o uso do app.
+- Quatro pontos foram resolvidos sem pergunta e escritos na especificação: matches antigos valem depois de mudar o filtro; refazer o roteiro pede
+  confirmação; o app novo tem endereço próprio e convive com o antigo; o catálogo próprio vem antes da fonte pública.
