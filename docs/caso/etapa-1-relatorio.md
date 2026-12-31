@@ -6,4 +6,4 @@ Texto do "Sync Impact Report" pedido pelo Spec Kit:
 - Princípios adicionados: I a VII. Nenhum renomeado.
 - Seções adicionadas: Limites do produto; Fluxo de trabalho e revisão; Governance
 - Seções removidas: nenhuma
-- Pendência: TODO(RATIFICATION_DATE), a data em que o Ruiz aprovar o texto
+- Pendência: nenhuma. A data de ratificação foi preenchida em 2026-12-31, com a aprovação do Ruiz.

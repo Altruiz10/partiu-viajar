@@ -109,4 +109,4 @@ motivo escrito no plano.
 - **Conferência**: cada plano e cada revisão de código DEVE verificar o cumprimento dos princípios, e o
   comando `/speckit-analyze` é rodado antes da implementação.
 
-**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE): aguarda a aprovação do Ruiz | **Last Amended**: 2026-12-31
+**Version**: 1.0.0 | **Ratified**: 2026-12-31 | **Last Amended**: 2026-12-31

@@ -74,3 +74,6 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 - Essa máquina é temporária. Em uma máquina nova, o comando precisa ser repetido. Os comandos `/speckit-...` não dependem disso: estão no repositório.
 - **Tropeço 4:** a captura de tela da constituição no GitHub saiu sem formatação, porque a rede do agente bloqueia o endereço dos estilos do
   site. A imagem foi descartada, e esta etapa ficou sem tela.
+
+## Aprovação da etapa 1 (2026-12-31, 18:00)
+- O Ruiz aprovou a constituição sem pedir mudanças. A data de ratificação foi preenchida e o pull request 1 foi juntado ao `main`.
