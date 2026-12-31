@@ -77,3 +77,22 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 
 ## Aprovação da etapa 1 (2026-12-31, 18:00)
 - O Ruiz aprovou a constituição sem pedir mudanças. A data de ratificação foi preenchida e o pull request 1 foi juntado ao `main`.
+
+## Etapa 2: especificação (18:01)
+```text
+/speckit-specify Partiu Viajar: app web instalável para planejar viagens deslizando lugares, como em um app de encontros. [...]
+```
+- O texto completo da entrada está no campo `Input` da especificação. Quem o escreveu foi o agente, a partir dos pedidos do Ruiz.
+- Desta vez o comando rodou de verdade, porque a pasta do projeto já fazia parte da sessão.
+- Gerado: `specs/001-planejar-viagem/spec.md`, com 6 histórias, 45 requisitos e 8 critérios de sucesso, e
+  `specs/001-planejar-viagem/checklists/requirements.md`, a lista de qualidade que o próprio comando pede.
+- **Tropeço 5:** a primeira redação foi escrita só com os documentos da primeira versão. Quando as 21 imagens de referência e as 4 telas da
+  primeira versão chegaram, apareceram itens que faltavam: o visual de app de encontros, a tela do primeiro match, o mapa com todos os dias, o
+  resumo da viagem e o tema escuro. Viraram os requisitos FR-043 a FR-045 e um acréscimo no FR-041.
+- **Correção do registro da etapa 1:** nesta etapa o agente leu também trechos do código da primeira versão (cálculo de datas e feriados,
+  valores iniciais, limites de paradas e o começo do catálogo), para descobrir números que os documentos não traziam. Nada foi copiado, mas a
+  comparação deve levar isso em conta.
+- As 21 imagens são capturas de um vídeo sobre o app de outra empresa. Serviram só de referência de fluxo e não entram neste repositório.
+- A lista de qualidade tem 15 de 16 itens marcados. O que falta é uma dúvida que só o Ruiz decide: o que fazer com os lugares e dicas próprios de
+  Rio, São Paulo, Paris e Nova York.
+- **Situação:** aguarda a revisão do Ruiz.
