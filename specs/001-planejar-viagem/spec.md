@@ -10,6 +10,12 @@
 
 **Como ler**: "DEVE" (MUST) é obrigação. Cada requisito tem um código (FR-001), que os testes vão citar.
 
+## Clarifications
+
+### Session 2026-12-31
+
+- Q: Medir quantas pessoas usam o Partiu Viajar? → A: Não medir.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Escolher a cidade e deslizar lugares (Priority: P1)
@@ -203,7 +209,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 
 **Privacidade, acesso e créditos**
 
-- **FR-039**: Viagens, votos e anotações NÃO DEVEM sair do aparelho. Só saem os dados da tabela abaixo.
+- **FR-039**: Viagens, votos e anotações NÃO DEVEM sair do aparelho. Só saem os dados da tabela abaixo. O app NÃO DEVE medir uso nem registrar visitas.
 - **FR-040**: Toda foto DEVE ter autor, licença e link da fonte ou, se a fonte não informar, link para a página onde eles estão.
 - **FR-041**: Todas as telas DEVEM funcionar em 360 px de largura e atender ao nível AA das WCAG 2.2, com teclado e leitor de tela, nos temas claro e escuro do aparelho.
 - **FR-042**: Dado lido do aparelho ou vindo de fora DEVE ser validado antes do uso e exibido como texto.

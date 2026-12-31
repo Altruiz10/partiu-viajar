@@ -109,3 +109,4 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 - O agente fez uma pergunta ao Ruiz: medir ou não o uso do app.
 - Quatro pontos foram resolvidos sem pergunta e escritos na especificação: matches antigos valem depois de mudar o filtro; refazer o roteiro pede
   confirmação; o app novo tem endereço próprio e convive com o antigo; o catálogo próprio vem antes da fonte pública.
+- Resposta do Ruiz (23:25): não medir o uso. Entrou no FR-039. A lista de qualidade segue com 16 de 16 itens.
