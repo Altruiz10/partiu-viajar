@@ -31,3 +31,49 @@ cd partiu-viajar
 git remote set-url origin https://github.com/Altruiz10/partiu-viajar.git   # depois que o repositório existir
 git push -u origin main
 ```
+
+## Retomada: repositório no GitHub (2026-12-31, 16:29)
+- O Ruiz criou o repositório, que é público, e o histórico foi enviado para lá.
+- **Tropeço 2:** o repositório estava vazio, e o GitHub adotou como padrão o primeiro ramo recebido, um ramo de trabalho, não o
+  `main`. O `main` foi criado depois, no mesmo ponto. A troca do ramo padrão ficou para o Ruiz, porque o agente não tem essa permissão.
+
+## Leitura da primeira versão (16:30)
+- Lido do repositório da primeira versão: README, AGENTS, PRD, regras, arquitetura, especificação de testes, os textos em português,
+  o guia do Brasil, a lista das 4 cidades com catálogo próprio e a descrição dos 4 pull requests. O código das regras, das telas e
+  dos testes não foi lido.
+- **Tropeço 3:** o Ruiz pediu também a leitura da conversa do projeto "App de Viagem". O agente que escreve os documentos não tem acesso a
+  outro projeto. O agente coordenador leu a conversa, menos um trecho final, e mandou um resumo com as falas do Ruiz. O resumo chegou depois
+  da primeira redação da constituição e mudou um ponto: a dica de tomada e voltagem não precisa citar norma elétrica.
+- As 21 imagens de referência daquele projeto ainda não foram abertas.
+
+## Etapa 1: constituição (16:31)
+```text
+/speckit-constitution
+```
+- O agente seguiu o roteiro do arquivo `.claude/skills/speckit-constitution/SKILL.md` passo a passo, em vez de digitar o comando, porque
+  a sessão foi aberta fora da pasta do projeto e o comando não estava na lista dela.
+- Comando que o roteiro manda rodar:
+```bash
+.specify/scripts/bash/resolve-template.sh constitution-template --json
+```
+- Entrada: o pedido do Ruiz e os documentos da primeira versão. O Ruiz não ditou os princípios; o agente os propôs.
+- Gerado: `.specify/memory/constitution.md`, versão 1.0.0, com 7 princípios. Os títulos `Core Principles` e `Governance` ficaram em inglês
+  porque o Spec Kit manda manter os títulos do modelo.
+- O relatório que o Spec Kit pede para apagar antes do commit foi guardado em `docs/caso/etapa-1-relatorio.md`.
+- Reaproveitado da primeira versão, como ideia e com outra redação: não perder lugar curtido, não inventar dado, crédito das fotos, dados só no
+  aparelho, três idiomas, uso sem internet e mesmo roteiro para a mesma entrada.
+- Novo em relação à primeira versão: aprovação a cada etapa, acessibilidade WCAG 2.2 AA, largura mínima de 360 px e o princípio do registro do caso.
+- **Situação:** aguarda a revisão do Ruiz. A data de ratificação fica pendente até lá.
+
+## Spec Kit em modo global (16:31)
+```bash
+uv tool install specify-cli --from "git+https://github.com/github/spec-kit.git@v1.5.1"
+specify version   # 1.5.1, chamado de fora da pasta do projeto
+```
+- A pedido do Ruiz, o `specify` foi instalado como ferramenta da máquina em que o agente trabalha agora. A instalação da etapa 0 tinha sido em outra.
+- Essa máquina é temporária. Em uma máquina nova, o comando precisa ser repetido. Os comandos `/speckit-...` não dependem disso: estão no repositório.
+- **Tropeço 4:** a captura de tela da constituição no GitHub saiu sem formatação, porque a rede do agente bloqueia o endereço dos estilos do
+  site. A imagem foi descartada, e esta etapa ficou sem tela.
+
+## Aprovação da etapa 1 (2026-12-31, 18:00)
+- O Ruiz aprovou a constituição sem pedir mudanças. A data de ratificação foi preenchida e o pull request 1 foi juntado ao `main`.
