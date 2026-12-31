@@ -10,6 +10,12 @@
 
 **Como ler**: "DEVE" (MUST) é obrigação. Cada requisito tem um código (FR-001), que os testes vão citar.
 
+## Clarifications
+
+### Session 2026-12-31
+
+- Q: Medir quantas pessoas usam o Partiu Viajar? → A: Não medir.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Escolher a cidade e deslizar lugares (Priority: P1)
@@ -133,6 +139,8 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **Lugar sem texto no idioma escolhido**: aparece o nome original e uma descrição curta pelo tipo.
 - **Troca de idioma sem internet**: os lugares ficam no idioma anterior, com aviso, até a próxima abertura com rede.
 - **Foto que não carrega**: o cartão continua utilizável, com nome e descrição.
+- **Mudar interesses ou orçamento depois de votar**: os matches já dados continuam valendo, mesmo que não combinem mais com o filtro.
+- **Gerar o roteiro de novo depois de ajustes manuais**: o app avisa que os ajustes serão refeitos e só continua com a confirmação da pessoa.
 - **País sem estados na lista**: a escolha vai direto do país para a cidade.
 - **Viagem que atravessa mês, ano ou horário de verão**: os dias continuam seguidos e corretos.
 
@@ -147,7 +155,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **FR-003**: O app DEVE mostrar um lugar por vez, só da cidade escolhida e região, que combine com ao menos um interesse, caiba no orçamento e ainda não tenha voto.
 - **FR-004**: A pessoa DEVE poder votar por gesto, por botão e por teclado.
 - **FR-005**: Desfazer DEVE restaurar exatamente a situação anterior ao último voto.
-- **FR-006**: Cada lugar DEVE ter nome, ao menos uma foto e localização. Lugar extinto ou sem interesse turístico NÃO DEVE aparecer.
+- **FR-006**: Cada lugar DEVE ter nome, ao menos uma foto e localização. Lugar extinto ou sem interesse turístico NÃO DEVE aparecer. Exceção: 10 lugares do catálogo próprio não têm foto livre e aparecem com um cartão ilustrado, marcado como "sem foto".
 - **FR-007**: Nenhum tipo de lugar DEVE ocupar mais de um quarto do baralho quando houver outros tipos disponíveis.
 - **FR-008**: Lugar sem preço conhecido DEVE passar em qualquer orçamento e aparecer como "Preço não informado".
 - **FR-009**: Rio de Janeiro, São Paulo, Paris e Nova York DEVEM aparecer como atalhos na tela inicial e ter lugares com dicas próprias. Esses lugares, dicas e fotos, com seus créditos, são reaproveitados da primeira versão, por decisão do Ruiz.
@@ -198,10 +206,11 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **FR-036**: O app DEVE avisar, na tela inicial, que pode ser instalado, quando o aparelho permitir. "Agora não" DEVE esconder o aviso por 7 dias.
 - **FR-037**: Onde o navegador não oferecer a instalação direta no celular, o app DEVE mostrar o passo a passo.
 - **FR-038**: Depois da primeira visita, o app DEVE abrir sem internet, com as viagens salvas.
+- **FR-046**: Quem usa o app no Safari sem instalar DEVE ser avisado de que o navegador pode apagar as viagens depois de 7 dias sem uso, e de que instalar evita isso. O aviso DEVE dizer também que o app instalado não mostra as viagens criadas antes no Safari.
 
 **Privacidade, acesso e créditos**
 
-- **FR-039**: Viagens, votos e anotações NÃO DEVEM sair do aparelho. Só saem os dados da tabela abaixo.
+- **FR-039**: Viagens, votos e anotações NÃO DEVEM sair do aparelho. Só saem os dados da tabela abaixo. O app NÃO DEVE medir uso nem registrar visitas.
 - **FR-040**: Toda foto DEVE ter autor, licença e link da fonte ou, se a fonte não informar, link para a página onde eles estão.
 - **FR-041**: Todas as telas DEVEM funcionar em 360 px de largura e atender ao nível AA das WCAG 2.2, com teclado e leitor de tela, nos temas claro e escuro do aparelho.
 - **FR-042**: Dado lido do aparelho ou vindo de fora DEVE ser validado antes do uso e exibido como texto.
@@ -245,6 +254,8 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **Lugares** vêm de fonte pública e gratuita. Restaurantes serão poucos, e cidades pequenas podem ter poucos cartões.
 - **Deslocamento** é estimado pela distância, sem trânsito.
 - **Clima e feriados**: clima típico só nas quatro cidades da tela inicial; feriados só de Brasil, França e Estados Unidos, como na primeira versão.
+- **Convivência com a primeira versão**: o app novo terá endereço próprio, e a primeira versão continua no ar para a comparação. Viagens salvas em uma não aparecem na outra.
+- **Cidades com catálogo próprio**: o baralho mostra primeiro os lugares do catálogo e completa com os da fonte pública, sem repetir.
 - **Nome**: "Partiu Viajar" é o nome usado aqui. O nome final pode mudar sem afetar os requisitos.
 - **Revisão de idioma**: inglês e espanhol são escritos pelo agente, sem revisão de falante nativo.
 

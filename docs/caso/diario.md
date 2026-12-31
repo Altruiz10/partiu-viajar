@@ -100,3 +100,39 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 ## Aprovação da etapa 2 (2026-12-31, 23:23)
 - O Ruiz aprovou a especificação e decidiu a dúvida em aberto: os 83 lugares, dicas e fotos de Rio, São Paulo, Paris e Nova York vêm da
   primeira versão. É conteúdo reaproveitado, não código. A lista de qualidade ficou com 16 de 16 itens.
+
+## Etapa 3: esclarecimentos (23:24)
+```text
+/speckit-clarify
+```
+- O comando varre a especificação atrás de pontos vagos e faz no máximo 5 perguntas, uma por vez.
+- O agente fez uma pergunta ao Ruiz: medir ou não o uso do app.
+- Quatro pontos foram resolvidos sem pergunta e escritos na especificação: matches antigos valem depois de mudar o filtro; refazer o roteiro pede
+  confirmação; o app novo tem endereço próprio e convive com o antigo; o catálogo próprio vem antes da fonte pública.
+- Resposta do Ruiz (23:25): não medir o uso. Entrou no FR-039. A lista de qualidade segue com 16 de 16 itens.
+
+## Etapa 4: plano técnico (23:26)
+```text
+/speckit-plan
+```
+```bash
+.specify/scripts/bash/setup-plan.sh --json     # cria o plan.md a partir do modelo
+```
+- Gerados em `specs/001-planejar-viagem/`: `plan.md`, `research.md`, `data-model.md`, `quickstart.md` e `contracts/` (dois contratos).
+- As fontes de dados foram testadas de verdade antes de entrar no plano: 4 cidades na Wikidata, entre 0,6 e 2,5 segundos.
+- **A pesquisa corrigiu a especificação já aprovada, em dois pontos:**
+  - o Safari apaga os dados de um site depois de 7 dias sem uso, a não ser que o app esteja instalado. Virou o FR-046;
+  - 10 dos 83 lugares do catálogo não têm foto, e o FR-006 exigia foto de todos. Entrou uma exceção.
+- **Tropeço 6:** a versão mais nova do TypeScript (7.1) não serve, porque o verificador de código ainda não a aceita. Fica a 6.0.
+- **Tropeço 7:** a página oficial com os limites de uso da Wikidata não abriu. O plano registra isso como pendência.
+- Mais leitura da primeira versão nesta etapa: os dois scripts que geram dados (cidades e tipos de lugar) e a estrutura do catálogo. O plano escolhe as mesmas
+  ferramentas da primeira versão, para a comparação ficar só no método.
+- **Situação:** aguarda a revisão do Ruiz.
+
+## Mudança de destino do caso (23:27)
+- O Ruiz avisou que ainda não sabe como o caso entra na revista e que a intenção é entregá-lo como bônus do livro sobre agentes e engenharia de software.
+  O registro continua igual. A constituição ainda cita a revista; o texto será ajustado quando o formato estiver decidido.
+
+## Aprovação da etapa 4 (2026-12-31, 23:31)
+- O Ruiz aprovou o plano técnico e os dois ajustes na especificação, sem pedir mudanças.
+- O repositório continua público, por decisão do Ruiz, para servir de divulgação.
