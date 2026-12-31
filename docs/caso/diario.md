@@ -96,3 +96,7 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 - A lista de qualidade tem 15 de 16 itens marcados. O que falta é uma dúvida que só o Ruiz decide: o que fazer com os lugares e dicas próprios de
   Rio, São Paulo, Paris e Nova York.
 - **Situação:** aguarda a revisão do Ruiz.
+
+## Aprovação da etapa 2 (2026-12-31, 23:23)
+- O Ruiz aprovou a especificação e decidiu a dúvida em aberto: os 83 lugares, dicas e fotos de Rio, São Paulo, Paris e Nova York vêm da
+  primeira versão. É conteúdo reaproveitado, não código. A lista de qualidade ficou com 16 de 16 itens.

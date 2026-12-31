@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-31
 
-**Status**: Draft
+**Status**: Aprovada pelo Ruiz em 2026-12-31
 
 **Input**: User description: "Partiu Viajar: app web instalável para planejar viagens deslizando lugares, como em um app de encontros. A pessoa escolhe país, estado e cidade, desliza lugares (quero ou passo), vê seus matches e recebe um roteiro por dia, com horários estimados e mapa, que pode ajustar. Abre em inglês, com botões para português e espanhol. Avisa que pode ser instalado. Para viagens no Brasil: guia "Antes de viajar", rota do dia no Google Maps e "Mostrar ao motorista". Mesmo produto da primeira versão do Partiu, refeito do zero."
 
@@ -150,7 +150,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **FR-006**: Cada lugar DEVE ter nome, ao menos uma foto e localização. Lugar extinto ou sem interesse turístico NÃO DEVE aparecer.
 - **FR-007**: Nenhum tipo de lugar DEVE ocupar mais de um quarto do baralho quando houver outros tipos disponíveis.
 - **FR-008**: Lugar sem preço conhecido DEVE passar em qualquer orçamento e aparecer como "Preço não informado".
-- **FR-009**: Rio de Janeiro, São Paulo, Paris e Nova York DEVEM aparecer como atalhos na tela inicial e ter lugares com dicas próprias. [NEEDS CLARIFICATION: as dicas e os lugares dessas quatro cidades são reaproveitados da primeira versão, reescritos do zero ou retirados?]
+- **FR-009**: Rio de Janeiro, São Paulo, Paris e Nova York DEVEM aparecer como atalhos na tela inicial e ter lugares com dicas próprias. Esses lugares, dicas e fotos, com seus créditos, são reaproveitados da primeira versão, por decisão do Ruiz.
 - **FR-043**: O visual DEVE seguir o jeito dos aplicativos de encontros: foto em destaque, botões grandes de aceitar e recusar e abas embaixo. Marca, ícone, textos e imagens são próprios ou licenciados.
 - **FR-044**: O primeiro match DEVE ser comemorado com uma tela própria, que oferece continuar deslizando ou ver os matches.
 
@@ -252,4 +252,5 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 
 - **Entra**: uso completo por teclado e leitor de tela (WCAG 2.2 AA), largura mínima de 360 px e limites de tempo (SC-004 e SC-005).
 - **Muda**: o limite por tipo de lugar passa a ser proporcional (FR-007), e a viagem corrompida é descartada com aviso, não em silêncio.
-- **Sai**: nada de propósito, salvo o que o Ruiz decidir em FR-009.
+- **Reaproveita**: os 83 lugares, dicas e fotos das quatro cidades com catálogo próprio (FR-009). O código é novo.
+- **Sai**: nada de propósito.

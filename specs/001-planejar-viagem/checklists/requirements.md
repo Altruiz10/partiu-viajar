@@ -13,7 +13,7 @@
 
 ## Requirement Completeness
 
-- [ ] No [NEEDS CLARIFICATION] markers remain
+- [x] No [NEEDS CLARIFICATION] markers remain
 - [x] Requirements are testable and unambiguous
 - [x] Success criteria are measurable
 - [x] Success criteria are technology-agnostic (no implementation details)
@@ -31,6 +31,6 @@
 
 ## Notes
 
-- Aberto: FR-009 espera a decisão do Ruiz sobre as quatro cidades com dicas próprias.
+- FR-009 resolvido em 2026-12-31: o Ruiz decidiu reaproveitar os lugares e dicas das quatro cidades.
 - Google Maps é citado porque o Ruiz pediu esse serviço pelo nome; WCAG é critério de qualidade, não tecnologia de construção.
 - SC-002 depende de teste com uma pessoa real; os demais critérios podem ser medidos em teste.
