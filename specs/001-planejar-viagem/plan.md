@@ -100,10 +100,10 @@ Cada história é entregue, mostrada e aprovada antes da seguinte.
 1. **Base**: projeto, verificação automática, lista de cidades, tabela de tipos e catálogo trazido da primeira versão.
 2. **História 1**: escolher a cidade e deslizar.
 3. **História 2**: roteiro por dia e mapa. Aqui o app já serve para viajar.
-4. **História 3**: ajustar e guardar.
+4. **História 3**: ajustar, guardar e abrir sem internet.
 5. **História 4**: três idiomas. Os textos já nascem nos dicionários; a troca e a tradução dos lugares entram aqui.
 6. **História 5**: Brasil. O guia é conferido na fonte, assunto por assunto, e a dica de tomada e voltagem passa pela revisão do Ruiz.
-7. **História 6**: instalação e uso sem internet.
+7. **História 6**: instalação.
 8. **Fechamento**: acessibilidade, desempenho e publicação, com o aval do Ruiz.
 
 ## Riscos
