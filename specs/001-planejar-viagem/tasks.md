@@ -47,17 +47,17 @@ description: "Lista de tarefas do Partiu Viajar"
 
 **⚠️ CRITICAL**: nenhuma história começa antes do fim desta fase
 
-- [ ] T006 Definir os tipos Viagem, Destino, Lugar, Voto, Roteiro e Parada em `src/dominio/tipos.ts`, conforme data-model.md
-- [ ] T007 [P] Escrever os testes que falham do catálogo em `tests/unidade/catalogo.test.ts`: 83 lugares com textos nos três idiomas, crédito em toda foto e 10 lugares marcados sem foto (FR-006, FR-009, FR-040)
-- [ ] T008 [P] Escrever os testes que falham do armazenamento em `tests/unidade/armazenamento.test.ts`: registro corrompido, falta de espaço e bloqueio (FR-026, FR-042, contracts/armazenamento.md)
-- [ ] T009 [P] Escrever os testes que falham de datas em `tests/unidade/datas.test.ts`: virada de mês e de ano e horário de verão (casos de borda)
-- [ ] T010 [P] Escrever o teste que falha dos dicionários em `tests/unidade/idiomas.test.ts`: nenhum texto vazio ou faltando (FR-029, SC-007)
-- [ ] T011 Trazer os lugares, dicas, fotos e créditos da primeira versão para `src/dados/catalogo/` e `public/fotos/`, e declarar no diário `docs/caso/diario.md` (FR-009); regras em data-model.md: `Lugar.id`, `Lugar.origem`, `Lugar.lat`, `Lugar.lng`, `Lugar.fotos`, `Lugar.preco`, `Lugar.nome`, `Lugar.categorias`, `Lugar.descricao`, `Lugar.dica`
-- [ ] T012 [P] Criar o gerador da lista de países, estados e cidades em `scripts/gerar-destinos.mjs`, com saída em `public/destinos/` (FR-001); regras em data-model.md: `Destino.estado`, `Destino.codigoPais`
-- [ ] T013 [P] Criar o gerador da tabela de tipos de lugar em `scripts/gerar-tipos.mjs`, com saída em `src/dados/tipos.json` (FR-006); regras em data-model.md: `Lugar.tipo`
-- [ ] T014 [P] Implementar as contas de data em `src/dominio/datas.ts`; regras em data-model.md: `Viagem.inicio`
-- [ ] T015 Implementar o armazenamento validado em `src/servicos/armazenamento.ts` (FR-026, FR-027, FR-042); regras em data-model.md: `Viagem.versao`, `Viagem.id`, `Viagem.inicio`, `Viagem.dias`, `Viagem.companhia`, `Viagem.interesses`, `Viagem.orcamento`, `Viagem.votos`, `Viagem.idiomaLugares`, `Viagem.destino`, `Viagem.lugares`, `Viagem.roteiro`, `Lugar.fotos`
-- [ ] T016 [P] Criar os dicionários em `src/idiomas/en.ts`, `src/idiomas/pt.ts` e `src/idiomas/es.ts`, com o inglês como molde, e os formatos em `src/idiomas/formatos.ts` (FR-029, FR-031)
+- [X] T006 Definir os tipos Viagem, Destino, Lugar, Voto, Roteiro e Parada em `src/dominio/tipos.ts`, conforme data-model.md
+- [X] T007 [P] Escrever os testes que falham do catálogo em `tests/unidade/catalogo.test.ts`: 83 lugares com textos nos três idiomas, crédito em toda foto e 10 lugares marcados sem foto (FR-006, FR-009, FR-040)
+- [X] T008 [P] Escrever os testes que falham do armazenamento em `tests/unidade/armazenamento.test.ts`: registro corrompido, falta de espaço e bloqueio (FR-026, FR-042, contracts/armazenamento.md)
+- [X] T009 [P] Escrever os testes que falham de datas em `tests/unidade/datas.test.ts`: virada de mês e de ano e horário de verão (casos de borda)
+- [X] T010 [P] Escrever o teste que falha dos dicionários em `tests/unidade/idiomas.test.ts`: nenhum texto vazio ou faltando (FR-029, SC-007)
+- [X] T011 Trazer os lugares, dicas, fotos e créditos da primeira versão para `src/dados/catalogo/` e `public/fotos/`, e declarar no diário `docs/caso/diario.md` (FR-009); regras em data-model.md: `Lugar.id`, `Lugar.origem`, `Lugar.lat`, `Lugar.lng`, `Lugar.fotos`, `Lugar.preco`, `Lugar.nome`, `Lugar.categorias`, `Lugar.descricao`, `Lugar.dica`
+- [X] T012 [P] Criar o gerador da lista de países, estados e cidades em `scripts/gerar-destinos.mjs`, com saída em `public/destinos/` (FR-001); regras em data-model.md: `Destino.estado`, `Destino.codigoPais`
+- [X] T013 [P] Criar o gerador da tabela de tipos de lugar em `scripts/gerar-tipos.mjs`, com saída em `src/dados/tipos.json` (FR-006); regras em data-model.md: `Lugar.tipo`
+- [X] T014 [P] Implementar as contas de data em `src/dominio/datas.ts`; regras em data-model.md: `Viagem.inicio`
+- [X] T015 Implementar o armazenamento validado em `src/servicos/armazenamento.ts` (FR-026, FR-027, FR-042); regras em data-model.md: `Viagem.versao`, `Viagem.id`, `Viagem.inicio`, `Viagem.dias`, `Viagem.companhia`, `Viagem.interesses`, `Viagem.orcamento`, `Viagem.votos`, `Viagem.idiomaLugares`, `Viagem.destino`, `Viagem.lugares`, `Viagem.roteiro`, `Lugar.fotos`
+- [X] T016 [P] Criar os dicionários em `src/idiomas/en.ts`, `src/idiomas/pt.ts` e `src/idiomas/es.ts`, com o inglês como molde, e os formatos em `src/idiomas/formatos.ts` (FR-029, FR-031)
 - [ ] T017 [P] Criar o visual básico em `src/telas/estilo.css`: cores com contraste AA, temas claro e escuro, fonte e foco visível (FR-041, FR-043)
 - [ ] T018 Criar a estrutura das telas em `src/telas/App.tsx`: abas embaixo, avisos com "Desfazer" e botão voltar do celular (FR-043)
 
