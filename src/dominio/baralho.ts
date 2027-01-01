@@ -40,9 +40,17 @@ export const votar = (v: Viagem, lugarId: string, valor: Voto['valor']): Viagem 
   ...v, votos: [...v.votos.filter((x) => x.lugarId !== lugarId), { lugarId, valor }],
 })
 
-export const desfazerUltimo = (v: Viagem): Viagem => ({ ...v, votos: v.votos.slice(0, -1) })
+/** Tira o voto e, se o lugar entrou no roteiro como match, a parada dele. Sugestão continua sugestão. */
+export const desfazerVoto = (v: Viagem, lugarId: string): Viagem => ({
+  ...v,
+  votos: v.votos.filter((x) => x.lugarId !== lugarId),
+  roteiro: v.roteiro && { dias: v.roteiro.dias.map((d) => ({ paradas: d.paradas.filter((p) => p.lugarId !== lugarId || p.origem !== 'match') })) },
+})
 
-export const desfazerVoto = (v: Viagem, lugarId: string): Viagem => ({ ...v, votos: v.votos.filter((x) => x.lugarId !== lugarId) })
+export function desfazerUltimo(v: Viagem): Viagem {
+  const ultimo = v.votos.at(-1)
+  return ultimo ? desfazerVoto(v, ultimo.lugarId) : v
+}
 
 /** Os "quero", na ordem em que foram dados. Não passam pelo filtro: escolha feita não some (FR-010). */
 export function matches(v: Viagem, lugares: Lugar[]): Lugar[] {

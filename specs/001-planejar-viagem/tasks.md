@@ -107,13 +107,13 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Implementation for User Story 2
 
-- [ ] T034 [P] [US2] Implementar distância e tempo de deslocamento em `src/dominio/distancia.ts` (FR-018)
-- [ ] T035 [US2] Implementar a escolha, o agrupamento e a ordem das paradas em `src/dominio/roteiro.ts` (FR-011 a FR-015, FR-017); regras em data-model.md: `Parada.origem`, `Roteiro.dias`, `Viagem.companhia`
-- [ ] T036 [US2] Implementar horários e pausa de almoço em `src/dominio/horarios.ts` (FR-016, FR-018); regras em data-model.md: `Lugar.duracaoMin`
-- [ ] T037 [P] [US2] Criar o mapa em `src/telas/Mapa.tsx`, com crédito sempre visível, e o desenho sem rede em `src/telas/MapaSimples.tsx` (FR-019, FR-045)
-- [ ] T038 [US2] Criar a tela do dia em `src/telas/Dia.tsx` (FR-013, FR-016, FR-018, FR-019)
-- [ ] T039 [US2] Criar a visão geral em `src/telas/VisaoGeral.tsx`, com mapa de todos os dias, resumo e "Ficaram de fora" (FR-011, FR-045)
-- [ ] T040 [US2] Medir o roteiro de 14 dias com processador 4 vezes mais lento (SC-004) e guardar telas e tropeços em `docs/caso/historia-2/`
+- [X] T034 [P] [US2] Implementar distância e tempo de deslocamento em `src/dominio/distancia.ts` (FR-018)
+- [X] T035 [US2] Implementar a escolha, o agrupamento e a ordem das paradas em `src/dominio/roteiro.ts` (FR-011 a FR-015, FR-017); regras em data-model.md: `Parada.origem`, `Roteiro.dias`, `Viagem.companhia`
+- [X] T036 [US2] Implementar horários e pausa de almoço em `src/dominio/horarios.ts` (FR-016, FR-018); regras em data-model.md: `Lugar.duracaoMin`
+- [X] T037 [P] [US2] Criar o mapa em `src/telas/Mapa.tsx`, com crédito sempre visível, e o desenho sem rede em `src/telas/MapaSimples.tsx` (FR-019, FR-045)
+- [X] T038 [US2] Criar a tela do dia em `src/telas/Dia.tsx` (FR-013, FR-016, FR-018, FR-019)
+- [X] T039 [US2] Criar a visão geral em `src/telas/VisaoGeral.tsx`, com mapa de todos os dias, resumo e "Ficaram de fora" (FR-011, FR-045)
+- [X] T040 [US2] Medir o roteiro de 14 dias com processador 4 vezes mais lento (SC-004) e guardar telas e tropeços em `docs/caso/historia-2/`
 
 **Checkpoint**: o menor produto que já serve para viajar. Entrega ao Ruiz
 

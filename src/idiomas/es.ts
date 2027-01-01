@@ -2,7 +2,7 @@ import type { Textos } from './en'
 
 export const es: Textos = {
   app: 'Partiu Viajar',
-  abas: { rotulo: 'Secciones principales', inicio: 'Inicio', deslizar: 'Deslizar', matches: 'Matches' },
+  abas: { rotulo: 'Secciones principales', inicio: 'Inicio', deslizar: 'Deslizar', matches: 'Matches', roteiro: 'Itinerario' },
   comum: { fechar: 'Cerrar', voltar: 'Volver', desfazer: 'Deshacer', tentarDeNovo: 'Reintentar', carregando: 'Cargando…' },
   inicio: {
     chamada: 'Haz match con tu próximo destino',
@@ -54,11 +54,39 @@ export const es: Textos = {
     continuar: 'Seguir deslizando',
   },
   matches: {
+    planejar: 'Ver mi itinerario',
     titulo: 'Mis matches',
     vazio: 'Aquí aparecen los lugares que quieres visitar.',
     comecar: 'Empezar a deslizar',
     desfazer: (nome) => `Quitar ${nome} de los matches`,
     removido: (nome) => `${nome} salió de tus matches.`,
+  },
+  roteiro: {
+    titulo: 'Itinerario',
+    criar: 'Crear itinerario',
+    refazer: 'Rehacer itinerario',
+    prontoTitulo: '¿Armamos el plan de cada día?',
+    prontoTexto: (n, dias) =>
+      `${n === 0 ? 'Aún no tienes matches, así que el plan usará sugerencias' : n === 1 ? 'Empezamos por tu match' : `Empezamos por tus ${n} matches`}, para ${dias === 1 ? '1 día' : `${dias} días`}.`,
+    nadaTitulo: 'Todavía no hay nada que planear',
+    nadaTexto: 'Primero necesitamos lugares. Desliza algunos o elige otra ciudad.',
+    visaoGeral: 'Resumen',
+    resumo: (dias, cidade) => (dias === 1 ? `Tu día en ${cidade}` : `Tus ${dias} días en ${cidade}`),
+    dia: (n) => `Día ${n}`,
+    diaVazio: 'No hay paradas en este día.',
+    paradas: (n) => (n === 1 ? '1 parada' : `${n} paradas`),
+    noTotal: (distancia) => `${distancia} en total (estimación)`,
+    fora: (n) => (n === 1 ? '1 match no cupo' : `${n} matches no cupieron`),
+    foraOnde: 'Están abajo, en “Quedaron fuera”.',
+    foraTitulo: 'Quedaron fuera',
+    sugestao: 'Sugerencia',
+    almoco: 'Pausa para almorzar',
+    estimativas: 'Los horarios y traslados son estimaciones. No incluyen tráfico ni horarios de apertura.',
+    longo: 'Día largo: termina tarde. Quizás convenga tener menos paradas.',
+    aPe: (minutos) => `${minutos} min a pie`,
+    deCarro: (minutos) => `${minutos} min en auto`,
+    mapa: 'Mapa de las paradas',
+    semMapa: 'Mapa no disponible. Este dibujo muestra la posición de una parada respecto a otra.',
   },
   detalhes: {
     fotos: 'Fotos',

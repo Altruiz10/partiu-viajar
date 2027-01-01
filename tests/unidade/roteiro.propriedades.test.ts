@@ -1,4 +1,4 @@
-import fc from 'fast-check'
+import * as fc from 'fast-check'
 import { expect, test } from 'vitest'
 import { ficaramDeFora, gerarRoteiro } from '../../src/dominio/roteiro'
 import { CATEGORIAS, COMPANHIAS, ORCAMENTOS, TIPOS_DE_LUGAR, type Preco, type Viagem } from '../../src/dominio/tipos'

@@ -1,4 +1,4 @@
-import type { Idioma } from '../dominio/tipos'
+import type { Data, Idioma } from '../dominio/tipos'
 
 export const LOCAL: Record<Idioma, string> = { en: 'en-US', pt: 'pt-BR', es: 'es' }
 
@@ -16,3 +16,11 @@ export function duracao(minutos: number, idioma: Idioma): string {
   const m = minutos % 60
   return [h > 0 && `${n.format(h)} h`, m > 0 && `${m} min`].filter(Boolean).join(' ') || '0 min'
 }
+
+/** Dia da semana, dia e mês. A data não tem fuso, por isso a conta é em UTC. */
+export const dataCurta = (d: Data, idioma: Idioma) =>
+  new Intl.DateTimeFormat(LOCAL[idioma], { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`))
+
+/** Hora do dia a partir de minutos desde a meia-noite. */
+export const hora = (minutos: number, idioma: Idioma) =>
+  new Intl.DateTimeFormat(LOCAL[idioma], { hour: 'numeric', minute: '2-digit', timeZone: 'UTC' }).format(new Date(minutos * 60_000)).replace(/\u202f/g, ' ')

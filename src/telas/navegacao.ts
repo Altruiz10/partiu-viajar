@@ -1,10 +1,12 @@
 import { useCallback, useSyncExternalStore } from 'react'
 
-export type Tela = 'inicio' | 'deslizar' | 'matches'
+export type Tela = 'inicio' | 'deslizar' | 'matches' | 'roteiro'
 export type Passo = 'pais' | 'estado' | 'cidade'
 export type Painel = { tipo: 'lista'; passo: Passo } | { tipo: 'detalhes'; lugarId: string } | { tipo: 'match'; lugarId: string }
 export interface Local {
   tela: Tela
+  /** Dia aberto no roteiro, a partir de 0; ausente na visão geral. */
+  dia?: number
   painel?: Painel
 }
 const INICIO: Local = { tela: 'inicio' }

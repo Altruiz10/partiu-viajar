@@ -183,3 +183,24 @@ npm run test:e2e
 
 ## Aprovação da história 1 (2027-01-01, 19:56)
 - O Ruiz aprovou. Começa a história 2.
+
+## História 2: roteiro por dia (2027-01-01)
+```text
+npm install leaflet && npm install -D @types/leaflet fast-check
+npm run check
+npm run test:e2e
+```
+- Feito: tarefas T030 a T040. Os testes entraram em envio próprio, falhando, antes do código.
+- **Como o roteiro é montado**, sem IA e sem sorteio: entram os matches, na ordem dos votos, até 5 por dia (4 com família); os próximos ficam no mesmo dia;
+  sugestões completam os dias mais vazios; cada dia recebe a ordem de menor caminho.
+- **Estimativas escolhidas pelo app**, sem fonte externa: a rua é 30% mais longa que a linha reta; até 1,8 km vai a pé, a 4,5 km/h; acima disso, de carro, a 22 km/h mais
+  7 minutos de espera. Uma sugestão não entra se o dia passar de 8 horas de visita. As telas dizem que são estimativas.
+- **Tempo do roteiro de 14 dias** (limite: 1 s), com 20 matches no Rio, do toque até a tela, processador 4 vezes mais lento: 138 ms na primeira vez e 73 ms ou menos
+  nas quatro seguintes. Medido no computador de construção, não em celular.
+- **Tropeço 17:** ao voltar do dia para a visão geral, a tela ficava em branco. Em navegador novo, o comando que rola a página devolve um valor, e o React o
+  tomava por uma função de limpeza. A verificação de tipos não viu; o teste do botão voltar pegou.
+- **Tropeço 18:** um teste importava a ferramenta de sorteio do jeito errado, e por isso nem chegava a rodar. Só a importação mudou; o que ele exige continua igual.
+- **Não conferido:** horário de funcionamento dos lugares (o app não tem esse dado e avisa na tela); tempos reais de trânsito; mapa e toque em celular de verdade;
+  leitor de tela.
+- Telas em `docs/caso/historia-2/`.
+- **Situação:** aguarda a revisão do Ruiz.

@@ -20,6 +20,7 @@ interface Props {
   aoDetalhar: (lugar: Lugar) => void
   aoTentar: () => void
   aoVerMatches: () => void
+  aoPlanejar: () => void
   aoTrocarCidade: () => void
 }
 
@@ -75,7 +76,7 @@ export function Deslizar(p: Props) {
   } else if (p.total === 0) {
     meio = <Recado icone={<MapPinOff aria-hidden="true" size={44} />} titulo={t.deslizar.vaziaTitulo} texto={t.deslizar.vaziaTexto(cidade)}>{outra}</Recado>
   } else {
-    meio = <Recado icone={<PartyPopper aria-hidden="true" size={44} />} titulo={t.deslizar.fimTitulo} texto={t.deslizar.fimTexto(p.quantosMatches)}>{ver}{outra}</Recado>
+    meio = <Recado icone={<PartyPopper aria-hidden="true" size={44} />} titulo={t.deslizar.fimTitulo} texto={t.deslizar.fimTexto(p.quantosMatches)}><button type="button" className="botao cheio" onClick={p.aoPlanejar}>{t.matches.planejar}</button>{outra}</Recado>
   }
 
   return (
