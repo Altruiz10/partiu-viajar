@@ -136,3 +136,19 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 ## Aprovação da etapa 4 (2026-12-31, 23:31)
 - O Ruiz aprovou o plano técnico e os dois ajustes na especificação, sem pedir mudanças.
 - O repositório continua público, por decisão do Ruiz, para servir de divulgação.
+
+## Etapa 5: tarefas e análise (23:32)
+```text
+/speckit-tasks
+/speckit-analyze
+```
+- Gerado: `specs/001-planejar-viagem/tasks.md`, com 81 tarefas: 26 comuns (projeto, base e fechamento) e 55 nas 6 histórias. Os 46 requisitos têm ao menos uma.
+- O `/speckit-analyze` leu a primeira versão da lista, com 80 tarefas, e achou 5 problemas. O relatório está em `docs/caso/etapa-5-analise.md`.
+- **Tropeço 8:** a especificação aprovada se contradizia. Um requisito limitava o dia a 5 paradas, e um cenário falava em 8. O limite passou a valer só para o
+  roteiro gerado; nos ajustes à mão, a pessoa pode passar, com aviso.
+- **Tropeço 9:** a ordem do plano aprovado não fechava. O uso sem internet só era construído na história 6, mas as histórias 3 e 5 já dependiam dele. Ele foi
+  para a história 3.
+- **Situação:** aguarda a revisão do Ruiz. Depois começa o código.
+
+## Aprovação da etapa 5 (2027-01-01, 18:01)
+- O Ruiz aprovou a lista de tarefas e as duas correções. Começa o código.

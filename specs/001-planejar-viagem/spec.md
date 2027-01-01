@@ -168,7 +168,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **FR-011**: O roteiro DEVE conter cada match uma única vez ou listá-lo em "Ficaram de fora", com aviso da quantidade.
 - **FR-012**: Lugar recusado NÃO DEVE entrar no roteiro gerado.
 - **FR-013**: Sugestões só DEVEM completar os dias depois dos matches e DEVEM ser marcadas como sugestão.
-- **FR-014**: O roteiro DEVE agrupar lugares próximos, com no máximo 5 paradas por dia, ou 4 em viagem com família.
+- **FR-014**: O roteiro gerado DEVE agrupar lugares próximos, com no máximo 5 paradas por dia, ou 4 em viagem com família. Nos ajustes, a pessoa PODE passar desse limite, com aviso de dia cheio.
 - **FR-015**: Nenhum dia DEVE ficar com uma única parada enquanto outro dia tiver três ou mais.
 - **FR-016**: Dia sem parada de comida DEVE ter pausa de almoço. Horários DEVEM andar de 5 em 5 minutos.
 - **FR-017**: A mesma entrada DEVE gerar o mesmo roteiro.
