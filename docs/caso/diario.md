@@ -180,3 +180,6 @@ npm run test:e2e
 - **Não conferido:** fotos de cidades fora do catálogo abertas direto do Commons em um navegador, por causa do tropeço 11; gesto com o dedo em aparelho real; leitor de tela.
 - Telas em `docs/caso/historia-1/`.
 - **Situação:** aguarda a revisão do Ruiz.
+
+## Aprovação da história 1 (2027-01-01, 19:56)
+- O Ruiz aprovou. Começa a história 2.

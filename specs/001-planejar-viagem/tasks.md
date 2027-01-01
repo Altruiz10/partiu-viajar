@@ -100,10 +100,10 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Tests for User Story 2 ⚠️
 
-- [ ] T030 [P] [US2] Escrever os testes que falham do roteiro em `tests/unidade/roteiro.test.ts` (FR-011 a FR-017)
-- [ ] T031 [P] [US2] Escrever o teste com viagens sorteadas em `tests/unidade/roteiro.propriedades.test.ts`: nenhum match some, nenhum lugar se repete e o resultado se repete (FR-011, FR-012, FR-017, SC-003)
-- [ ] T032 [P] [US2] Escrever os testes que falham de distância e horário em `tests/unidade/horarios.test.ts` (FR-016, FR-018)
-- [ ] T033 [P] [US2] Escrever o teste que falha da tela em `tests/navegador/roteiro.spec.ts`: gerar, aviso dos que ficaram de fora, sugestão marcada, mapa e mapa sem rede (FR-011, FR-013, FR-018, FR-019, FR-045)
+- [X] T030 [P] [US2] Escrever os testes que falham do roteiro em `tests/unidade/roteiro.test.ts` (FR-011 a FR-017)
+- [X] T031 [P] [US2] Escrever o teste com viagens sorteadas em `tests/unidade/roteiro.propriedades.test.ts`: nenhum match some, nenhum lugar se repete e o resultado se repete (FR-011, FR-012, FR-017, SC-003)
+- [X] T032 [P] [US2] Escrever os testes que falham de distância e horário em `tests/unidade/horarios.test.ts` (FR-016, FR-018)
+- [X] T033 [P] [US2] Escrever o teste que falha da tela em `tests/navegador/roteiro.spec.ts`: gerar, aviso dos que ficaram de fora, sugestão marcada, mapa e mapa sem rede (FR-011, FR-013, FR-018, FR-019, FR-045)
 
 ### Implementation for User Story 2
 
