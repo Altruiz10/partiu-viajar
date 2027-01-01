@@ -149,3 +149,6 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 - **Tropeço 9:** a ordem do plano aprovado não fechava. O uso sem internet só era construído na história 6, mas as histórias 3 e 5 já dependiam dele. Ele foi
   para a história 3.
 - **Situação:** aguarda a revisão do Ruiz. Depois começa o código.
+
+## Aprovação da etapa 5 (2027-01-01, 18:01)
+- O Ruiz aprovou a lista de tarefas e as duas correções. Começa o código.
