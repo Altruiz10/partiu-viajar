@@ -1,0 +1,711 @@
+{
+ "head": {
+  "vars": [
+   "lugar",
+   "local",
+   "fama",
+   "fotos",
+   "tipos"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q188905"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.503611111 -20.385277777)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "66"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Conjunto%20arquitet%C3%B4nico%20e%20urban%C3%ADstico%20de%20Ouro%20Preto.JPG"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q3184121"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984567"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.41634962 -20.37787006)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "38"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Vista%20de%20Mariana%20MG%20a%20partir%20da%20torre%20da%20Igreja%20de%20S%C3%A3o%20Pedro%20dos%20Cl%C3%A9rigos.JPG"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q3184121"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2558843"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.5 -20.4)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "14"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Figueiredo-MHN-Tiradentes.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q124734"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2337984"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.502771747 -20.386699681)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "11"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/SFrancisOuroPreto-CCBY.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q16970"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18482288"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.416416666 -20.378083333)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "8"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/PedroVilela%20Catedral%20Nossa%20Senhora%20da%20Assun%C3%A7%C3%A3o%20Mariana%20MG%20%2840866847401%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q1081138 http://www.wikidata.org/entity/Q2977"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300071"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.507649 -20.386728)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "6"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Igreja%20Matriz%20de%20Nossa%20Senhora%20do%20Pilar%20-%20Ouro%20Preto%203.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q317557 http://www.wikidata.org/entity/Q120560 http://www.wikidata.org/entity/Q16970"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300537"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.510115 -20.383701)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "4"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Igreja%20de%20Nossa%20Senhora%20do%20Ros%C3%A1rio%20%28Ouro%20Preto%29%20por%20Rodrigo%20Tetsuo%20Argenton%20%2804%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q16970"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.503718 -20.386152)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "4"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Museu%20da%20Inconfid%C3%AAncia%20%2803%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q9698181 http://www.wikidata.org/entity/Q33506"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9082173"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.504969465 -20.385795978)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "4"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Teatro%20Municipal%20e%20Igreja%20S%C3%A3o%20Francisco%20de%20Paula.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q210272 http://www.wikidata.org/entity/Q24354"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10299997"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.501033 -20.386362)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "3"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Igreja%20Matriz%20de%20Nossa%20Senhora%20da%20Concei%C3%A7%C3%A3o%20de%20Ant%C3%B4nio%20Dias.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q317557 http://www.wikidata.org/entity/Q16970"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.504401727 -20.386117515)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "3"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Igreja%20da%20V.%20O.%20T.%20de%20N.%20Sra.%20do%20Carmo%2C%20em%20Ouro%20Preto.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q16970"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10344076"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.503606 -20.384223)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "3"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/OuroPreto-PalacioGovernadores.JPG"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q1785071 http://www.wikidata.org/entity/Q180958 http://www.wikidata.org/entity/Q33506 http://www.wikidata.org/entity/Q16560"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10353388"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.503569 -20.385212)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "3"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Pra%C3%A7a%20Tiradentes%20-%20Ouro%20Preto%20-%20MG.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q174782"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333379"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.501255 -20.385106)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%C3%B5es%20funer%C3%A1rios.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q33506"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10345077"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.48765 -20.408076)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/A%20f%C3%A9%20sempre%20foi%20e%20ainda%20%C3%A9%20muito%20presente%20em%20Ouro%20Preto%20%281511566713%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q1761072"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106547282"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.506385998 -20.384339647)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Horto%20da%20Casa%20dos%20Contos%2C%20Ouro%20Preto%2C%20MG%20-%202023-11-07%20-%20DSC03376.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q3397526 http://www.wikidata.org/entity/Q158438"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q110551571"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.50648 -20.39023)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Estac%C3%A3o%20Ouro%20Preto%20-%20MG%20-%20panoramio%20%281%29%20%28cropped%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q879050"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121734748"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.502749986 -20.385984478)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/PedroVilela%20Feira%20do%20Largo%20de%20Coimbra%20Ouro%20Preto%20MG%20%2840157531544%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q98100548"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812046"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.416259022 -20.377793041)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Pra%C3%A7a%20Carlos%20Manoel%20e%20Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Assun%C3%A7%C3%A3o%2C%20Mariana%20MG%203.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q210272 http://www.wikidata.org/entity/Q174782"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812061"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.417138888 -20.379277777)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/PedroVilela%20Pra%C3%A7a%20Gomes%20Freire%20Mariana%20MG%20%2840866855321%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q210272 http://www.wikidata.org/entity/Q174782"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18462652"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.505765628 -20.384713826)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Chafariz%20dos%20contos%2001.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q483453"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q48879193"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.41611111 -20.38388889)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Pal%C3%A1cio%20da%20Olaria%20%28atual%20Museu%20da%20M%C3%BAsica%20de%20Mariana%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q16560"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q62063344"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.499958 -20.387359)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Ouro%20Preto%20-%20Ponte%20dos%20Suspiros.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q3397526 http://www.wikidata.org/entity/Q158438"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65163987"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.511378 -20.383718)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Ponte%20do%20Ros%C3%A1rio%20-%20panoramio%20%281%29.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q12280"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9698278"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.418289 -20.37807)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Casa%20de%20C%C3%A2mara%20e%20Cadeia%20de%20Mariana.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q9698181 http://www.wikidata.org/entity/Q1081138"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q104779319"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.416954 -20.377722)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Casa%20do%20Bar%C3%A3o%20de%20Pontal%2C%20Mariana%20MG%201.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q1081138 http://www.wikidata.org/entity/Q3947"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141227716"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.437500596 -20.390108543)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Ru%C3%ADnas%20do%20Cemit%C3%A9rio%20dos%20Ingleses%20em%20Passagem%20de%20Mariana%2001.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q210272 http://www.wikidata.org/entity/Q39614"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18466482"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.5003761 -20.3671306)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Cachoeira%20das%20Andorinhas%20vista%20sob%20outra%20perpectiva.JPG"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q34038"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q96741044"
+    },
+    "local": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-43.505638702 -20.382567501)"
+    },
+    "fama": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "fotos": {
+     "type": "literal",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Horto%20da%20Casa%20dos%20Contos%2C%20Ouro%20Preto%2C%20MG%20-%202023-11-07%20-%20DSC03363.jpg"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q728904 http://www.wikidata.org/entity/Q167346 http://www.wikidata.org/entity/Q39816"
+    }
+   }
+  ]
+ }
+}

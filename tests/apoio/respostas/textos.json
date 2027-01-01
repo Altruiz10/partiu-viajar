@@ -1,0 +1,2853 @@
+{
+ "head": {
+  "vars": [
+   "lugar",
+   "campo",
+   "lingua",
+   "valor"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121734748"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Feira de Pedra-Sabão"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812046"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Praça Claudio Manoel"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812046"
+    },
+    "valor": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Praça Claudio Manoel"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "mul"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812046"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Praça Claudio Manoel"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812061"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gomes Freire Square"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812061"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Praça Gomes Freire"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812061"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Praça Gomes Freire"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812061"
+    },
+    "valor": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Praça Gomes Freire"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "mul"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141227716"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cemitério dos ingleses"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141227716"
+    },
+    "valor": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Cemitério dos ingleses"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "mul"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141227716"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Cemitério dos ingleses"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141227716"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Cemitério dos ingleses"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q62063344"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "bridge in Ouro Preto, Minas Gerais, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q62063344"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "ponte em Ouro Preto, Minas Gerais, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q62063344"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Ponte em Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65163987"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "patrimônio localizado no Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65163987"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "patrimônio localizado no Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65163987"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "bridge in Ouro Preto, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q96741044"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "natural park in Ouro Preto, Minas Gerais"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q96741044"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Parque Natural Municipal do Horto dos Contos de nível Municipal, localizado em Ouro Preto (MG)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q96741044"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Parque Natural Municipal do Horto dos Contos de nível Municipal, localizado (a) em Ouro Preto (MG)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q104779319"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "patrimônio histórico na cidade de Mariana, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q104779319"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "patrimônio histórico na cidade de Mariana, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106547282"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "bridge in Ouro Preto, Minas Gerais"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106547282"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "ponte em Ouro Preto, Minas Gerais"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q110551571"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "historic home in Ouro Preto, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121734748"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "street market in Ouro Preto, Minas Gerais"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121734748"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "feira em Ouro Preto, Minas Gerais"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812046"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "praça pública em Mariana - MG"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812046"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "praça pública em Mariana - MG"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812061"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "square in Mariana"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812061"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "praça de Mariana, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121812061"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "praça pública de Mariana, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141227716"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "ruinas do cemitério dos ingleses em Passagem de Mariana (Mariana MG)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141227716"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "ruinas do cemitério dos ingleses em Passagem de Mariana (Mariana MG)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2337984"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "igreja em Ouro Preto, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2337984"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "igreja em Ouro Preto, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2337984"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Catholic church in Ouro Preto, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9082173"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "theatre in Ouro Preto, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9082173"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "edifício da antiga casa da Ópera de Vila Rica, atual Ouro Preto, Minas Gerais"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9082173"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "edifício e patrimônio cultural em Ouro Preto, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9698278"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Mariana"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9698278"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "patrimônio histórico na cidade de Mariana, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9698278"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "patrimônio histórico na cidade de Mariana, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10299997"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "church in Ouro Preto, Minas Gerais, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10299997"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "igreja em Ouro Preto, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10299997"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "igreja em Ouro Preto, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300071"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "church in Ouro Preto, Minas Gerais, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300071"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "igreja em Ouro Preto, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300071"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "igreja em Ouro Preto, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Catholic temple located at Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "templo católico da cidade brasileira de Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "templo católico da cidade brasileira de Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300537"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "igreja em Ouro Preto, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300537"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ouro Preto, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300537"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "igreja em Ouro Preto, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333379"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "museum in Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333379"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Museu em Ouro Preto, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "patrimônio localizado no Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "history museum dedicated to those who died in the rebel movement Inconfidência Mineira seeking Brazilian independence from Portugal"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "museu histórico e artístico que ocupa a antiga Casa de Câmara e Cadeia de Vila Rica e mais quatro prédios auxiliares na cidade de Ouro Preto, em Minas Gerais"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10344076"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "building in Ouro Preto, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10344076"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10344076"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10345077"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "unidade de conservação da natureza pertencente ao governo do estado de Minas Gerais"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10345077"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Parque Estadual do Itacolomi de nível Estadual, localizado (a) em Mariana (MG), Ouro Preto (MG)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10353388"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "patrimônio localizado no Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10353388"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "patrimônio localizado no Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10353388"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "square in Ouro Preto, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18462652"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "patrimônio localizado no Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18462652"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "patrimônio localizado no Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18462652"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fountain in Ouro Preto, Minas Gerais, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18466482"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Queda d'água na cidade de Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18482288"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "cathedral church in Mariana, Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18482288"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "catedral em Mariana, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18482288"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "catedral em Mariana, Brasil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q48879193"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "palace in Brazil"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q48879193"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "palácio no município brasileiro de Mariana"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "descricao"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2337984"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Igreja São Francisco de Assis"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2337984"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Church of Saint Francis of Assisi (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2337984"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Igreja de São Francisco de Assis  (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9082173"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Teatro Municipal"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9082173"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Teatro Municipal de Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9082173"
+    },
+    "valor": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Teatro Municipal de Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "mul"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9082173"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Teatro Municipal de Ouro Preto"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9698278"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Town Hall and Prison"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9698278"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Casa de Câmara e Cadeia de Mariana"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9698278"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Casa de Câmara e Cadeia de Mariana"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10299997"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Igreja de Nossa Senhora da Conceição"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10299997"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Igreja de Nossa Senhora da Conceição"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10299997"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Igreja Matriz Nossa Senhora da Conceição"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300071"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Igreja Matriz de Nossa Senhora do Pilar"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300071"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Igreja Matriz de Nossa Senhora do Pilar (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300071"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Igreja Matriz de Nossa Senhora do Pilar (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Carmine Church (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Igreja Nossa Senhora do Carmo (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Igreja Nossa Senhora do Carmo (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "valor": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Carmine Church (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "mul"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300537"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Church of Our Lady of the Rosary"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300537"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Igreja de Nossa Senhora do Rosário (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300537"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Igreja de Nossa Senhora do Rosário (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333379"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Museu Aleijadinho"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333379"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Museu Aleijadinho"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333379"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Museu Aleijadinho"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Museu da Inconfidência"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "valor": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Museu da Inconfidência"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "mul"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Museu da Inconfidência"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Museu da Inconfidência"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10344076"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Governors’ Palace"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10344076"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Palácio dos Governadores"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10344076"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Palácio dos Governadores"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10344076"
+    },
+    "valor": {
+     "xml:lang": "mul",
+     "type": "literal",
+     "value": "Palácio dos Governadores"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "mul"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10345077"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Parque Estadual do Itacolomi"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10345077"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Parque Estadual do Itacolomi"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10345077"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Parque Estadual do Itacolomi"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10353388"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Praça Tiradentes"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10353388"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Praça Tiradentes (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10353388"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Praça Tiradentes (Ouro Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18462652"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Chafariz dos Contos"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18462652"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Chafariz dos Contos"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18462652"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Chafariz dos Contos"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18466482"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Cachoeira das Andorinhas"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18466482"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Andorinhas Falls"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18466482"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Cachoeira das Andorinhas"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18482288"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Catedral Basílica Nossa Senhora da Assunção"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18482288"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Catedral Basílica Nossa Senhora da Assunção"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18482288"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cathedral Basilica of Our Lady of Assumption, Mariana"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q48879193"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Museu da Música de Mariana"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q48879193"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Palácio da Olaria"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q62063344"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ponte Marília de Dirceu"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q62063344"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Ponte Marília de Dirceu"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q62063344"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Ponte de Antônio Dias"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65163987"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ponte do Rosário"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65163987"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Ponte do Rosário"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65163987"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Ponte do Rosário"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q96741044"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Horto dos Contos"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q96741044"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Horto dos Contos"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q96741044"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Parque Natural Municipal do Horto dos Contos"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q104779319"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Casa do Barão de Pontal"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q104779319"
+    },
+    "valor": {
+     "xml:lang": "pt-br",
+     "type": "literal",
+     "value": "Casa do Barão de Pontal"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt-br"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106547282"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ponte dos Contos"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106547282"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Ponte dos Contos"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q110551571"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Solar Baeta Neves"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q110551571"
+    },
+    "valor": {
+     "xml:lang": "pt",
+     "type": "literal",
+     "value": "Solar Baeta Neves"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "pt"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121734748"
+    },
+    "valor": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Feira de Pedra-Sabão"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "nome"
+    },
+    "lingua": {
+     "type": "literal",
+     "value": "en"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300071"
+    },
+    "valor": {
+     "type": "uri",
+     "value": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Pillar_Mother_Church_(Ouro_Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "artigo"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300162"
+    },
+    "valor": {
+     "type": "uri",
+     "value": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Mount_Carmel_(Ouro_Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "artigo"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10300537"
+    },
+    "valor": {
+     "type": "uri",
+     "value": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_the_Rosary_of_Black_Men_(Ouro_Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "artigo"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10333699"
+    },
+    "valor": {
+     "type": "uri",
+     "value": "https://en.wikipedia.org/wiki/Museu_da_Inconfid%C3%AAncia"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "artigo"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18482288"
+    },
+    "valor": {
+     "type": "uri",
+     "value": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady_of_Assumption,_Mariana"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "artigo"
+    }
+   },
+   {
+    "lugar": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2337984"
+    },
+    "valor": {
+     "type": "uri",
+     "value": "https://en.wikipedia.org/wiki/Church_of_Saint_Francis_of_Assisi_(Ouro_Preto)"
+    },
+    "campo": {
+     "type": "literal",
+     "value": "artigo"
+    }
+   }
+  ]
+ }
+}
