@@ -31,11 +31,11 @@ description: "Lista de tarefas do Partiu Viajar"
 
 **Purpose**: criar o projeto e a verificação automática
 
-- [ ] T001 Criar o projeto em `package.json`, `package-lock.json`, `index.html`, `vite.config.ts` e `src/main.tsx`, com as versões do plan.md e os comandos `dev`, `check` e `test:e2e` do quickstart.md
-- [ ] T002 [P] Configurar o TypeScript em modo estrito em `tsconfig.json`
-- [ ] T003 [P] Configurar o verificador de código em `eslint.config.js`, com a regra que impede `src/dominio/` de importar telas, serviços ou React
-- [ ] T004 [P] Configurar os testes de regra em `vitest.config.ts` e os de navegador em `playwright.config.ts` (360 px de largura e computador)
-- [ ] T005 Criar a verificação a cada envio em `.github/workflows/verificar.yml`, com `check` e `test:e2e`
+- [X] T001 Criar o projeto em `package.json`, `package-lock.json`, `index.html`, `vite.config.ts` e `src/main.tsx`, com as versões do plan.md e os comandos `dev`, `check` e `test:e2e` do quickstart.md
+- [X] T002 [P] Configurar o TypeScript em modo estrito em `tsconfig.json`
+- [X] T003 [P] Configurar o verificador de código em `eslint.config.js`, com a regra que impede `src/dominio/` de importar telas, serviços ou React
+- [X] T004 [P] Configurar os testes de regra em `vitest.config.ts` e os de navegador em `playwright.config.ts` (360 px de largura e computador)
+- [X] T005 Criar a verificação a cada envio em `.github/workflows/verificar.yml`, com `check` e `test:e2e`
 
 **Checkpoint**: um site vazio abre, e a verificação passa no GitHub
 
