@@ -31,10 +31,11 @@ Tudo vive no aparelho. Datas são locais, no formato `AAAA-MM-DD`, sem hora nem 
 |---|---|---|
 | `id` | `Q...` da Wikidata ou identificador do catálogo | único na viagem |
 | `origem` | `catalogo` ou `wikidata` | |
-| `nome`, `nomePt` | nome no idioma e em português | sem `nomePt`, vale `nome` (FR-035) |
+| `nome`, `nomePt` | nome no idioma e em português (primeiro o do Brasil) | sem `nomePt`, vale `nome` (FR-035) |
 | `tipo`, `categorias` | tipo do lugar e interesses | tipo desconhecido fica fora do baralho |
 | `lat`, `lng` | localização | obrigatória |
 | `descricao`, `dica` | textos | `dica` só no catálogo |
+| `paginaTexto` | artigo da Wikipédia de onde vem o resumo | endereço `https` da Wikipédia; ausente quando não há artigo |
 | `preco` | 0 a 3 ou ausente | ausente aparece como "não informado" (FR-008) |
 | `duracaoMin` | minutos de visita | estimativa por tipo quando a fonte não informa |
 | `fotos` | endereço, autor, licença e página da fonte | `https` e domínio da Wikimedia, ou arquivo do próprio app |

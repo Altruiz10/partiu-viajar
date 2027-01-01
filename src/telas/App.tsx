@@ -1,0 +1,214 @@
+import { Heart, House, Layers, X } from 'lucide-react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lugaresDoCatalogo, repetidosDoCatalogo } from '../dados/catalogo'
+import { baralho, desfazerUltimo, desfazerVoto, matches, votar } from '../dominio/baralho'
+import { dataLocal } from '../dominio/datas'
+import type { Destino, Lugar, Viagem, Voto } from '../dominio/tipos'
+import { novaViagem } from '../dominio/viagem'
+import { criarArmazenamento } from '../servicos/armazenamento'
+import { buscarLugares, completarLugares } from '../servicos/lugares'
+import { useTextos } from './contexto'
+import { Deslizar, type Busca } from './Deslizar'
+import { Detalhes } from './Detalhes'
+import { DeuMatch } from './DeuMatch'
+import { Inicio } from './Inicio'
+import { Lista, type Escolha } from './Lista'
+import { Matches } from './Matches'
+import { useNavegacao, type Passo, type Tela } from './navegacao'
+
+interface Aviso {
+  texto: string
+  desfazer?: () => void
+}
+const armazenamento = criarArmazenamento()
+const guardado = armazenamento.ler()
+const SEM_LUGARES: Lugar[] = []
+
+/** As viagens, sempre iguais na tela e no aparelho. A primeira é a que está aberta. */
+function useViagens(aoNaoGuardar: () => void) {
+  const [viagens, setViagens] = useState(guardado.viagens)
+  const agora = useRef(viagens)
+  const guardar = useCallback((v: Viagem) => {
+    if (!armazenamento.salvar(v)) aoNaoGuardar()
+    agora.current = armazenamento.ler().viagens
+    setViagens(agora.current)
+  }, [aoNaoGuardar])
+  /** Parte sempre da versão mais nova: um voto dado durante a busca não se perde. */
+  const mudar = useCallback((id: string, f: (v: Viagem) => Viagem) => {
+    const v = agora.current.find((x) => x.id === id)
+    if (v) guardar(f(v))
+  }, [guardar])
+  return { viagens, guardar, mudar }
+}
+
+export function App() {
+  const { idioma, t } = useTextos()
+  const { local, ir, voltar } = useNavegacao()
+  const [escolha, setEscolha] = useState<Escolha>({})
+  const [aviso, setAviso] = useState<Aviso | undefined>(() => (guardado.descartadas > 0 ? { texto: t.avisos.descartadas(guardado.descartadas) } : undefined))
+  const avisarSemGuardar = useCallback(() => setAviso({ texto: t.avisos.semGuardar }), [t])
+  const { viagens, guardar, mudar } = useViagens(avisarSemGuardar)
+  const [buscas, setBuscas] = useState<Record<string, Busca>>({})
+  const emCurso = useRef(new Set<string>())
+  const principal = useRef<HTMLElement>(null)
+
+  const viagem = viagens[0]
+  const tela: Tela = viagem ? local.tela : 'inicio'
+  const painel = local.painel
+
+  const procurar = useCallback(async (v: Viagem) => {
+    if (emCurso.current.has(v.id)) return
+    emCurso.current.add(v.id)
+    const marcar = (b: Busca) => setBuscas((x) => ({ ...x, [v.id]: b }))
+    try {
+      let { lugares } = v
+      if (lugares.length === 0) {
+        marcar('buscando')
+        lugares = await buscarLugares(v.destino, v.idiomaLugares, undefined, repetidosDoCatalogo(v.destino.idGeonames))
+        mudar(v.id, (x) => ({ ...x, lugares }))
+      }
+      marcar('pronta')
+      const completos = await completarLugares(lugares, v.idiomaLugares)
+      if (completos !== lugares) mudar(v.id, (x) => ({ ...x, lugares: completos }))
+    } catch {
+      marcar('falha')
+    } finally {
+      emCurso.current.delete(v.id)
+    }
+  }, [mudar])
+
+  // Ao abrir o app ou trocar de viagem, busca o que ainda falta dela.
+  useEffect(() => {
+    const aberta = armazenamento.ler().viagens[0]
+    if (aberta) void procurar(aberta)
+  }, [viagem?.id, procurar])
+
+  // Quem usa leitor de tela ouve o título da tela nova.
+  const telaAnterior = useRef(tela)
+  useEffect(() => {
+    if (telaAnterior.current === tela) return
+    telaAnterior.current = tela
+    window.scrollTo(0, 0)
+    principal.current?.querySelector('h1')?.focus()
+  }, [tela])
+
+  const doCatalogo = useMemo(() => (viagem ? lugaresDoCatalogo(viagem.destino.idGeonames, idioma) : SEM_LUGARES), [viagem, idioma])
+  const todos = useMemo(() => [...doCatalogo, ...(viagem?.lugares ?? [])], [doCatalogo, viagem])
+  const deck = useMemo(() => (viagem ? baralho(viagem, doCatalogo, viagem.lugares) : SEM_LUGARES), [viagem, doCatalogo])
+  const escolhidos = useMemo(() => (viagem ? matches(viagem, todos) : SEM_LUGARES), [viagem, todos])
+
+  const navegar = (para: Tela) => {
+    setAviso(undefined)
+    ir({ tela: para })
+  }
+  const partir = useCallback((destino: Destino, trocar = false) => {
+    // Cidade que já tem viagem continua de onde parou, com os votos dados.
+    const existente = armazenamento.ler().viagens.find((v) => v.destino.idGeonames === destino.idGeonames)
+    setAviso(undefined)
+    guardar(existente ?? novaViagem(destino, idioma, dataLocal(new Date()), crypto.randomUUID()))
+    ir({ tela: 'deslizar' }, trocar)
+  }, [guardar, idioma, ir])
+  const concluir = useCallback((d: Destino) => partir(d, true), [partir])
+  const escolher = useCallback((e: Escolha, proximo: Passo) => {
+    setEscolha(e)
+    ir({ tela: 'inicio', painel: { tipo: 'lista', passo: proximo } }, true)
+  }, [ir])
+
+  const darVoto = (lugar: Lugar, valor: Voto['valor'], noPainel = false) => {
+    if (!viagem) return
+    setAviso(undefined) // Antes de guardar, para não apagar o aviso de que não deu para guardar.
+    mudar(viagem.id, (v) => votar(v, lugar.id, valor))
+    if (valor === 'quero' && escolhidos.length === 0) ir({ tela: 'deslizar', painel: { tipo: 'match', lugarId: lugar.id } }, noPainel)
+    else if (noPainel) voltar()
+  }
+  const tirarMatch = (lugar: Lugar) => {
+    if (!viagem) return
+    const antes = viagem.votos
+    mudar(viagem.id, (v) => desfazerVoto(v, lugar.id))
+    setAviso({
+      texto: t.matches.removido(lugar.nome),
+      desfazer: () => {
+        mudar(viagem.id, (v) => ({ ...v, votos: antes }))
+        setAviso(undefined)
+      },
+    })
+  }
+
+  const lugarDoPainel = painel && painel.tipo !== 'lista' ? todos.find((l) => l.id === painel.lugarId) : undefined
+  const abas = [
+    { tela: 'inicio', nome: t.abas.inicio, Icone: House },
+    { tela: 'deslizar', nome: t.abas.deslizar, Icone: Layers },
+    { tela: 'matches', nome: t.abas.matches, Icone: Heart },
+  ] as const
+
+  return (
+    <div className="app">
+      <main ref={principal} className={tela}>
+        {tela === 'inicio' && (
+          <Inicio
+            escolha={escolha}
+            atual={viagem}
+            aoAbrirLista={(passo) => ir({ tela: 'inicio', painel: { tipo: 'lista', passo } })}
+            aoPartir={partir}
+            aoContinuar={() => navegar('deslizar')}
+          />
+        )}
+        {tela === 'deslizar' && viagem && (
+          <Deslizar
+            key={viagem.id}
+            viagem={viagem}
+            deck={deck}
+            total={todos.length}
+            busca={buscas[viagem.id] ?? 'buscando'}
+            quantosMatches={escolhidos.length}
+            ativa={!painel}
+            aoVotar={darVoto}
+            aoDesfazer={() => mudar(viagem.id, desfazerUltimo)}
+            aoDetalhar={(l) => ir({ tela, painel: { tipo: 'detalhes', lugarId: l.id } })}
+            aoTentar={() => void procurar(viagem)}
+            aoVerMatches={() => navegar('matches')}
+            aoTrocarCidade={() => navegar('inicio')}
+          />
+        )}
+        {tela === 'matches' && (
+          <Matches
+            cidade={viagem?.destino.nome}
+            lugares={escolhidos}
+            aoAbrir={(l) => ir({ tela, painel: { tipo: 'detalhes', lugarId: l.id } })}
+            aoDesfazer={tirarMatch}
+            aoDeslizar={() => navegar('deslizar')}
+          />
+        )}
+      </main>
+
+      <div className="avisos" role="status">
+        {aviso && (
+          <div className="aviso">
+            <span>{aviso.texto}</span>
+            {aviso.desfazer && <button type="button" onClick={aviso.desfazer}>{t.comum.desfazer}</button>}
+            <button type="button" aria-label={t.comum.fechar} onClick={() => setAviso(undefined)}><X aria-hidden="true" size={18} /></button>
+          </div>
+        )}
+      </div>
+
+      <nav className="abas" aria-label={t.abas.rotulo}>
+        {abas.map(({ tela: destino, nome, Icone }) => (
+          <button key={destino} type="button" aria-current={tela === destino ? 'page' : undefined} disabled={destino !== 'inicio' && !viagem} onClick={() => tela !== destino && navegar(destino)}>
+            <Icone aria-hidden="true" /> {nome}
+          </button>
+        ))}
+      </nav>
+
+      {painel?.tipo === 'lista' && tela === 'inicio' && <Lista passo={escolha.pais ? painel.passo : 'pais'} escolha={escolha} aoEscolher={escolher} aoConcluir={concluir} aoFechar={voltar} />}
+      {painel?.tipo === 'detalhes' && lugarDoPainel && viagem && (
+        <Detalhes
+          lugar={lugarDoPainel}
+          destino={viagem.destino}
+          aoVotar={viagem.votos.some((x) => x.lugarId === lugarDoPainel.id) ? undefined : (valor) => darVoto(lugarDoPainel, valor, true)}
+          aoFechar={voltar}
+        />
+      )}
+      {painel?.tipo === 'match' && lugarDoPainel && <DeuMatch lugar={lugarDoPainel} aoContinuar={voltar} aoVerMatches={() => ir({ tela: 'matches' }, true)} />}
+    </div>
+  )
+}

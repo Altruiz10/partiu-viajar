@@ -5,3 +5,7 @@ playwright-report/
 .env
 .env.*
 .claude/settings.local.json
+public/destinos/
+coverage/
+*.log
+.DS_Store
