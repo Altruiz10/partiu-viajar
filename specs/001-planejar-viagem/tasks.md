@@ -58,8 +58,8 @@ description: "Lista de tarefas do Partiu Viajar"
 - [X] T014 [P] Implementar as contas de data em `src/dominio/datas.ts`; regras em data-model.md: `Viagem.inicio`
 - [X] T015 Implementar o armazenamento validado em `src/servicos/armazenamento.ts` (FR-026, FR-027, FR-042); regras em data-model.md: `Viagem.versao`, `Viagem.id`, `Viagem.inicio`, `Viagem.dias`, `Viagem.companhia`, `Viagem.interesses`, `Viagem.orcamento`, `Viagem.votos`, `Viagem.idiomaLugares`, `Viagem.destino`, `Viagem.lugares`, `Viagem.roteiro`, `Lugar.fotos`
 - [X] T016 [P] Criar os dicionários em `src/idiomas/en.ts`, `src/idiomas/pt.ts` e `src/idiomas/es.ts`, com o inglês como molde, e os formatos em `src/idiomas/formatos.ts` (FR-029, FR-031)
-- [ ] T017 [P] Criar o visual básico em `src/telas/estilo.css`: cores com contraste AA, temas claro e escuro, fonte e foco visível (FR-041, FR-043)
-- [ ] T018 Criar a estrutura das telas em `src/telas/App.tsx`: abas embaixo, avisos com "Desfazer" e botão voltar do celular (FR-043)
+- [X] T017 [P] Criar o visual básico em `src/telas/estilo.css`: cores com contraste AA, temas claro e escuro, fonte e foco visível (FR-041, FR-043)
+- [X] T018 Criar a estrutura das telas em `src/telas/App.tsx`: abas embaixo, avisos com "Desfazer" e botão voltar do celular (FR-043)
 
 **Checkpoint**: catálogo, cidades, armazenamento e dicionários prontos e testados
 
@@ -73,20 +73,20 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Tests for User Story 1 ⚠️
 
-- [ ] T019 [P] [US1] Escrever os testes que falham do baralho em `tests/unidade/baralho.test.ts` (FR-003, FR-005, FR-007, FR-008), com o caso de mudar o filtro sem perder matches
-- [ ] T020 [P] [US1] Escrever os testes que falham da busca em `tests/unidade/lugares.test.ts`, com respostas gravadas em `tests/apoio/respostas/`: filtro de tipos, 429 com espera, resposta quebrada, foto fora da Wikimedia e autor ausente (FR-006, FR-040, FR-042, contracts/fontes-externas.md)
-- [ ] T021 [P] [US1] Escrever o teste que falha do caminho no navegador em `tests/navegador/deslizar.spec.ts`: três escolhas, voto por gesto, botão e teclado, desfazer, detalhes, cidade vazia, foto que não carrega e fonte fora do ar (FR-001, FR-002, FR-004, FR-010, FR-044, SC-001)
+- [X] T019 [P] [US1] Escrever os testes que falham do baralho em `tests/unidade/baralho.test.ts` (FR-003, FR-005, FR-007, FR-008), com o caso de mudar o filtro sem perder matches
+- [X] T020 [P] [US1] Escrever os testes que falham da busca em `tests/unidade/lugares.test.ts`, com respostas gravadas em `tests/apoio/respostas/`: filtro de tipos, 429 com espera, resposta quebrada, foto fora da Wikimedia e autor ausente (FR-006, FR-040, FR-042, contracts/fontes-externas.md)
+- [X] T021 [P] [US1] Escrever o teste que falha do caminho no navegador em `tests/navegador/deslizar.spec.ts`: três escolhas, voto por gesto, botão e teclado, desfazer, detalhes, cidade vazia, foto que não carrega e fonte fora do ar (FR-001, FR-002, FR-004, FR-010, FR-044, SC-001)
 
 ### Implementation for User Story 1
 
-- [ ] T022 [P] [US1] Implementar o baralho em `src/dominio/baralho.ts`: filtro, ordem, limite por tipo, voto e desfazer (FR-003, FR-005, FR-007, FR-008); regras em data-model.md: `Voto.valor`, `Viagem.votos`, `Lugar.preco`
-- [ ] T023 [P] [US1] Implementar a busca de lugares em `src/servicos/lugares.ts`, conferindo antes os limites de uso da Wikidata (FR-006, FR-009, FR-027, FR-039); regras em data-model.md: `Lugar.id`, `Lugar.nomePt`, `Lugar.duracaoMin`, `Lugar.fotos`, `Lugar.nome`, `Lugar.categorias`, `Lugar.descricao`
-- [ ] T024 [P] [US1] Criar a tela inicial com país, estado, cidade e os quatro atalhos em `src/telas/Inicio.tsx` (FR-001, FR-002, FR-009); regras em data-model.md: `Destino.estado`
-- [ ] T025 [P] [US1] Criar o cartão com gesto, botões e teclado em `src/telas/Cartao.tsx`, com a versão ilustrada para lugar sem foto ou foto que não carrega (FR-004, FR-006, FR-043)
-- [ ] T026 [P] [US1] Criar os detalhes do lugar com preço, dica e créditos em `src/telas/Detalhes.tsx` (FR-008, FR-040)
-- [ ] T027 [US1] Criar a tela de deslizar em `src/telas/Deslizar.tsx`, com espera, falha, fim do baralho e cidade sem lugares (FR-002, FR-003)
-- [ ] T028 [US1] Criar a tela do primeiro match em `src/telas/DeuMatch.tsx` e a grade em `src/telas/Matches.tsx` (FR-010, FR-044)
-- [ ] T029 [US1] Conferir com a Wikidata real em 4 cidades, medir o primeiro cartão com rede 4G simulada (SC-005) e guardar telas e tropeços em `docs/caso/historia-1/`
+- [X] T022 [P] [US1] Implementar o baralho em `src/dominio/baralho.ts`: filtro, ordem, limite por tipo, voto e desfazer (FR-003, FR-005, FR-007, FR-008); regras em data-model.md: `Voto.valor`, `Viagem.votos`, `Lugar.preco`
+- [X] T023 [P] [US1] Implementar a busca de lugares em `src/servicos/lugares.ts`, conferindo antes os limites de uso da Wikidata (FR-006, FR-009, FR-027, FR-039); regras em data-model.md: `Lugar.id`, `Lugar.nomePt`, `Lugar.duracaoMin`, `Lugar.fotos`, `Lugar.nome`, `Lugar.categorias`, `Lugar.descricao`
+- [X] T024 [P] [US1] Criar a tela inicial com país, estado, cidade e os quatro atalhos em `src/telas/Inicio.tsx` (FR-001, FR-002, FR-009); regras em data-model.md: `Destino.estado`
+- [X] T025 [P] [US1] Criar o cartão com gesto, botões e teclado em `src/telas/Cartao.tsx`, com a versão ilustrada para lugar sem foto ou foto que não carrega (FR-004, FR-006, FR-043)
+- [X] T026 [P] [US1] Criar os detalhes do lugar com preço, dica e créditos em `src/telas/Detalhes.tsx` (FR-008, FR-040)
+- [X] T027 [US1] Criar a tela de deslizar em `src/telas/Deslizar.tsx`, com espera, falha, fim do baralho e cidade sem lugares (FR-002, FR-003)
+- [X] T028 [US1] Criar a tela do primeiro match em `src/telas/DeuMatch.tsx` e a grade em `src/telas/Matches.tsx` (FR-010, FR-044)
+- [X] T029 [US1] Conferir com a Wikidata real em 4 cidades, medir o primeiro cartão com rede 4G simulada (SC-005) e guardar telas e tropeços em `docs/caso/historia-1/`
 
 **Checkpoint**: dá para escolher uma cidade e montar a lista de matches. Entrega ao Ruiz
 

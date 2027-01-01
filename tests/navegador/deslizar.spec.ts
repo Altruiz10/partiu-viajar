@@ -50,7 +50,7 @@ test('caso de borda: país sem estados vai direto para a cidade', async ({ page 
   await simularServicos(page)
   await page.goto('/')
   await page.getByRole('button', { name: /^Country/ }).click()
-  await escolher(page, 'monaco', 'Monaco')
+  await escolher(page, 'singapore', 'Singapore')
   await expect(page.getByRole('heading', { name: 'Choose a city' })).toBeVisible()
 })
 
@@ -126,6 +126,7 @@ test('FR-008 e FR-040: detalhes com preço não informado e crédito das fotos',
   await expect(painel.getByRole('link', { name: /Wikimedia Commons/ }).first()).toHaveAttribute('href', /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/)
   await page.keyboard.press('Escape')
   await expect(painel).toBeHidden()
+  await expect(page.getByRole('button', { name: 'Details' })).toBeFocused()
 })
 
 test('FR-043: o botão voltar do celular fecha os detalhes e depois volta de tela', async ({ page }) => {
@@ -174,6 +175,15 @@ test('FR-026: recarregar a página não perde votos', async ({ page }) => {
   await expect.poll(() => nomeDoCartao(page)).toBe(nome)
   await aba(page, 'Matches').click()
   await expect(page.getByTestId('match')).toHaveCount(1)
+})
+
+test('caso de borda: navegador que bloqueia o armazenamento funciona e avisa', async ({ page }) => {
+  await page.addInitScript(() => Object.defineProperty(window, 'localStorage', { get: () => { throw new DOMException('bloqueado', 'SecurityError') } }))
+  await simularServicos(page)
+  await irParaORio(page)
+  await page.getByRole('button', { name: 'Pass', exact: true }).click()
+  await expect(page.getByText('This browser is not saving data.', { exact: false })).toBeVisible()
+  await expect(cartao(page)).toBeVisible()
 })
 
 test('caso de borda: cidade sem lugares avisa e oferece outra', async ({ page }) => {

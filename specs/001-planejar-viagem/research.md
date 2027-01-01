@@ -37,6 +37,10 @@ Testes feitos em 2026-12-31, a partir de um servidor na nuvem, não de um celula
 - **Alternativas descartadas**: Google Places (pago e exige servidor para esconder a chave) e OpenStreetMap (quase sem fotos).
 - **Risco**: serviço público sem garantia. Mitigação: uma consulta por cidade, resultado guardado na viagem, espera indicada pela fonte quando
   ela recusar, e botão "Tentar de novo". A página oficial com os limites de uso não abriu durante a pesquisa; ela será conferida na construção.
+- **Conferido na construção (2027-01-01)**: a página de limites continuou sem abrir. Uma mensagem da
+  [lista técnica da Wikimedia](https://www.mail-archive.com/wikitech-l@lists.wikimedia.org/msg97211.html), de março de 2026, fala em centenas de chamadas por hora
+  para quem não se identifica. Na prática, as APIs da Wikipédia e do Commons recusaram as chamadas do servidor de construção, que divide o endereço de internet com outros,
+  e a consulta da Wikidata não. Por isso os nomes passaram a vir da consulta, e o primeiro cartão deixou de depender das APIs.
 
 ## 4. Países, estados e cidades: GeoNames
 

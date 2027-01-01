@@ -1,0 +1,32 @@
+import type { Categoria, TipoDeLugar } from '../dominio/tipos'
+
+/** Interesses e tempo de visita por tipo, quando a fonte não informa. O tempo é estimativa do app. */
+export const PERFIL: Record<TipoDeLugar, { categorias: Categoria[]; duracaoMin: number }> = {
+  museu: { categorias: ['cultura'], duracaoMin: 90 },
+  teatro: { categorias: ['cultura', 'entretenimento'], duracaoMin: 60 },
+  estadio: { categorias: ['entretenimento'], duracaoMin: 60 },
+  templo: { categorias: ['cultura'], duracaoMin: 45 },
+  biblioteca: { categorias: ['cultura'], duracaoMin: 45 },
+  palacio: { categorias: ['cultura'], duracaoMin: 75 },
+  forte: { categorias: ['cultura'], duracaoMin: 75 },
+  ruina: { categorias: ['cultura'], duracaoMin: 60 },
+  monumento: { categorias: ['cultura'], duracaoMin: 30 },
+  praca: { categorias: ['cultura', 'entretenimento'], duracaoMin: 30 },
+  ponte: { categorias: ['cultura'], duracaoMin: 30 },
+  edificio: { categorias: ['cultura', 'entretenimento'], duracaoMin: 45 },
+  bairro: { categorias: ['cultura', 'entretenimento'], duracaoMin: 90 },
+  cemiterio: { categorias: ['cultura'], duracaoMin: 45 },
+  praia: { categorias: ['natureza', 'bemEstar'], duracaoMin: 120 },
+  cachoeira: { categorias: ['natureza', 'bemEstar'], duracaoMin: 120 },
+  montanha: { categorias: ['natureza'], duracaoMin: 120 },
+  ilha: { categorias: ['natureza'], duracaoMin: 150 },
+  lago: { categorias: ['natureza', 'bemEstar'], duracaoMin: 60 },
+  parque: { categorias: ['natureza', 'bemEstar'], duracaoMin: 75 },
+  mirante: { categorias: ['cultura', 'entretenimento'], duracaoMin: 45 },
+  aquarioZoo: { categorias: ['entretenimento', 'natureza'], duracaoMin: 120 },
+  diversao: { categorias: ['entretenimento'], duracaoMin: 180 },
+  restaurante: { categorias: ['comida'], duracaoMin: 75 },
+  mercado: { categorias: ['comida', 'compras'], duracaoMin: 60 },
+  loja: { categorias: ['compras'], duracaoMin: 75 },
+  atracao: { categorias: ['entretenimento'], duracaoMin: 60 },
+}

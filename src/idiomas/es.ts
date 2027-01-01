@@ -12,7 +12,6 @@ export const es: Textos = {
     escolherPais: 'Elige un país',
     escolherEstado: 'Elige un estado o región',
     escolherCidade: 'Elige una ciudad',
-    semEstados: 'Este país no tiene estados en la lista',
     atalhos: 'O empieza por una de estas',
     continuar: (cidade) => `Seguir con ${cidade}`,
     creditoCidades: 'Lista de ciudades: GeoNames, CC BY 4.0',
@@ -48,7 +47,6 @@ export const es: Textos = {
     fimTitulo: 'Ya lo viste todo',
     fimTexto: (n) => (n === 1 ? 'Tienes 1 match en esta ciudad.' : `Tienes ${n} matches en esta ciudad.`),
     verMatches: 'Ver mis matches',
-    semViagem: 'Elige una ciudad para empezar a deslizar.',
   },
   match: {
     titulo: '¡Es un match!',

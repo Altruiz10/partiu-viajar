@@ -58,6 +58,7 @@ const estragos: [string, (v: Record<string, unknown>) => unknown][] = [
   ['dois votos no mesmo lugar', (v) => ({ ...v, votos: [{ lugarId: 'Q1', valor: 'quero' }, { lugarId: 'Q1', valor: 'passo' }] })],
   ['foto de fora da Wikimedia', (v) => ({ ...v, lugares: [lugar('Q1', { fotos: [{ url: 'https://exemplo.com/a.jpg', pagina: 'https://commons.wikimedia.org/wiki/File:A.jpg' }] })] })],
   ['link de foto que executa código', (v) => ({ ...v, lugares: [lugar('Q1', { fotos: [{ url: 'https://upload.wikimedia.org/a.jpg', pagina: 'javascript:alert(1)' }] })] })],
+  ['link de texto que executa código', (v) => ({ ...v, lugares: [lugar('Q1', { paginaTexto: 'javascript:alert(1)' })] })],
   ['lugar repetido', (v) => ({ ...v, lugares: [lugar('Q1'), lugar('Q1')] })],
   ['roteiro sem paradas', (v) => ({ ...v, roteiro: { dias: [{}] } })],
   ['tarefa sem texto', (v) => ({ ...v, tarefas: [{ feita: true }] })],

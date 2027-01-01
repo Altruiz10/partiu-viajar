@@ -13,7 +13,6 @@ export const en = {
     escolherPais: 'Choose a country',
     escolherEstado: 'Choose a state or region',
     escolherCidade: 'Choose a city',
-    semEstados: 'This country has no states on the list',
     atalhos: 'Or start with one of these',
     continuar: (cidade: string) => `Keep planning ${cidade}`,
     creditoCidades: 'City list: GeoNames, CC BY 4.0',
@@ -49,7 +48,6 @@ export const en = {
     fimTitulo: 'You have seen it all',
     fimTexto: (n: number) => (n === 1 ? 'You have 1 match in this city.' : `You have ${n} matches in this city.`),
     verMatches: 'See my matches',
-    semViagem: 'Choose a city to start swiping.',
   },
   match: {
     titulo: 'It’s a match!',

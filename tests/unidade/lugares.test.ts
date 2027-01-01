@@ -41,7 +41,13 @@ describe('FR-006: só lugar turístico, com nome, foto e localização', () => {
   })
   test('FR-035: guarda o nome em português ao lado do nome no idioma', async () => {
     const igreja = (await buscarLugares(OURO_PRETO, 'en', fonte().deps)).find((l) => l.id === 'Q2337984')!
-    expect(igreja).toMatchObject({ tipo: 'templo', nome: 'Church of Saint Francis of Assisi (Ouro Preto)', nomePt: 'Igreja de São Francisco de Assis (Ouro Preto)' })
+    expect(igreja).toMatchObject({ tipo: 'templo', nome: 'Church of Saint Francis of Assisi (Ouro Preto)', nomePt: 'Igreja São Francisco de Assis' })
+  })
+  test('FR-035: sem nome do Brasil, vale o de Portugal', async () => {
+    const textos = gravada('textos')
+    textos.results.bindings = textos.results.bindings.filter((b: { lingua?: { value: string } }) => b.lingua?.value !== 'pt-br')
+    const ls = await buscarLugares(OURO_PRETO, 'en', fonte({ textos: () => json(textos) }).deps)
+    expect(ls.find((l) => l.id === 'Q2337984')!.nomePt).toBe('Igreja de São Francisco de Assis (Ouro Preto)')
   })
   test('FR-009: lugar que já está no catálogo não se repete', async () => {
     const ls = await buscarLugares(OURO_PRETO, 'en', fonte().deps, new Set(['Q2337984']))

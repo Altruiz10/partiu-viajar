@@ -152,3 +152,31 @@ specify version   # 1.5.1, chamado de fora da pasta do projeto
 
 ## Aprovação da etapa 5 (2027-01-01, 18:01)
 - O Ruiz aprovou a lista de tarefas e as duas correções. Começa o código.
+
+## História 1: escolher a cidade e deslizar (2027-01-01)
+```text
+/speckit-implement Fases 1, 2 e 3. Parar no checkpoint da história 1
+npm run destinos          # lista de países, estados e cidades
+node scripts/gerar-tipos.mjs
+npm run check
+npm run test:e2e
+```
+- Feito: tarefas T001 a T029. Os testes entraram em envios próprios, antes do código. Na primeira execução, falharam porque o código ainda não existia.
+- **Reaproveitado da primeira versão**, por decisão do Ruiz: nomes, descrições, dicas, preços, durações, localizações e categorias dos 83 lugares, e 143 fotos com
+  créditos. O tipo de cada lugar e a ligação com a Wikidata são novos. Os campos "combina com" e "melhor momento" não vieram: não estão no modelo de dados.
+- **Tempo até o primeiro cartão**, com a Wikidata real e rede 4G simulada por cálculo (1,6 Mb/s), uma tentativa por cidade: Ouro Preto 1,3 s; Lisboa 1,9 s;
+  Londres 5,3 s; Tóquio 5,4 s. O limite é 10 s. Falta medir em celular de verdade, e com 10 tentativas, para provar o "9 em cada 10" do SC-005.
+- **Tropeço 10:** a lista de cidades chamava os Estados Unidos de "United States" em português, e Nova York de "Nova Iorque". Os países passaram a vir do próprio Node.
+- **Tropeço 11:** a Wikipédia e o Commons recusaram as chamadas deste servidor (erro 429). No navegador é pior: a recusa chega sem permissão de leitura, e o app não
+  consegue ver quanto esperar. O plano mudou: os nomes vêm junto da consulta da Wikidata, e o primeiro cartão não depende mais dessas duas fontes.
+- **Tropeço 12:** pedir lugares e textos em uma consulta só levou 11,5 s em Londres. Em duas consultas, cerca de 4 s.
+- **Tropeço 13:** um teste esperava o nome da igreja escrito em Portugal, e a fonte tinha também o nome usado no Brasil. O teste foi corrigido, porque o nome do Brasil
+  serve melhor ao motorista.
+- **Tropeço 14:** o teste de "país sem estados" usava Mônaco, que tem um. Passou a usar Singapura.
+- **Tropeço 15:** o aviso "este navegador não está guardando dados" cobria os botões de voto. Um teste no navegador pegou; o aviso foi para o topo.
+- **Tropeço 16:** o verificador de acessibilidade achou uma galeria de fotos que o teclado não alcançava. Corrigida.
+- **Requisito esclarecido:** em Ouro Preto, 36 dos 80 lugares são igrejas. O FR-007 podia ser lido como "jogue fora o excesso". Ficou: as igrejas se intercalam com
+  os outros tipos e o excesso vai para o fim.
+- **Não conferido:** fotos de cidades fora do catálogo abertas direto do Commons em um navegador, por causa do tropeço 11; gesto com o dedo em aparelho real; leitor de tela.
+- Telas em `docs/caso/historia-1/`.
+- **Situação:** aguarda a revisão do Ruiz.

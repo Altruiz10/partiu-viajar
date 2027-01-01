@@ -1,6 +1,6 @@
 [
-  {"idGeonames":3451190,"codigoPais":"BR","lat":-22.90642,"lng":-43.18223,"nome":{"en":"Rio de Janeiro","pt":"Rio de Janeiro","es":"Río de Janeiro"},"estado":{"en":"Rio de Janeiro","pt":"Rio de Janeiro","es":"Río de Janeiro"},"pais":{"en":"Brazil","pt":"Brasil","es":"Brasil"},"capa":"cristo"},
-  {"idGeonames":3448439,"codigoPais":"BR","lat":-23.5475,"lng":-46.63611,"nome":{"en":"São Paulo","pt":"São Paulo","es":"São Paulo"},"estado":{"en":"São Paulo","pt":"São Paulo","es":"São Paulo"},"pais":{"en":"Brazil","pt":"Brasil","es":"Brasil"},"capa":"masp"},
+  {"idGeonames":3451190,"codigoPais":"BR","lat":-22.90642,"lng":-43.18223,"nome":{"en":"Rio de Janeiro","pt":"Rio de Janeiro","es":"Río de Janeiro"},"estado":{"en":"Rio de Janeiro","pt":"Rio de Janeiro","es":"Río de Janeiro"},"pais":{"en":"Brazil","pt":"Brasil","es":"Brasil"},"capa":"copa"},
+  {"idGeonames":3448439,"codigoPais":"BR","lat":-23.5475,"lng":-46.63611,"nome":{"en":"São Paulo","pt":"São Paulo","es":"São Paulo"},"estado":{"en":"São Paulo","pt":"São Paulo","es":"São Paulo"},"pais":{"en":"Brazil","pt":"Brasil","es":"Brasil"},"capa":"luz"},
   {"idGeonames":2988507,"codigoPais":"FR","lat":48.85341,"lng":2.3488,"nome":{"en":"Paris","pt":"Paris","es":"París"},"estado":{"en":"Île-de-France","pt":"Ilha de França","es":"Isla de Francia"},"pais":{"en":"France","pt":"França","es":"Francia"},"capa":"eiffel"},
   {"idGeonames":5128581,"codigoPais":"US","lat":40.71427,"lng":-74.00597,"nome":{"en":"New York City","pt":"Nova York","es":"Nueva York"},"estado":{"en":"New York","pt":"Nova York","es":"Nueva York"},"pais":{"en":"United States","pt":"Estados Unidos","es":"Estados Unidos"},"capa":"bbridge"}
 ]

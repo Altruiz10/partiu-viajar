@@ -44,6 +44,8 @@ export interface Lugar {
   lat: number
   lng: number
   descricao?: string
+  /** Artigo da Wikipédia de onde vem o resumo, para o crédito. */
+  paginaTexto?: string
   dica?: string
   /** Ausente quer dizer "não informado" (FR-008). */
   preco?: Preco

@@ -156,7 +156,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 - **FR-004**: A pessoa DEVE poder votar por gesto, por botão e por teclado.
 - **FR-005**: Desfazer DEVE restaurar exatamente a situação anterior ao último voto.
 - **FR-006**: Cada lugar DEVE ter nome, ao menos uma foto e localização. Lugar extinto ou sem interesse turístico NÃO DEVE aparecer. Exceção: 10 lugares do catálogo próprio não têm foto livre e aparecem com um cartão ilustrado, marcado como "sem foto".
-- **FR-007**: Nenhum tipo de lugar DEVE ocupar mais de um quarto do baralho quando houver outros tipos disponíveis.
+- **FR-007**: Enquanto houver outros tipos disponíveis, nenhum tipo de lugar DEVE ocupar mais de um quarto dos cartões já mostrados. O que exceder fica para o fim do baralho; nenhum lugar é descartado por isso.
 - **FR-008**: Lugar sem preço conhecido DEVE passar em qualquer orçamento e aparecer como "Preço não informado".
 - **FR-009**: Rio de Janeiro, São Paulo, Paris e Nova York DEVEM aparecer como atalhos na tela inicial e ter lugares com dicas próprias. Esses lugares, dicas e fotos, com seus créditos, são reaproveitados da primeira versão, por decisão do Ruiz.
 - **FR-043**: O visual DEVE seguir o jeito dos aplicativos de encontros: foto em destaque, botões grandes de aceitar e recusar e abas embaixo. Marca, ícone, textos e imagens são próprios ou licenciados.
