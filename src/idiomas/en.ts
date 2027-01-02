@@ -170,6 +170,23 @@ export const en = {
     licencaNaPagina: 'license on the photo page',
     descricaoPeloTipo: (tipo: string, cidade: string) => `${tipo} in the ${cidade} area.`,
   },
+  rota: {
+    abrir: 'Open route in Google Maps',
+    abrirLugar: 'Open in Google Maps',
+    parte: (n: number, total: number) => `Route in Google Maps, part ${n} of ${total}`,
+    emendam: 'Each part starts where the previous one ends.',
+  },
+  brasil: {
+    guia: 'Brazil: before you go',
+    guiaTexto: 'Visa, money, safety and emergency numbers. Works offline.',
+    emergencia: 'Emergency numbers',
+    fontes: 'Sources:',
+    conferido: (data: string) => `Checked on ${data}.`,
+    confirme: 'Rules change. Confirm at the source before you travel.',
+    motorista: 'Show to driver',
+    ouvir: (texto: string) => `Listen: ${texto}`,
+    semVoz: 'This device has no Portuguese voice, so there is no button to listen. Show the screen to the driver.',
+  },
   avisos: {
     semTraducao: 'No connection to the source: the places are still in the previous language. We will try again.',
     descartadas: (n: number) => (n === 1 ? '1 saved trip was damaged and could not be opened.' : `${n} saved trips were damaged and could not be opened.`),

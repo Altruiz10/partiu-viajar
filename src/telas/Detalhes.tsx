@@ -1,4 +1,4 @@
-import { Heart, X } from 'lucide-react'
+import { Car, Heart, X } from 'lucide-react'
 import type { Destino, Foto, Lugar, Voto } from '../dominio/tipos'
 import { duracao } from '../idiomas/formatos'
 import { Etiquetas } from './Cartao'
@@ -21,10 +21,12 @@ interface Props {
   destino: Destino
   /** Ausente quando o lugar já tem voto. */
   aoVotar?: (valor: Voto['valor']) => void
+  /** Só em viagem no Brasil. */
+  aoMostrar?: () => void
   aoFechar: () => void
 }
 
-export function Detalhes({ lugar, destino, aoVotar, aoFechar }: Props) {
+export function Detalhes({ lugar, destino, aoVotar, aoMostrar, aoFechar }: Props) {
   const { idioma, t } = useTextos()
   const { fotos, falhou } = useFotos(lugar)
   return (
@@ -40,6 +42,7 @@ export function Detalhes({ lugar, destino, aoVotar, aoFechar }: Props) {
         <Etiquetas lugar={lugar} />
         <p>{lugar.descricao ?? t.detalhes.descricaoPeloTipo(t.tipos[lugar.tipo], destino.nome)}</p>
         {lugar.dica && <p className="dica"><strong>{t.detalhes.dica}:</strong> {lugar.dica}</p>}
+        {aoMostrar && <button type="button" className="botao neutro" onClick={aoMostrar}><Car aria-hidden="true" size={20} /> {t.brasil.motorista}</button>}
         <dl>
           <div><dt>{t.detalhes.preco}</dt><dd>{lugar.preco === undefined ? t.precoNaoInformado : t.precos[lugar.preco]}</dd></div>
           <div><dt>{t.detalhes.visita}</dt><dd>{duracao(lugar.duracaoMin, idioma)} <small>({t.detalhes.estimativa})</small></dd></div>

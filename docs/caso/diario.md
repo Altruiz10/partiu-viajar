@@ -248,3 +248,21 @@ npm run test:e2e
   cidade errada.
 - **Não conferido:** revisão dos textos em espanhol por uma pessoa que fale o idioma; leitor de tela com as três vozes.
 - Telas em `docs/caso/historia-4/`.
+
+## História 5: recursos do Brasil (2027-01-02)
+```text
+npm run check
+npm run test:e2e
+```
+- Feito: tarefas T059 a T063 e T065 a T067. Os testes entraram em envio próprio, falhando, antes do código.
+- Cada frase do guia foi comparada com a fonte que aparece embaixo dela. Algumas páginas foram lidas em cópia guardada pela ferramenta de leitura, a mais antiga de outubro
+  de 2026, e três não informam a data da cópia.
+- **Achado 1:** as fontes discordam sobre a febre amarela. O Smartraveller, da Austrália, diz que o certificado pode ser exigido na entrada; o Ministério da Saúde diz que o
+  Brasil não exige. O guia segue o Ministério, que é quem define a regra.
+- **Achado 2:** frases comuns em guias de viagem ficaram de fora por falta de fonte, como "prefira caixas eletrônicos dentro de bancos".
+- **Achado 3:** as páginas de visto do Itamaraty barram leitura automática. A regra do visto eletrônico foi conferida no site oficial do pedido.
+- **Tropeço 26:** o teste da rota repetiu o tropeço 18, a importação errada da biblioteca de testes por propriedades. Registrar um erro não basta para não repeti-lo.
+- **Tropeço 27:** a foto dos detalhes encolhia para uma faixa fina quando o painel tinha muito conteúdo. Nenhum teste via; a tela registrada mostrou. Corrigido, com teste.
+- **Pendente (T064):** a dica de tomada e voltagem foi enviada ao Ruiz e não está no app nem neste repositório. Um teste registra que só ela falta.
+- **Não conferido:** links do Google Maps em celular de verdade, voz em aparelho de verdade e revisão do espanhol por falante do idioma.
+- Telas em `docs/caso/historia-5/`.

@@ -110,7 +110,7 @@ main.deslizar { height: calc(100dvh - 64px - env(safe-area-inset-bottom)); flex:
 .lista li[aria-selected='true'] { box-shadow: inset 0 0 0 2px var(--info); }
 
 .detalhes[open] { max-height: 92dvh; display: flex; flex-direction: column; border-radius: 26px 26px 0 0; animation: subir 0.25s ease-out; }
-.corpo { overflow-y: auto; display: grid; gap: 14px; padding: 2px 16px 20px; line-height: 1.5; overscroll-behavior: contain; }
+.corpo { overflow-y: auto; display: grid; grid-auto-rows: max-content; gap: 14px; padding: 2px 16px 20px; line-height: 1.5; overscroll-behavior: contain; }
 .corpo:focus-visible, .fotos:focus-visible { outline-offset: -3px; }
 .fotos { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; border-radius: 18px; }
 .fotos img, .fotos .sem-foto { flex: 0 0 100%; width: 100%; aspect-ratio: 16 / 10; border-radius: 18px; scroll-snap-align: center; background: var(--superficie); }
@@ -294,3 +294,24 @@ input[type='checkbox'], input[type='radio'] { flex: none; width: 20px; height: 2
 .chamada .idiomas { background: rgb(120 10 40 / 0.55); }
 .chamada .idiomas button { color: #fff; }
 .chamada .idiomas button[aria-pressed='true'] { background: #fff; color: #b00e45; }
+
+/* Brasil e rota */
+a.botao { color: inherit; text-decoration: none; text-align: center; }
+.rota { display: grid; gap: 10px; }
+.guia { padding: 14px 16px; }
+.guia svg { flex: none; color: var(--marca); }
+.guia > span { flex: 1; min-width: 0; }
+.assunto { display: grid; gap: 8px; }
+.assunto h3 { margin: 6px 0 0; font-size: 1.1rem; }
+.pontos { display: grid; gap: 8px; padding-left: 20px; list-style: disc; }
+.telefones { display: grid; gap: 8px; }
+.telefones a { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 14px; border-radius: 14px; background: var(--superficie); color: inherit; text-decoration: none; }
+.telefones svg { flex: none; color: var(--sim); }
+.destino { display: flex; align-items: center; gap: 12px; padding: 22px 18px; border-radius: 20px; background: var(--superficie); }
+.destino p { flex: 1; min-width: 0; font-size: 2.1rem; font-weight: 800; line-height: 1.12; overflow-wrap: anywhere; }
+.destino .redondo { background: var(--fundo); }
+.frases { display: grid; }
+.frases li { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid color-mix(in srgb, var(--borda) 35%, transparent); }
+.frases span { flex: 1; min-width: 0; }
+.frases strong, .frases small { display: block; }
+.frases small { color: var(--apoio); font-size: 0.92rem; }

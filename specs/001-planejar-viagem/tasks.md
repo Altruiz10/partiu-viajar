@@ -177,18 +177,18 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Tests for User Story 5 ⚠️
 
-- [ ] T059 [P] [US5] Escrever os testes que falham da rota em `tests/unidade/rota.test.ts`: 1, 5, 6, 8 e 9 paradas, partes que se emendam e a pé ou de carro (FR-034, contracts/fontes-externas.md)
-- [ ] T060 [P] [US5] Escrever os testes que falham do guia em `tests/unidade/guia.test.ts`: todos os assuntos nos três idiomas, com fonte e data (FR-032, FR-033)
-- [ ] T061 [P] [US5] Escrever o teste que falha das telas em `tests/navegador/brasil.spec.ts`: guia sem internet, ausência fora do Brasil, nome em português e aparelho sem voz (FR-032 a FR-035)
+- [X] T059 [P] [US5] Escrever os testes que falham da rota em `tests/unidade/rota.test.ts`: 1, 5, 6, 8 e 9 paradas, partes que se emendam e a pé ou de carro (FR-034, contracts/fontes-externas.md)
+- [X] T060 [P] [US5] Escrever os testes que falham do guia em `tests/unidade/guia.test.ts`: todos os assuntos nos três idiomas, com fonte e data (FR-032, FR-033)
+- [X] T061 [P] [US5] Escrever o teste que falha das telas em `tests/navegador/brasil.spec.ts`: guia sem internet, ausência fora do Brasil, nome em português e aparelho sem voz (FR-032 a FR-035)
 
 ### Implementation for User Story 5
 
-- [ ] T062 [P] [US5] Implementar os links da rota em `src/dominio/rota.ts` e o botão em `src/telas/Dia.tsx` (FR-034)
-- [ ] T063 [P] [US5] Conferir cada fato do guia na fonte e escrever os textos em `src/dados/guiaBrasil.ts` (FR-032, FR-033)
+- [X] T062 [P] [US5] Implementar os links da rota em `src/dominio/rota.ts` e o botão em `src/telas/Dia.tsx` (FR-034)
+- [X] T063 [P] [US5] Conferir cada fato do guia na fonte e escrever os textos em `src/dados/guiaBrasil.ts` (FR-032, FR-033)
 - [ ] T064 [US5] Enviar ao Ruiz a dica de tomada e voltagem de `src/dados/guiaBrasil.ts` e só mantê-la no app depois da aprovação (FR-033)
-- [ ] T065 [US5] Criar a tela do guia em `src/telas/GuiaBrasil.tsx` (FR-032, FR-033); regras em data-model.md: `Destino.codigoPais`
-- [ ] T066 [P] [US5] Criar as frases em `src/dados/frases.ts`, a voz em `src/servicos/voz.ts` e a tela em `src/telas/Motorista.tsx` (FR-035); regras em data-model.md: `Lugar.nomePt`
-- [ ] T067 [US5] Guardar telas e tropeços em `docs/caso/historia-5/`
+- [X] T065 [US5] Criar a tela do guia em `src/telas/GuiaBrasil.tsx` (FR-032, FR-033); regras em data-model.md: `Destino.codigoPais`
+- [X] T066 [P] [US5] Criar as frases em `src/dados/frases.ts`, a voz em `src/servicos/voz.ts` e a tela em `src/telas/Motorista.tsx` (FR-035); regras em data-model.md: `Lugar.nomePt`
+- [X] T067 [US5] Guardar telas e tropeços em `docs/caso/historia-5/`
 
 **Checkpoint**: recursos do Brasil prontos. Entrega ao Ruiz, com a dica elétrica para revisão
 
