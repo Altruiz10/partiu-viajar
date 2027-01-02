@@ -155,8 +155,8 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Tests for User Story 4 ⚠️
 
-- [ ] T053 [P] [US4] Escrever os testes que falham da tradução de viagem salva em `tests/unidade/traducao.test.ts`: votos, ordem, nota e tarefas iguais; lugar sem texto; sem internet (FR-030, casos de borda)
-- [ ] T054 [P] [US4] Escrever o teste que falha da troca em `tests/navegador/idioma.spec.ts`: abre em inglês em aparelho português, troca, lembra a escolha e muda datas (FR-028, FR-029, FR-031)
+- [X] T053 [P] [US4] Escrever os testes que falham da tradução de viagem salva em `tests/unidade/traducao.test.ts`: votos, ordem, nota e tarefas iguais; lugar sem texto; sem internet (FR-030, casos de borda)
+- [X] T054 [P] [US4] Escrever o teste que falha da troca em `tests/navegador/idioma.spec.ts`: abre em inglês em aparelho português, troca, lembra a escolha e muda datas (FR-028, FR-029, FR-031)
 
 ### Implementation for User Story 4
 
