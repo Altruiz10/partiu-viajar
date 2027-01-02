@@ -56,7 +56,7 @@ Nove de dez ficaram abaixo de 10 s, no limite da meta. Falta medir em 4G, no apa
 - Textos em espanhol lidos por quem fala o idioma.
 - Resumos da Wikipédia e créditos do Commons com o serviço real: eles recusaram as chamadas deste ambiente, e os testes usam respostas gravadas.
 
-## Plano gratuito da Vercel (T080)
+## Hospedagem e termos de uso (T080)
 
 Os [termos](https://vercel.com/legal/terms), seção 4, dizem: "You shall only use the Services under a Hobby plan for your personal or non-commercial use." Eles não definem "comercial".
 O app será bônus de um livro pago, então o uso no plano gratuito é duvidoso. [A mesma dúvida](https://community.vercel.com/t/is-the-hobby-plan-allowed-for-a-free-demo-linked-from-a-paid-tutorial/50951),
@@ -65,7 +65,7 @@ feita no fórum da Vercel, não tinha resposta da empresa na cópia lida.
 | Opção | Custo | Situação |
 |---|---|---|
 | Vercel Pro | US$ 20 por usuário ao mês | permite uso comercial |
-| Cloudflare Pages, gratuito | zero | os limites técnicos atendem; a página de limites não trata de uso comercial, falta ler os termos |
+| Cloudflare Pages, gratuito | zero | os limites técnicos atendem; os [termos](https://www.cloudflare.com/terms-update/) que valem a partir de 15/01/2027 não limitam o plano gratuito a uso não comercial (cópia de 01/01/2027) |
 | Perguntar à Vercel | zero | depende da resposta |
 
 A publicação (T081) espera a decisão do Ruiz.
