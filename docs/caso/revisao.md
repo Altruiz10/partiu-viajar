@@ -18,7 +18,7 @@ Corrigido sem teste próprio: a mensagem de falha da lista de um país podia apa
 
 ## Segurança
 
-- `vercel.json` só deixa o app falar com os endereços do [contrato](../../specs/001-planejar-viagem/contracts/fontes-externas.md). Um teste percorre o app e outro confirma que
+- `public/_headers` só deixa o app falar com os endereços do [contrato](../../specs/001-planejar-viagem/contracts/fontes-externas.md). Um teste percorre o app e outro confirma que
   chamadas, imagens e código de outro endereço são barrados. Não há cookies nem medição de uso.
 - Não há `innerHTML`, `dangerouslySetInnerHTML` nem `eval`. Texto de fora aparece como texto.
 - `npm audit --omit=dev`: nenhuma falha conhecida nas bibliotecas que vão para o site.

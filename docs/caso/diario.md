@@ -300,3 +300,8 @@ npm run test:e2e
 - **Tropeço 32:** dois dos testes novos estavam errados: um não abria a lista de fotos antes de procurá-la, e outro esperava um só resultado onde há dois.
 - **Achado:** os termos do plano gratuito da Vercel limitam a uso pessoal ou não comercial, e o app será bônus de um livro pago. A escolha da hospedagem ficou com o Ruiz.
 - **Falta:** T081, publicar, só com o aval do Ruiz.
+
+## Publicação (2027-01-02)
+- Pergunta ao Ruiz: "Escolher onde publicar o Partiu Viajar". Resposta: **"Cloudflare Pages, grátis"**, a opção recomendada.
+- O plano previa a Vercel, e a leitura dos termos mudou a escolha. As regras de segurança passaram de `vercel.json` para `public/_headers`, sem mudar o conteúdo.
+- A documentação da Cloudflare hoje recomenda o Workers para projetos novos e mantém o Pages. Ficou o Pages, que foi o aprovado e publica um site estático sem arquivo extra.

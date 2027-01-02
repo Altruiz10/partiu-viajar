@@ -68,4 +68,4 @@ feita no fórum da Vercel, não tinha resposta da empresa na cópia lida.
 | Cloudflare Pages, gratuito | zero | os limites técnicos atendem; os [termos](https://www.cloudflare.com/terms-update/) que valem a partir de 15/01/2027 não limitam o plano gratuito a uso não comercial (cópia de 01/01/2027) |
 | Perguntar à Vercel | zero | depende da resposta |
 
-A publicação (T081) espera a decisão do Ruiz.
+Decisão do Ruiz em 2027-01-02: **Cloudflare Pages, grátis**.

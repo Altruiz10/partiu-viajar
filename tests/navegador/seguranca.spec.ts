@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test'
 import { gerar, votarNoRio } from '../apoio/passos'
 import { simularServicos } from '../apoio/servicos'
 
-// A montagem de teste responde com os mesmos cabeçalhos de vercel.json (vite.config.ts).
+// A montagem de teste responde com os mesmos cabeçalhos de public/_headers (vite.config.ts).
 
 test('FR-039: o caminho inteiro não chama nenhum endereço fora do contrato nem esbarra na política de segurança', async ({ page }) => {
   const erros: string[] = []
