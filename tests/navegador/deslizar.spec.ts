@@ -31,8 +31,7 @@ test('SC-001: três escolhas, e o primeiro cartão aparece', async ({ page }) =>
   expect(barrados).toEqual([])
 })
 
-test('FR-001: escolha só com o teclado, e busca sem acento', async ({ page, isMobile }) => {
-  test.skip(isMobile, 'mesmo código nas duas telas; basta o computador')
+test('FR-001: escolha só com o teclado, e busca sem acento', async ({ page }) => {
   await simularServicos(page)
   await page.goto('/')
   await page.getByRole('button', { name: /^Country/ }).press('Enter')
@@ -260,3 +259,13 @@ for (const tema of ['light', 'dark'] as const) {
     await conferir('matches')
   })
 }
+
+test('revisão: se a tabela de tipos não carregar, "Tentar de novo" resolve', async ({ page }) => {
+  await simularServicos(page)
+  let cortes = 0
+  await page.route(/\/assets\/tipos-.*\.js/, (r) => (cortes++ === 0 ? r.abort() : r.continue()))
+  await irParaOuroPreto(page)
+  await page.getByRole('button', { name: 'Try again' }).click()
+  await expect(cartao(page)).toBeVisible()
+  expect(cortes).toBeGreaterThan(1)
+})
