@@ -15,7 +15,6 @@ export const es: Textos = {
     escolherCidade: 'Elige una ciudad',
     atalhos: 'O empieza por una de estas',
     continuar: (cidade) => `Seguir con ${cidade}`,
-    creditoCidades: 'Lista de ciudades: GeoNames, CC BY 4.0',
   },
   lista: {
     buscar: 'Buscar por nombre',
@@ -210,6 +209,14 @@ export const es: Textos = {
         tres: 'Haz clic en “Agregar”. El ícono aparece en el Dock.',
       },
     },
+  },
+  creditos: {
+    titulo: 'Créditos y fuentes',
+    lugares: 'Lugares y descripciones:',
+    cidades: 'Lista de ciudades:',
+    mapas: 'Mapas:',
+    catalogo: (data) => `Los lugares, consejos y fotos de las cuatro ciudades de la pantalla inicial son del ${data}. Horarios y precios cambian: confirma en el sitio oficial.`,
+    fotosDe: (cidade) => `Fotos de ${cidade}`,
   },
   avisos: {
     semTraducao: 'Sin conexión con la fuente: los lugares siguen en el idioma anterior. Lo intentaremos de nuevo.',

@@ -11,6 +11,7 @@ import { protegerDados } from '../servicos/instalacao'
 import { buscarLugares, completarLugares } from '../servicos/lugares'
 import { buscarTraducao } from '../servicos/traducao'
 import { useTextos } from './contexto'
+import { Creditos } from './Creditos'
 import { Deslizar, type Busca } from './Deslizar'
 import { Detalhes } from './Detalhes'
 import { DeuMatch } from './DeuMatch'
@@ -217,6 +218,7 @@ export function App() {
             aoPartir={partir}
             aoContinuar={() => navegar('deslizar')}
             aoInstalar={() => ir({ tela: 'inicio', painel: { tipo: 'instalar' } })}
+            aoVerCreditos={() => ir({ tela: 'inicio', painel: { tipo: 'creditos' } })}
           />
         )}
         {tela === 'deslizar' && viagem && (
@@ -295,6 +297,7 @@ export function App() {
         />
       )}
       {painel?.tipo === 'motorista' && lugarDoPainel && noBrasil && <Motorista lugar={lugarDoPainel} aoFechar={voltar} />}
+      {painel?.tipo === 'creditos' && <Creditos aoFechar={voltar} />}
       {painel?.tipo === 'instalar' && <PassosParaInstalar aoFechar={voltar} />}
       {painel?.tipo === 'guia' && noBrasil && <GuiaBrasil aoFechar={voltar} />}
       {painel?.tipo === 'editar' && viagem && (

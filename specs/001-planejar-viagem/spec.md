@@ -217,7 +217,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 
 | Dado que sai do aparelho | Para onde | Por quê |
 |---|---|---|
-| Localização da cidade escolhida e idioma | Fonte pública de lugares | Buscar os lugares |
+| Localização e código público da cidade escolhida, e idioma | Fonte pública de lugares | Buscar os lugares |
 | Nomes públicos dos lugares | Fonte pública de textos e fotos | Buscar descrição, foto e crédito |
 | Área do mapa vista na tela | Serviço de mapas | Desenhar o mapa |
 | Coordenadas das paradas do dia | Google Maps, só quando a pessoa toca no link | Abrir a rota |

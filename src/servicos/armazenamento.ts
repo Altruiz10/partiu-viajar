@@ -25,6 +25,7 @@ const foto = (x: unknown): x is Foto =>
 
 const lugar = (x: unknown): x is Lugar =>
   objeto(x) && texto(x.id) && um(['catalogo', 'wikidata'], x.origem) && texto(x.nome) && opcional(x.nomePt) &&
+  (x.origem === 'catalogo' || /^Q\d+$/.test(x.id)) && // O código entra nas consultas à Wikidata.
   um(TIPOS_DE_LUGAR, x.tipo) && Array.isArray(x.categorias) && x.categorias.length > 0 && x.categorias.every((c) => um(CATEGORIAS, c)) &&
   noMapa(x) && opcional(x.descricao) && opcional(x.dica) &&
   (x.paginaTexto === undefined || (typeof x.paginaTexto === 'string' && /^https:\/\/[a-z]+\.wikipedia\.org\/wiki\//.test(x.paginaTexto))) && (x.preco === undefined || um([0, 1, 2, 3], x.preco)) &&

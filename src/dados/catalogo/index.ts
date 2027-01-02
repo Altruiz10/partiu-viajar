@@ -4,6 +4,9 @@ import lugares from './lugares.json'
 
 // Lugares, dicas, fotos e créditos vieram da primeira versão do Partiu (FR-009; ver docs/caso/diario.md).
 
+/** Dia em que o catálogo foi trazido da primeira versão. Mudou um lugar, dica ou foto: trocar a data. */
+export const CATALOGO_DE = '2026-12-30'
+
 export interface CidadeDoCatalogo {
   idGeonames: number
   codigoPais: string

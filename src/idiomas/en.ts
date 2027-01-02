@@ -17,7 +17,6 @@ export const en = {
     escolherCidade: 'Choose a city',
     atalhos: 'Or start with one of these',
     continuar: (cidade: string) => `Keep planning ${cidade}`,
-    creditoCidades: 'City list: GeoNames, CC BY 4.0',
   },
   lista: {
     buscar: 'Search by name',
@@ -212,6 +211,14 @@ export const en = {
         tres: 'Click “Add”. The icon appears in the Dock.',
       },
     },
+  },
+  creditos: {
+    titulo: 'Credits and sources',
+    lugares: 'Places and descriptions:',
+    cidades: 'City list:',
+    mapas: 'Maps:',
+    catalogo: (data: string) => `Places, tips and photos of the four cities on the home screen are from ${data}. Hours and prices change: confirm on the official website.`,
+    fotosDe: (cidade: string) => `Photos of ${cidade}`,
   },
   avisos: {
     semTraducao: 'No connection to the source: the places are still in the previous language. We will try again.',

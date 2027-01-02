@@ -158,3 +158,14 @@ describe('FR-040: textos e créditos', () => {
     expect(f.pedidos).toHaveLength(0)
   })
 })
+
+test('revisão: endereço de foto com código de letra inválido não derruba o complemento', async () => {
+  const ruim = lugar('Q1', { fotos: [{ url: 'https://commons.wikimedia.org/wiki/Special:FilePath/100%.jpg?width=960', pagina: 'https://commons.wikimedia.org/wiki/File:100%.jpg' }] })
+  await expect(completarLugares([ruim], 'en', fonte().deps)).resolves.toHaveLength(1)
+})
+
+test('revisão: a própria cidade não vira cartão', async () => {
+  const f = fonte()
+  await buscarLugares({ ...OURO_PRETO, idGeonames: 3941584 }, 'en', f.deps)
+  expect(f.pedidos[0]!.searchParams.get('query')).toContain('MINUS { ?lugar wdt:P1566 "3941584" }')
+})
