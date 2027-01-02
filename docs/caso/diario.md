@@ -286,3 +286,17 @@ npm run test:e2e
 - **Não conferido:** a instalação em Android, iPhone e Mac de verdade. As páginas de ajuda da Apple e do Google não abriram o passo a passo do celular para leitura automática; os passos
   do celular vêm de um guia de terceiros, e os do Mac, da Apple.
 - Telas em `docs/caso/historia-6/`.
+
+## Fase final: o que vale para o app inteiro (2027-01-02)
+```text
+npm run check
+npm run test:e2e
+```
+- Feito: tarefas T074 a T080. Revisão em `docs/caso/revisao.md`, validação em `docs/caso/validacao.md`, tela de créditos em `docs/caso/fase-final/`.
+- **Tropeço 29:** o primeiro teste com a política de segurança ligada mostrou um arquivo de fonte embutido no código, que a política barrava. Correção: não embutir arquivos, em vez de
+  afrouxar a regra.
+- **Tropeço 30:** o caminho inteiro só com teclado achou dois defeitos que os testes de cada história não viam: o foco da busca e painéis que não rolavam.
+- **Tropeço 31:** a busca real em dez cidades mostrou a própria Cusco como primeiro cartão. Os testes usam só a resposta gravada de Ouro Preto e não tinham como ver isso.
+- **Tropeço 32:** dois dos testes novos estavam errados: um não abria a lista de fotos antes de procurá-la, e outro esperava um só resultado onde há dois.
+- **Achado:** os termos do plano gratuito da Vercel limitam a uso pessoal ou não comercial, e o app será bônus de um livro pago. A escolha da hospedagem ficou com o Ruiz.
+- **Falta:** T081, publicar, só com o aval do Ruiz.

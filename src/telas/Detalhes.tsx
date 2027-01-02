@@ -1,20 +1,11 @@
 import { Car, Heart, X } from 'lucide-react'
-import type { Destino, Foto, Lugar, Voto } from '../dominio/tipos'
+import type { Destino, Lugar, Voto } from '../dominio/tipos'
 import { duracao } from '../idiomas/formatos'
 import { Etiquetas } from './Cartao'
 import { useTextos } from './contexto'
+import { Credito, Link } from './Credito'
 import { SemFoto, useFotos } from './Foto'
 import { Painel } from './Painel'
-
-const Link = ({ para, children }: { para: string; children: string }) => <a href={para} target="_blank" rel="noreferrer">{children}</a>
-
-function Credito({ foto }: { foto: Foto }) {
-  const { t } = useTextos()
-  const licenca = foto.licenca ?? t.detalhes.licencaNaPagina
-  return (
-    <>{foto.autor ?? t.detalhes.autorNaPagina}, {foto.licencaUrl ? <Link para={foto.licencaUrl}>{licenca}</Link> : licenca}, <Link para={foto.pagina}>Wikimedia Commons</Link></>
-  )
-}
 
 interface Props {
   lugar: Lugar

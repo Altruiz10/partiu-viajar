@@ -55,7 +55,7 @@ async function consultar(query: string, deps: Dependencias): Promise<((campo: st
   })
 }
 
-const consultaDeLugares = ({ lat, lng }: Destino, km: number) => `
+const consultaDeLugares = ({ idGeonames, lat, lng }: Destino, km: number) => `
 SELECT ?lugar (SAMPLE(?ponto) AS ?local) (SAMPLE(?f) AS ?fama)
   (GROUP_CONCAT(DISTINCT ?foto; separator=" ") AS ?fotos) (GROUP_CONCAT(DISTINCT ?tipo; separator=" ") AS ?tipos)
 WHERE {
@@ -66,6 +66,7 @@ WHERE {
   ?lugar wdt:P18 ?foto ; wdt:P31 ?tipo ; wikibase:sitelinks ?f .
   FILTER(?f > 0)
   MINUS { ?lugar wdt:P576 [] }
+  MINUS { ?lugar wdt:P1566 "${idGeonames}" }
 }
 GROUP BY ?lugar ORDER BY DESC(?fama) ?lugar LIMIT 300`
 
@@ -98,6 +99,9 @@ const tipos = () =>
   (tabela ??= import('../dados/tipos.json').then(({ default: bruto }) => {
     const ordem = Object.keys(bruto) as TipoDeLugar[]
     return { ordem, porClasse: new Map(Object.values(bruto).flatMap((classes, i) => classes.map((c) => [c, i] as const))) }
+  }).catch((e: unknown) => {
+    tabela = undefined // Falhou a rede: a próxima busca tenta carregar de novo.
+    throw e
   }))
 
 type Achado = Pick<Lugar, 'id' | 'tipo' | 'lat' | 'lng' | 'fotos'>
@@ -191,7 +195,14 @@ async function paginas(servidor: string, titulos: string[], porLote: number, par
   return achadas
 }
 
-const tituloDe = (endereco: string) => decodeURIComponent(endereco.slice(endereco.indexOf('/wiki/') + 6)).replaceAll('_', ' ')
+function tituloDe(endereco: string): string {
+  const titulo = endereco.slice(endereco.indexOf('/wiki/') + 6).replaceAll('_', ' ')
+  try {
+    return decodeURIComponent(titulo)
+  } catch {
+    return titulo // Um "%" solto no nome: a fonte não acha a página, e o lugar fica sem o complemento.
+  }
+}
 const textoDe = (x: unknown) => (typeof x === 'string' ? semHtml(x) : '') || undefined
 
 /** Troca a descrição curta pelo resumo da Wikipédia, onde houver artigo. Nunca falha. */

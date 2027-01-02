@@ -4,7 +4,7 @@ O app só conversa com os endereços abaixo. A política de segurança do site b
 
 | Serviço | Endereço | Envia | Recebe |
 |---|---|---|---|
-| Wikidata, busca | `query.wikidata.org/sparql` | localização da cidade e raio | id, localização, foto, fama e tipos |
+| Wikidata, busca | `query.wikidata.org/sparql` | localização e código GeoNames da cidade, e raio | id, localização, foto, fama e tipos |
 | Wikidata, textos | `query.wikidata.org/sparql` | até 80 ids em uma chamada | nomes, descrições curtas e endereço do artigo na Wikipédia |
 | Wikipédia | `{en,pt,es}.wikipedia.org/w/api.php` | títulos | resumo em texto puro |
 | Commons, créditos | `commons.wikimedia.org/w/api.php` | até 50 fotos por chamada | autor e licença |

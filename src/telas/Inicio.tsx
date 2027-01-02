@@ -20,9 +20,10 @@ interface Props {
   aoPartir: (destino: Destino) => void
   aoContinuar: () => void
   aoInstalar: () => void
+  aoVerCreditos: () => void
 }
 
-export function Inicio({ escolha, atual, viagens, aoAbrirViagem, aoExcluir, aoAbrirLista, aoPartir, aoContinuar, aoInstalar }: Props) {
+export function Inicio({ escolha, atual, viagens, aoAbrirViagem, aoExcluir, aoAbrirLista, aoPartir, aoContinuar, aoInstalar, aoVerCreditos }: Props) {
   const { idioma, t } = useTextos()
   const destino = (c: CidadeDoCatalogo): Destino => ({
     idGeonames: c.idGeonames, nome: c.nome[idioma], estado: c.estado[idioma], pais: c.pais[idioma], codigoPais: c.codigoPais, lat: c.lat, lng: c.lng,
@@ -59,7 +60,7 @@ export function Inicio({ escolha, atual, viagens, aoAbrirViagem, aoExcluir, aoAb
             </button>
           ))}
         </div>
-        <p className="apoio"><a href="https://www.geonames.org/" rel="noreferrer" target="_blank">{t.inicio.creditoCidades}</a></p>
+        <button type="button" className="texto" onClick={aoVerCreditos}>{t.creditos.titulo}</button>
       </section>
     </div>
   )

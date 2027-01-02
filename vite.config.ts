@@ -1,12 +1,16 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import vercel from './vercel.json' with { type: 'json' }
 
 // Uso sem internet (FR-038). O app, as fontes e os textos ficam guardados na primeira visita; listas de cidades e fotos
 // do catálogo, quando a pessoa as abre. Blocos do mapa não: as regras do OpenStreetMap não aceitam baixar o mapa para usar sem internet.
 const umAno = 365 * 24 * 60 * 60
 
 export default defineConfig({
+  // A montagem conferida aqui responde como a publicada: mesma política de segurança (contracts/fontes-externas.md).
+  preview: { headers: Object.fromEntries(vercel.headers[0]!.headers.map((h) => [h.key, h.value])) },
+  build: { assetsInlineLimit: 0 }, // Arquivo embutido no código exigiria afrouxar a política de segurança.
   plugins: [
     react(),
     VitePWA({

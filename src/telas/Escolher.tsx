@@ -12,7 +12,8 @@ export function Escolher({ titulo, aoFechar, children }: { titulo: string; aoFec
         <h2>{titulo}</h2>
         <button type="button" className="redondo" aria-label={t.comum.fechar} onClick={aoFechar}><X aria-hidden="true" /></button>
       </header>
-      <div className="corpo">{children}</div>
+      {/* Recebe o foco para rolar com o teclado quando não há botão lá dentro. */}
+      <div className="corpo" tabIndex={0} role="group" aria-label={titulo}>{children}</div>
     </Painel>
   )
 }

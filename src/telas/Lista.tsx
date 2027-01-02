@@ -26,13 +26,18 @@ export function Lista({ passo, escolha, aoEscolher, aoConcluir, aoFechar }: Prop
   const { idioma, t } = useTextos()
   const [paises, setPaises] = useState<Pais[]>()
   const [regioes, setRegioes] = useState<{ de: string; dados: Regioes }>()
-  const [falhou, setFalhou] = useState(false)
+  /** Qual lista falhou: a falha de um país não aparece em outro. */
+  const [listaComFalha, setListaComFalha] = useState<string>()
   const [tentativa, setTentativa] = useState(0)
   const [texto, setTexto] = useState('')
   const [ativo, setAtivo] = useState(-1)
   const campo = useRef<HTMLInputElement>(null)
   const idLista = useId()
+  // Ao abrir, a janela põe o foco no primeiro botão; aqui ele vai para a busca, para quem usa teclado já digitar.
+  useEffect(() => campo.current?.focus(), [])
   const codigo = escolha.pais?.codigo
+  const qual = [idioma, passo === 'pais' ? '' : codigo].join()
+  const falhou = listaComFalha === qual
 
   useEffect(() => {
     let vale = true
@@ -40,11 +45,11 @@ export function Lista({ passo, escolha, aoEscolher, aoConcluir, aoFechar }: Prop
       passo === 'pais' || !codigo
         ? lerPaises(idioma).then((p) => vale && setPaises(p))
         : lerRegioes(idioma, codigo).then((dados) => vale && setRegioes({ de: codigo, dados }))
-    pedido.catch(() => vale && setFalhou(true))
+    pedido.catch(() => vale && setListaComFalha(qual))
     return () => {
       vale = false
     }
-  }, [passo, codigo, idioma, tentativa])
+  }, [passo, codigo, idioma, qual, tentativa])
 
   const doPais = regioes && regioes.de === codigo ? regioes.dados : undefined
   const semEstados = doPais?.estados.length === 0
@@ -114,7 +119,6 @@ export function Lista({ passo, escolha, aoEscolher, aoConcluir, aoFechar }: Prop
           aria-autocomplete="list"
           aria-activedescendant={ativo >= 0 ? idOpcao(ativo) : undefined}
           autoComplete="off"
-          autoFocus
           placeholder={t.lista.buscar}
           value={texto}
           onChange={(e) => { setTexto(e.target.value); setAtivo(-1) }}
@@ -136,7 +140,7 @@ export function Lista({ passo, escolha, aoEscolher, aoConcluir, aoFechar }: Prop
           : t.lista.encontrados(achados.length)}
       </p>
       {!achados && falhou && (
-        <button type="button" className="botao" onClick={() => { setFalhou(false); setTentativa((n) => n + 1) }}>{t.comum.tentarDeNovo}</button>
+        <button type="button" className="botao" onClick={() => { setListaComFalha(undefined); setTentativa((n) => n + 1) }}>{t.comum.tentarDeNovo}</button>
       )}
       <ul id={idLista} role="listbox" aria-label={titulo} tabIndex={-1}>
         {visiveis?.map((item, i) => (
