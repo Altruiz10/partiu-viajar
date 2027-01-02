@@ -5,6 +5,7 @@ import { useTextos } from './contexto'
 import { Capa } from './Foto'
 import { Marca } from './Icone'
 import { BotoesDeIdioma } from './Idioma'
+import { Instalar } from './Instalar'
 import type { Escolha } from './Lista'
 import type { Passo } from './navegacao'
 import { Viagens } from './Viagens'
@@ -18,9 +19,10 @@ interface Props {
   aoAbrirLista: (passo: Passo) => void
   aoPartir: (destino: Destino) => void
   aoContinuar: () => void
+  aoInstalar: () => void
 }
 
-export function Inicio({ escolha, atual, viagens, aoAbrirViagem, aoExcluir, aoAbrirLista, aoPartir, aoContinuar }: Props) {
+export function Inicio({ escolha, atual, viagens, aoAbrirViagem, aoExcluir, aoAbrirLista, aoPartir, aoContinuar, aoInstalar }: Props) {
   const { idioma, t } = useTextos()
   const destino = (c: CidadeDoCatalogo): Destino => ({
     idGeonames: c.idGeonames, nome: c.nome[idioma], estado: c.estado[idioma], pais: c.pais[idioma], codigoPais: c.codigoPais, lat: c.lat, lng: c.lng,
@@ -45,6 +47,7 @@ export function Inicio({ escolha, atual, viagens, aoAbrirViagem, aoExcluir, aoAb
           <button type="button" className="botao vazado" onClick={aoContinuar}>{t.inicio.continuar(atual.destino.nome)} <ArrowRight aria-hidden="true" size={20} /></button>
         )}
       </section>
+      <Instalar aoMostrarPassos={aoInstalar} />
       <Viagens viagens={viagens} aoAbrir={aoAbrirViagem} aoExcluir={aoExcluir} />
       <section className="atalhos">
         <h2>{t.inicio.atalhos}</h2>

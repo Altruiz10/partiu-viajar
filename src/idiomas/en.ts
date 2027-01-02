@@ -187,6 +187,32 @@ export const en = {
     ouvir: (texto: string) => `Listen: ${texto}`,
     semVoz: 'This device has no Portuguese voice, so there is no button to listen. Show the screen to the driver.',
   },
+  instalar: {
+    titulo: 'Install Partiu Viajar',
+    botao: 'Install app',
+    texto: 'Open it from an icon, in full screen, even offline.',
+    safari: 'Safari may delete your trips after 7 days without opening this site. The installed app keeps them.',
+    depois: 'Not now',
+    instalar: 'Install',
+    outraGaveta: 'The installed app starts empty: trips you made in Safari will not appear in it. Install before you plan.',
+    passos: {
+      ios: {
+        um: 'Tap the browser’s Share button, the square with an arrow pointing up. If you don’t see it, open the browser menu first.',
+        dois: 'Choose “Add to Home Screen”.',
+        tres: 'Tap “Add”. The icon appears with your other apps.',
+      },
+      android: {
+        um: 'Open the browser menu, usually three dots or lines.',
+        dois: 'Choose “Install app” or “Add to Home screen”.',
+        tres: 'Confirm. The icon appears with your other apps.',
+      },
+      mac: {
+        um: 'In Safari, open the File menu.',
+        dois: 'Choose “Add to Dock”. It needs macOS Sonoma 14 or later.',
+        tres: 'Click “Add”. The icon appears in the Dock.',
+      },
+    },
+  },
   avisos: {
     semTraducao: 'No connection to the source: the places are still in the previous language. We will try again.',
     descartadas: (n: number) => (n === 1 ? '1 saved trip was damaged and could not be opened.' : `${n} saved trips were damaged and could not be opened.`),

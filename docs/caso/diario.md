@@ -266,3 +266,23 @@ npm run test:e2e
 - **Pendente (T064):** a dica de tomada e voltagem foi enviada ao Ruiz e não está no app nem neste repositório. Um teste registra que só ela falta.
 - **Não conferido:** links do Google Maps em celular de verdade, voz em aparelho de verdade e revisão do espanhol por falante do idioma.
 - Telas em `docs/caso/historia-5/`.
+
+## Aprovação da dica elétrica (2027-01-02)
+- Pergunta ao Ruiz: "Aprovar a dica de tomada e voltagem para o guia do Brasil?". Resposta: **"Aprovar sem citar cidades"**, a opção recomendada, porque não achei lista oficial
+  da ANEEL para confirmar a voltagem de cada cidade.
+- A dica entrou no guia nos três idiomas (T064). Sem a lista de cidades, "pode ter as duas" ficou sem sentido e virou "pode ter duas voltagens"; o resto é o texto enviado.
+
+## História 6: instalar o app (2027-01-02)
+```text
+npm run check
+npm run test:e2e
+```
+- Feito: tarefas T068 a T073. Os testes entraram em envio próprio, falhando, antes do código.
+- O aviso muda conforme o aparelho: janela do próprio navegador quando ele oferece, passo a passo no iPhone, no Android e no Safari do Mac, e nada onde não dá para instalar.
+- **Achado:** o [WebKit](https://webkit.org/tracking-prevention/) confirma as duas metades do FR-046: o Safari apaga os dados do site após 7 dias sem uso, e o app instalado fica de fora
+  dessa regra, com os dados separados.
+- **Tropeço 28:** a primeira versão do aviso não dizia que o app instalado começa vazio; isso só aparecia no passo a passo. Os testes passavam, porque eu os escrevi com a mesma falha.
+  A releitura do FR-046 ao lado da tela mostrou. Corrigidos a tela e o teste.
+- **Não conferido:** a instalação em Android, iPhone e Mac de verdade. As páginas de ajuda da Apple e do Google não abriram o passo a passo do celular para leitura automática; os passos
+  do celular vêm de um guia de terceiros, e os do Mac, da Apple.
+- Telas em `docs/caso/historia-6/`.

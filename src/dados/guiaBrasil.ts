@@ -4,9 +4,6 @@ import type { Data, Idioma } from '../dominio/tipos'
 export const ASSUNTOS = ['entrada', 'dinheiro', 'internet', 'energia', 'transporte', 'seguranca', 'saude'] as const
 export type Assunto = (typeof ASSUNTOS)[number]
 
-/** A dica de tomada e voltagem só entra aqui depois da revisão do Ruiz (FR-033, T064). */
-export const AGUARDANDO_REVISAO: Assunto[] = ['energia']
-
 interface Conferido {
   fontes: { nome: string; url: string }[]
   /** Dia em que os textos foram comparados com as fontes. Mudou um texto: conferir de novo e trocar a data. */
@@ -108,6 +105,36 @@ export const GUIA: (Conferido & { id: Assunto; textos: Record<Idioma, { titulo: 
     fontes: [
       { nome: 'Anatel', url: 'https://www.gov.br/anatel/pt-br/dados/utilidade-publica/cadastro-pre-pago' },
       { nome: 'Canaltech', url: 'https://canaltech.com.br/telecom/com-mais-estrangeiros-vindo-ao-brasil-vivo-lanca-plano-5g-para-quem-nao-tem-cpf/' },
+    ],
+    conferidoEm,
+  },
+  {
+    // Texto revisado pelo Ruiz em 2027-01-02, sem citar cidades. Mudou uma palavra: nova revisão antes de publicar (FR-033).
+    id: 'energia',
+    textos: {
+      en: { titulo: 'Plugs and voltage', itens: [
+        'Brazil uses type N sockets, with three round holes. Slim European plugs with two round pins (type C) fit. For other plugs, bring an adapter.',
+        'Voltage changes from city to city, and one building can have two voltages. Ask at your hotel before plugging in.',
+        'Read the label on your charger. If it says 100–240 V, an adapter is enough.',
+        'An adapter does not change the voltage. A device made only for 110 or 127 V can burn out on 220 V.',
+      ] },
+      pt: { titulo: 'Tomada e voltagem', itens: [
+        'O Brasil usa a tomada tipo N, com três furos redondos. O plugue europeu fino, de dois pinos redondos (tipo C), encaixa. Para os outros, traga um adaptador.',
+        'A voltagem muda de cidade para cidade, e um mesmo imóvel pode ter duas voltagens. Pergunte no hotel antes de ligar algo.',
+        'Leia a etiqueta do carregador. Se ela disser 100–240 V, basta o adaptador.',
+        'O adaptador não muda a voltagem. Um aparelho feito só para 110 ou 127 V pode queimar em 220 V.',
+      ] },
+      es: { titulo: 'Enchufes y voltaje', itens: [
+        'Brasil usa el enchufe tipo N, con tres orificios redondos. El enchufe europeo fino, de dos clavijas redondas (tipo C), encaja. Para los demás, trae un adaptador.',
+        'El voltaje cambia de ciudad en ciudad, y un mismo edificio puede tener dos voltajes. Pregunta en tu hotel antes de enchufar algo.',
+        'Lee la etiqueta del cargador. Si dice 100–240 V, basta con el adaptador.',
+        'El adaptador no cambia el voltaje. Un aparato hecho solo para 110 o 127 V puede quemarse en 220 V.',
+      ] },
+    },
+    fontes: [
+      { nome: 'World Standards', url: 'https://www.worldstandards.eu/electricity/plug-voltage-by-country/brazil' },
+      { nome: 'Neoenergia', url: 'https://www.neoenergia.com/w/110v-ou-220v-curiosidades-diferencas-e-como-escolher-a-ideal' },
+      { nome: 'Electrical Safety First', url: 'https://www.electricalsafetyfirst.org.uk/guides-and-advice/for-travelling/travel-adaptor-for-brazil/' },
     ],
     conferidoEm,
   },
