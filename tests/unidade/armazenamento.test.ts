@@ -42,6 +42,12 @@ test('FR-026: excluir tira só a viagem pedida', () => {
   expect(fundo.getItem(chave('a'))).toBeNull()
 })
 
+test('FR-023: sobras e a marca de ajuste à mão voltam iguais', () => {
+  const v = viagem({ roteiro: { dias: [{ paradas: [] }], sobras: [{ lugarId: 'Q1', origem: 'sugestao' }], ajustado: true } })
+  criarArmazenamento(() => fundo).salvar(v)
+  expect(criarArmazenamento(() => fundo).ler().viagens).toEqual([v])
+})
+
 const estragos: [string, (v: Record<string, unknown>) => unknown][] = [
   ['versão desconhecida', (v) => ({ ...v, versao: 2 })],
   ['id trocado', (v) => ({ ...v, id: 'outro' })],

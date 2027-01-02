@@ -204,3 +204,7 @@ npm run test:e2e
   leitor de tela.
 - Telas em `docs/caso/historia-2/`.
 - **Situação:** aguarda a revisão do Ruiz.
+
+## Aprovação da história 2 (2027-01-02, 02:43)
+- O Ruiz aprovou a história 2. Em seguida, no chat do projeto, aprovou também as próximas: "Aprova as seguintes também". As histórias 3 a 6 seguem sem
+  parar entre uma e outra, cada uma com telas e pedido de junção próprios. A publicação do app continua dependendo da revisão do Ruiz.

@@ -8,7 +8,8 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   reporter: process.env.CI ? 'github' : 'list',
-  use: { baseURL: 'http://localhost:4173', locale: 'pt-BR', launchOptions: { executablePath } },
+  // O uso sem internet tem teste próprio; nos outros, ele esconderia as chamadas simuladas.
+  use: { baseURL: 'http://localhost:4173', locale: 'pt-BR', serviceWorkers: 'block', launchOptions: { executablePath } },
   projects: [
     { name: 'celular', use: { ...devices['Pixel 7'], viewport: { width: 360, height: 740 } } },
     { name: 'computador', use: { ...devices['Desktop Chrome'] } },

@@ -127,10 +127,10 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Tests for User Story 3 ⚠️
 
-- [ ] T041 [P] [US3] Escrever os testes que falham dos ajustes em `tests/unidade/ajustes.test.ts`: mover, remover, adicionar, otimizar e reduzir dias, dia cheio com aviso, também com viagens sorteadas (FR-014, FR-021, FR-022, FR-023)
-- [ ] T042 [P] [US3] Escrever os testes que falham de feriados, luz do dia e clima em `tests/unidade/contexto.test.ts`, com país sem dado (FR-024)
-- [ ] T043 [P] [US3] Escrever o teste que falha da tela em `tests/navegador/ajustar.spec.ts`: mover sem gesto, reabrir, excluir e desfazer, refazer com confirmação e copiar (FR-020, FR-021, FR-025, FR-026)
-- [ ] T044 [P] [US3] Escrever o teste que falha de uso sem internet em `tests/navegador/semInternet.spec.ts`: abrir o app e uma viagem salva (FR-038, SC-008)
+- [X] T041 [P] [US3] Escrever os testes que falham dos ajustes em `tests/unidade/ajustes.test.ts`: mover, remover, adicionar, otimizar e reduzir dias, dia cheio com aviso, também com viagens sorteadas (FR-014, FR-021, FR-022, FR-023)
+- [X] T042 [P] [US3] Escrever os testes que falham de feriados, luz do dia e clima em `tests/unidade/contexto.test.ts`, com país sem dado (FR-024)
+- [X] T043 [P] [US3] Escrever o teste que falha da tela em `tests/navegador/ajustar.spec.ts`: mover sem gesto, reabrir, excluir e desfazer, refazer com confirmação e copiar (FR-020, FR-021, FR-025, FR-026)
+- [X] T044 [P] [US3] Escrever o teste que falha de uso sem internet em `tests/navegador/semInternet.spec.ts`: abrir o app e uma viagem salva (FR-038, SC-008)
 
 ### Implementation for User Story 3
 
