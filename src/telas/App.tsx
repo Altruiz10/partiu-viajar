@@ -8,6 +8,7 @@ import type { Destino, Lugar, Viagem, Voto } from '../dominio/tipos'
 import { novaViagem } from '../dominio/viagem'
 import { criarArmazenamento } from '../servicos/armazenamento'
 import { buscarLugares, completarLugares } from '../servicos/lugares'
+import { buscarTraducao } from '../servicos/traducao'
 import { useTextos } from './contexto'
 import { Deslizar, type Busca } from './Deslizar'
 import { Detalhes } from './Detalhes'
@@ -77,7 +78,8 @@ export function App() {
       }
       marcar('pronta')
       const completos = await completarLugares(lugares, v.idiomaLugares)
-      if (completos !== lugares) mudar(v.id, (x) => ({ ...x, lugares: completos }))
+      // Se o idioma mudou durante a espera, estes textos já são velhos.
+      if (completos !== lugares) mudar(v.id, (x) => (x.idiomaLugares === v.idiomaLugares ? { ...x, lugares: completos } : x))
     } catch {
       marcar('falha')
     } finally {
@@ -90,6 +92,34 @@ export function App() {
     const aberta = armazenamento.ler().viagens[0]
     if (aberta) void procurar(aberta)
   }, [viagem?.id, procurar])
+
+  // Textos que o app montou no idioma anterior não fazem mais sentido.
+  const idiomaAnterior = useRef(idioma)
+  useEffect(() => {
+    if (idiomaAnterior.current === idioma) return
+    idiomaAnterior.current = idioma
+    setAviso(undefined)
+    setEscolha({})
+  }, [idioma])
+
+  // Lugares salvos em outro idioma são traduzidos assim que der: agora, quando a rede voltar ou na próxima abertura (FR-030).
+  const [rede, setRede] = useState(0)
+  useEffect(() => {
+    const voltou = () => setRede((n) => n + 1)
+    window.addEventListener('online', voltou)
+    return () => window.removeEventListener('online', voltou)
+  }, [])
+  const aTraduzir = viagem && viagem.idiomaLugares !== idioma && buscas[viagem.id] && buscas[viagem.id] !== 'buscando' ? viagem.id : undefined
+  useEffect(() => {
+    const v = aTraduzir && armazenamento.ler().viagens.find((x) => x.id === aTraduzir)
+    if (!v) return
+    let vale = true
+    buscarTraducao(v, idioma).then(
+      (traduzir) => vale && mudar(v.id, traduzir),
+      () => vale && setAviso({ texto: t.avisos.semTraducao }),
+    )
+    return () => { vale = false }
+  }, [aTraduzir, idioma, rede, mudar, t])
 
   // Quem usa leitor de tela ouve o título da tela nova.
   const telaAnterior = useRef(tela)

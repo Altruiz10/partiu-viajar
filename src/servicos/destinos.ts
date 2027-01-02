@@ -18,18 +18,21 @@ export interface Regioes {
   cidades: Cidade[]
 }
 
-async function ler(caminho: string): Promise<unknown> {
-  const r = await fetch(`/destinos/${caminho}.json`)
+/** Sem guardar `fetch` em variável: fora da janela, o navegador o recusa. */
+const doSite: typeof fetch = (...a) => fetch(...a)
+
+async function ler(caminho: string, buscar: typeof fetch): Promise<unknown> {
+  const r = await buscar(`/destinos/${caminho}.json`)
   if (!r.ok) throw new Error(`lista ${caminho}: ${r.status}`)
   return r.json()
 }
 
-export async function lerPaises(idioma: Idioma): Promise<Pais[]> {
-  const lista = (await ler(`${idioma}/paises`)) as [string, string][]
+export async function lerPaises(idioma: Idioma, buscar = doSite): Promise<Pais[]> {
+  const lista = (await ler(`${idioma}/paises`, buscar)) as [string, string][]
   return lista.map(([codigo, nome]) => ({ codigo, nome }))
 }
 
-export async function lerRegioes(idioma: Idioma, codigoPais: string): Promise<Regioes> {
-  const { estados, cidades } = (await ler(`${idioma}/${codigoPais}`)) as { estados: string[]; cidades: [number, string, number, number, number][] }
+export async function lerRegioes(idioma: Idioma, codigoPais: string, buscar = doSite): Promise<Regioes> {
+  const { estados, cidades } = (await ler(`${idioma}/${codigoPais}`, buscar)) as { estados: string[]; cidades: [number, string, number, number, number][] }
   return { estados, cidades: cidades.map(([id, nome, estado, lat, lng]) => ({ id, nome, estado, lat, lng })) }
 }

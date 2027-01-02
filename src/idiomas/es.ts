@@ -2,6 +2,7 @@ import type { Textos } from './en'
 
 export const es: Textos = {
   app: 'Partiu Viajar',
+  idioma: 'Idioma',
   abas: { rotulo: 'Secciones principales', inicio: 'Inicio', deslizar: 'Deslizar', matches: 'Matches', roteiro: 'Itinerario' },
   comum: { fechar: 'Cerrar', voltar: 'Volver', desfazer: 'Deshacer', tentarDeNovo: 'Reintentar', carregando: 'Cargando…' },
   inicio: {
@@ -168,6 +169,7 @@ export const es: Textos = {
     descricaoPeloTipo: (tipo, cidade) => `${tipo} en la zona de ${cidade}.`,
   },
   avisos: {
+    semTraducao: 'Sin conexión con la fuente: los lugares siguen en el idioma anterior. Lo intentaremos de nuevo.',
     descartadas: (n) => (n === 1 ? '1 viaje guardado estaba dañado y no se pudo abrir.' : `${n} viajes guardados estaban dañados y no se pudieron abrir.`),
     semGuardar: 'Este navegador no guarda datos. El viaje se perderá al cerrar la app.',
   },
