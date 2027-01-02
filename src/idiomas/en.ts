@@ -3,7 +3,7 @@ import type { Categoria, Preco, TipoDeLugar } from '../dominio/tipos'
 /** O inglês é o molde: texto que faltar em pt.ts ou es.ts impede a montagem do site. */
 export const en = {
   app: 'Partiu Viajar',
-  abas: { rotulo: 'Main sections', inicio: 'Home', deslizar: 'Swipe', matches: 'Matches' },
+  abas: { rotulo: 'Main sections', inicio: 'Home', deslizar: 'Swipe', matches: 'Matches', roteiro: 'Itinerary' },
   comum: { fechar: 'Close', voltar: 'Back', desfazer: 'Undo', tentarDeNovo: 'Try again', carregando: 'Loading…' },
   inicio: {
     chamada: 'Match with your next destination',
@@ -55,11 +55,39 @@ export const en = {
     continuar: 'Keep swiping',
   },
   matches: {
+    planejar: 'See my itinerary',
     titulo: 'My matches',
     vazio: 'Places you want to visit show up here.',
     comecar: 'Start swiping',
     desfazer: (nome: string) => `Remove ${nome} from matches`,
     removido: (nome: string) => `${nome} left your matches.`,
+  },
+  roteiro: {
+    titulo: 'Itinerary',
+    criar: 'Create itinerary',
+    refazer: 'Rebuild itinerary',
+    prontoTitulo: 'Ready for your day-by-day plan?',
+    prontoTexto: (n: number, dias: number) =>
+      `${n === 0 ? 'You have no matches yet, so the plan will use suggestions' : n === 1 ? 'We will start from your match' : `We will start from your ${n} matches`}, for ${dias === 1 ? '1 day' : `${dias} days`}.`,
+    nadaTitulo: 'Nothing to plan yet',
+    nadaTexto: 'We need places first. Swipe a few or choose another city.',
+    visaoGeral: 'Overview',
+    resumo: (dias: number, cidade: string) => (dias === 1 ? `Your day in ${cidade}` : `Your ${dias} days in ${cidade}`),
+    dia: (n: number) => `Day ${n}`,
+    diaVazio: 'No stops on this day.',
+    paradas: (n: number) => (n === 1 ? '1 stop' : `${n} stops`),
+    noTotal: (distancia: string) => `${distancia} in total (estimate)`,
+    fora: (n: number) => (n === 1 ? '1 match didn’t fit' : `${n} matches didn’t fit`),
+    foraOnde: 'They are listed below, under “Left out”.',
+    foraTitulo: 'Left out',
+    sugestao: 'Suggestion',
+    almoco: 'Lunch break',
+    estimativas: 'Times and travel are estimates. They do not include traffic or opening hours.',
+    longo: 'Long day: it ends late. You may want fewer stops.',
+    aPe: (minutos: number) => `${minutos} min walk`,
+    deCarro: (minutos: number) => `${minutos} min by car`,
+    mapa: 'Map of the stops',
+    semMapa: 'Map unavailable. This drawing shows where the stops are in relation to each other.',
   },
   detalhes: {
     fotos: 'Photos',

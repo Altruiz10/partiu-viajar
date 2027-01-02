@@ -1,8 +1,9 @@
-import { Heart, House, Layers, X } from 'lucide-react'
+import { Heart, House, Layers, Route, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { lugaresDoCatalogo, repetidosDoCatalogo } from '../dados/catalogo'
 import { baralho, desfazerUltimo, desfazerVoto, matches, votar } from '../dominio/baralho'
 import { dataLocal } from '../dominio/datas'
+import { gerarRoteiro } from '../dominio/roteiro'
 import type { Destino, Lugar, Viagem, Voto } from '../dominio/tipos'
 import { novaViagem } from '../dominio/viagem'
 import { criarArmazenamento } from '../servicos/armazenamento'
@@ -15,6 +16,7 @@ import { Inicio } from './Inicio'
 import { Lista, type Escolha } from './Lista'
 import { Matches } from './Matches'
 import { useNavegacao, type Passo, type Tela } from './navegacao'
+import { TelaRoteiro } from './TelaRoteiro'
 
 interface Aviso {
   texto: string
@@ -118,27 +120,29 @@ export function App() {
     if (!viagem) return
     setAviso(undefined) // Antes de guardar, para não apagar o aviso de que não deu para guardar.
     mudar(viagem.id, (v) => votar(v, lugar.id, valor))
-    if (valor === 'quero' && escolhidos.length === 0) ir({ tela: 'deslizar', painel: { tipo: 'match', lugarId: lugar.id } }, noPainel)
+    if (valor === 'quero' && escolhidos.length === 0) ir({ ...local, painel: { tipo: 'match', lugarId: lugar.id } }, noPainel)
     else if (noPainel) voltar()
   }
   const tirarMatch = (lugar: Lugar) => {
     if (!viagem) return
-    const antes = viagem.votos
+    const { votos, roteiro } = viagem
     mudar(viagem.id, (v) => desfazerVoto(v, lugar.id))
     setAviso({
       texto: t.matches.removido(lugar.nome),
       desfazer: () => {
-        mudar(viagem.id, (v) => ({ ...v, votos: antes }))
+        mudar(viagem.id, (v) => ({ ...v, votos, roteiro }))
         setAviso(undefined)
       },
     })
   }
 
   const lugarDoPainel = painel && painel.tipo !== 'lista' ? todos.find((l) => l.id === painel.lugarId) : undefined
+  const detalhar = (l: Lugar) => ir({ ...local, painel: { tipo: 'detalhes', lugarId: l.id } })
   const abas = [
     { tela: 'inicio', nome: t.abas.inicio, Icone: House },
     { tela: 'deslizar', nome: t.abas.deslizar, Icone: Layers },
     { tela: 'matches', nome: t.abas.matches, Icone: Heart },
+    { tela: 'roteiro', nome: t.abas.roteiro, Icone: Route },
   ] as const
 
   return (
@@ -164,9 +168,10 @@ export function App() {
             ativa={!painel}
             aoVotar={darVoto}
             aoDesfazer={() => mudar(viagem.id, desfazerUltimo)}
-            aoDetalhar={(l) => ir({ tela, painel: { tipo: 'detalhes', lugarId: l.id } })}
+            aoDetalhar={detalhar}
             aoTentar={() => void procurar(viagem)}
             aoVerMatches={() => navegar('matches')}
+            aoPlanejar={() => navegar('roteiro')}
             aoTrocarCidade={() => navegar('inicio')}
           />
         )}
@@ -174,8 +179,21 @@ export function App() {
           <Matches
             cidade={viagem?.destino.nome}
             lugares={escolhidos}
-            aoAbrir={(l) => ir({ tela, painel: { tipo: 'detalhes', lugarId: l.id } })}
+            aoAbrir={detalhar}
             aoDesfazer={tirarMatch}
+            aoDeslizar={() => navegar('deslizar')}
+            aoPlanejar={() => navegar('roteiro')}
+          />
+        )}
+        {tela === 'roteiro' && viagem && (
+          <TelaRoteiro
+            viagem={viagem}
+            lugares={todos}
+            quantosMatches={escolhidos.length}
+            dia={local.dia}
+            aoCriar={() => mudar(viagem.id, (v) => ({ ...v, roteiro: gerarRoteiro(v, doCatalogo, v.lugares) }))}
+            aoAbrirDia={(dia) => ir({ tela: 'roteiro', ...(dia !== undefined && { dia }) })}
+            aoAbrir={detalhar}
             aoDeslizar={() => navegar('deslizar')}
           />
         )}

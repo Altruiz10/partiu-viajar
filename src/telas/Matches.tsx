@@ -9,9 +9,10 @@ interface Props {
   aoAbrir: (lugar: Lugar) => void
   aoDesfazer: (lugar: Lugar) => void
   aoDeslizar: () => void
+  aoPlanejar: () => void
 }
 
-export function Matches({ cidade, lugares, aoAbrir, aoDesfazer, aoDeslizar }: Props) {
+export function Matches({ cidade, lugares, aoAbrir, aoDesfazer, aoDeslizar, aoPlanejar }: Props) {
   const { t } = useTextos()
   return (
     <div className="matches">
@@ -24,6 +25,7 @@ export function Matches({ cidade, lugares, aoAbrir, aoDesfazer, aoDeslizar }: Pr
           <button type="button" className="botao cheio" onClick={aoDeslizar}>{t.matches.comecar}</button>
         </div>
       ) : (
+        <>
         <ul className="grade">
           {lugares.map((l) => (
             <li key={l.id} className="atalho" data-testid="match">
@@ -35,6 +37,8 @@ export function Matches({ cidade, lugares, aoAbrir, aoDesfazer, aoDeslizar }: Pr
             </li>
           ))}
         </ul>
+        <button type="button" className="botao cheio" onClick={aoPlanejar}>{t.matches.planejar}</button>
+        </>
       )}
     </div>
   )
