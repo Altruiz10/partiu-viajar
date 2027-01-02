@@ -221,13 +221,13 @@ description: "Lista de tarefas do Partiu Viajar"
 **Purpose**: o que vale para o app inteiro, e a publicação
 
 - [X] T074 [P] Verificar todas as telas com axe-core, só com teclado e em 360 px, nos dois temas, em `tests/navegador/acessibilidade.spec.ts` (FR-041, SC-006)
-- [X] T075 [P] Limitar os endereços que o app pode acessar em `vercel.json` e testar em `tests/navegador/seguranca.spec.ts` que nenhum outro é chamado e que nada mede uso (FR-039)
+- [X] T075 [P] Limitar os endereços que o app pode acessar em `public/_headers` e testar em `tests/navegador/seguranca.spec.ts` que nenhum outro é chamado e que nada mede uso (FR-039)
 - [X] T076 [P] Criar a página de créditos em `src/telas/Creditos.tsx`, com a data do catálogo (FR-040)
 - [X] T077 [P] Escrever o `README.md`: o que é, como rodar e como o caso foi construído
 - [X] T078 Fazer a revisão de código e de segurança do app inteiro e registrar os achados em `docs/caso/revisao.md`
 - [X] T079 Executar o quickstart.md inteiro e registrar o resultado em `docs/caso/validacao.md`, com o que ainda depende de aparelho real (SC-002, FR-035, FR-037)
 - [X] T080 Conferir os termos do plano gratuito da Vercel para uso ligado a produto pago e registrar em `docs/caso/validacao.md`
-- [ ] T081 Publicar na Vercel com o aval do Ruiz e registrar o endereço em `README.md`
+- [ ] T081 Publicar na Cloudflare Pages com o aval do Ruiz e registrar o endereço em `README.md`
 
 ---
 

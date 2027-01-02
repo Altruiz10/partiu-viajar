@@ -1,7 +1,15 @@
+import { readFileSync } from 'node:fs'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
-import vercel from './vercel.json' with { type: 'json' }
+
+/** Cabeçalhos que valem para todas as páginas: o primeiro bloco de `public/_headers`, o arquivo lido pela Cloudflare Pages. */
+const cabecalhos = Object.fromEntries(
+  readFileSync('public/_headers', 'utf8').split('\n\n')[0]!.split('\n').flatMap((l) => {
+    const m = /^ {2}([\w-]+): (.+)$/.exec(l)
+    return m ? [[m[1]!, m[2]!]] : []
+  }),
+)
 
 // Uso sem internet (FR-038). O app, as fontes e os textos ficam guardados na primeira visita; listas de cidades e fotos
 // do catálogo, quando a pessoa as abre. Blocos do mapa não: as regras do OpenStreetMap não aceitam baixar o mapa para usar sem internet.
@@ -9,7 +17,7 @@ const umAno = 365 * 24 * 60 * 60
 
 export default defineConfig({
   // A montagem conferida aqui responde como a publicada: mesma política de segurança (contracts/fontes-externas.md).
-  preview: { headers: Object.fromEntries(vercel.headers[0]!.headers.map((h) => [h.key, h.value])) },
+  preview: { headers: cabecalhos },
   build: { assetsInlineLimit: 0 }, // Arquivo embutido no código exigiria afrouxar a política de segurança.
   plugins: [
     react(),

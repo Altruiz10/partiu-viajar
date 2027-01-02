@@ -102,6 +102,6 @@ Testes feitos em 2026-12-31, a partir de um servidor na nuvem, não de um celula
 
 ## 12. Hospedagem
 
-- **Decisão**: Vercel, em projeto separado da primeira versão, publicado a partir do `main`.
-- **Pendência**: o plano gratuito inclui 100 GB de tráfego por mês. O caso pode virar bônus de um livro pago, então é preciso confirmar, antes de
-  publicar, se os termos do plano gratuito permitem esse uso. Criar o projeto na Vercel depende do Ruiz.
+- **Decisão**: Cloudflare Pages, plano gratuito, publicado a partir do `main`. Escolha do Ruiz em 2027-01-02.
+- **Motivo**: o plano gratuito da Vercel, escolha inicial, só aceita uso pessoal ou não comercial, e o app será bônus de um livro pago. Detalhes em
+  `docs/caso/validacao.md`. Criar o projeto na Cloudflare depende do Ruiz.

@@ -1,0 +1,9 @@
+# Regras de segurança do site publicado na Cloudflare Pages. O app só fala com os endereços de contracts/fontes-externas.md.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'self'; img-src 'self' https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org https://tile.openstreetmap.org; connect-src 'self' https://query.wikidata.org https://en.wikipedia.org https://pt.wikipedia.org https://es.wikipedia.org https://commons.wikimedia.org; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
