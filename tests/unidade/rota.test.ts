@@ -1,4 +1,4 @@
-import fc from 'fast-check'
+import * as fc from 'fast-check'
 import { expect, test } from 'vitest'
 import { PONTOS_POR_LINK, rotaDoDia } from '../../src/dominio/rota'
 import { lugar } from '../apoio/fabrica'

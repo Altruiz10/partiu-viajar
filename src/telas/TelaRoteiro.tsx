@@ -1,4 +1,4 @@
-import { MapPinOff, PencilLine, Route, SlidersHorizontal } from 'lucide-react'
+import { BookOpen, ChevronRight, MapPinOff, PencilLine, Route, SlidersHorizontal } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { adicionar, diaCheio, moverParaDia, otimizarDia, remover, reordenar } from '../dominio/ajustes'
 import { baralho } from '../dominio/baralho'
@@ -64,6 +64,12 @@ export function TelaRoteiro({ viagem, doCatalogo, lugares, quantosMatches, local
   const criar = () => aoMudar((v) => ({ ...v, roteiro: gerarRoteiro(v, doCatalogo, v.lugares) }))
   const editarViagem = <button type="button" className="redondo" aria-label={t.viagem.editar} aria-haspopup="dialog" onClick={() => abrirPainel({ tipo: 'editar' })}><SlidersHorizontal aria-hidden="true" size={20} /></button>
 
+  const guia = viagem.destino.codigoPais === 'BR' && (
+    <button type="button" className="parada guia" onClick={() => abrirPainel({ tipo: 'guia' })}>
+      <BookOpen aria-hidden="true" /><span><strong>{t.brasil.guia}</strong><small>{t.brasil.guiaTexto}</small></span><ChevronRight aria-hidden="true" />
+    </button>
+  )
+
   if (!dias) {
     const vazio = lugares.length === 0
     return (
@@ -77,6 +83,7 @@ export function TelaRoteiro({ viagem, doCatalogo, lugares, quantosMatches, local
             ? <button type="button" className="botao cheio" onClick={aoDeslizar}>{t.matches.comecar}</button>
             : <button type="button" className="botao cheio" onClick={criar}>{t.roteiro.criar}</button>}
         </div>
+        {guia}
       </div>
     )
   }
@@ -140,6 +147,7 @@ export function TelaRoteiro({ viagem, doCatalogo, lugares, quantosMatches, local
           aoCopiar={() => void copiar()}
           aoRefazer={() => (roteiro!.ajustado ? abrirPainel({ tipo: 'refazer' }) : criar())}
         >
+          {guia}
           <BomSaber viagem={viagem} />
           <Anotacoes viagem={viagem} aoMudar={aoMudar} />
         </VisaoGeral>

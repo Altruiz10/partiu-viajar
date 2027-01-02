@@ -168,6 +168,23 @@ export const pt: Textos = {
     licencaNaPagina: 'licença na página da foto',
     descricaoPeloTipo: (tipo, cidade) => `${tipo} na região de ${cidade}.`,
   },
+  rota: {
+    abrir: 'Abrir rota no Google Maps',
+    abrirLugar: 'Abrir no Google Maps',
+    parte: (n, total) => `Rota no Google Maps, parte ${n} de ${total}`,
+    emendam: 'Cada parte começa onde a anterior termina.',
+  },
+  brasil: {
+    guia: 'Brasil: antes de viajar',
+    guiaTexto: 'Visto, dinheiro, segurança e telefones de emergência. Abre sem internet.',
+    emergencia: 'Telefones de emergência',
+    fontes: 'Fontes:',
+    conferido: (data) => `Conferido em ${data}.`,
+    confirme: 'As regras mudam. Confirme na fonte antes de viajar.',
+    motorista: 'Mostrar ao motorista',
+    ouvir: (texto) => `Ouvir: ${texto}`,
+    semVoz: 'Este aparelho não tem voz em português, por isso não há botão de ouvir. Mostre a tela ao motorista.',
+  },
   avisos: {
     semTraducao: 'Sem conexão com a fonte: os lugares continuam no idioma anterior. Vamos tentar de novo.',
     descartadas: (n) => (n === 1 ? '1 viagem salva estava danificada e não pôde ser aberta.' : `${n} viagens salvas estavam danificadas e não puderam ser abertas.`),

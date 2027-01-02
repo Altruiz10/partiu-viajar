@@ -14,9 +14,11 @@ import { Deslizar, type Busca } from './Deslizar'
 import { Detalhes } from './Detalhes'
 import { DeuMatch } from './DeuMatch'
 import { EditarViagem } from './EditarViagem'
+import { GuiaBrasil } from './GuiaBrasil'
 import { Inicio } from './Inicio'
 import { Lista, type Escolha } from './Lista'
 import { Matches } from './Matches'
+import { Motorista } from './Motorista'
 import { useNavegacao, type Passo, type Tela } from './navegacao'
 import { TelaRoteiro } from './TelaRoteiro'
 
@@ -172,6 +174,7 @@ export function App() {
     })
   }
 
+  const noBrasil = viagem?.destino.codigoPais === 'BR'
   const lugarDoPainel = painel && 'lugarId' in painel ? todos.find((l) => l.id === painel.lugarId) : undefined
   const excluirViagem = (v: Viagem) => {
     const aberta = viagens[0]!
@@ -283,9 +286,12 @@ export function App() {
           lugar={lugarDoPainel}
           destino={viagem.destino}
           aoVotar={viagem.votos.some((x) => x.lugarId === lugarDoPainel.id) ? undefined : (valor) => darVoto(lugarDoPainel, valor, true)}
+          aoMostrar={noBrasil ? () => ir({ ...local, painel: { tipo: 'motorista', lugarId: lugarDoPainel.id } }) : undefined}
           aoFechar={voltar}
         />
       )}
+      {painel?.tipo === 'motorista' && lugarDoPainel && noBrasil && <Motorista lugar={lugarDoPainel} aoFechar={voltar} />}
+      {painel?.tipo === 'guia' && noBrasil && <GuiaBrasil aoFechar={voltar} />}
       {painel?.tipo === 'editar' && viagem && (
         <EditarViagem
           viagem={viagem}

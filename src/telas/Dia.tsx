@@ -1,6 +1,7 @@
-import { Car, Footprints, Utensils } from 'lucide-react'
+import { Car, Footprints, Navigation, Utensils } from 'lucide-react'
 import { useMemo } from 'react'
 import { agendaDoDia, DIA_LONGO } from '../dominio/horarios'
+import { rotaDoDia } from '../dominio/rota'
 import type { Lugar } from '../dominio/tipos'
 import { distancia, hora } from '../idiomas/formatos'
 import { useTextos } from './contexto'
@@ -19,6 +20,7 @@ export function Dia({ dia, lugares, sugestoes, aoAbrir }: Props) {
   const { idioma, t } = useTextos()
   const itens = useMemo(() => agendaDoDia(lugares), [lugares])
   const trajetos = useMemo(() => [{ cor: corDoDia(dia), pontos: lugares.map((l, i) => ({ lat: l.lat, lng: l.lng, rotulo: String(i + 1) })) }], [dia, lugares])
+  const partes = useMemo(() => rotaDoDia(lugares), [lugares])
   if (lugares.length === 0) return <p className="apoio">{t.roteiro.diaVazio}</p>
   return (
     <>
@@ -54,6 +56,15 @@ export function Dia({ dia, lugares, sugestoes, aoAbrir }: Props) {
           )
         })}
       </ol>
+      <div className="rota">
+        {partes.map((url, i) => (
+          <a key={url} className="botao neutro" href={url} target="_blank" rel="noreferrer">
+            <Navigation aria-hidden="true" size={18} />
+            {lugares.length === 1 ? t.rota.abrirLugar : partes.length === 1 ? t.rota.abrir : t.rota.parte(i + 1, partes.length)}
+          </a>
+        ))}
+        {partes.length > 1 && <p className="apoio">{t.rota.emendam}</p>}
+      </div>
     </>
   )
 }

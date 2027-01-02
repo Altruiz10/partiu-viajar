@@ -168,6 +168,23 @@ export const es: Textos = {
     licencaNaPagina: 'licencia en la página de la foto',
     descricaoPeloTipo: (tipo, cidade) => `${tipo} en la zona de ${cidade}.`,
   },
+  rota: {
+    abrir: 'Abrir ruta en Google Maps',
+    abrirLugar: 'Abrir en Google Maps',
+    parte: (n, total) => `Ruta en Google Maps, parte ${n} de ${total}`,
+    emendam: 'Cada parte empieza donde termina la anterior.',
+  },
+  brasil: {
+    guia: 'Brasil: antes de viajar',
+    guiaTexto: 'Visa, dinero, seguridad y teléfonos de emergencia. Abre sin internet.',
+    emergencia: 'Teléfonos de emergencia',
+    fontes: 'Fuentes:',
+    conferido: (data) => `Revisado el ${data}.`,
+    confirme: 'Las reglas cambian. Confirma en la fuente antes de viajar.',
+    motorista: 'Mostrar al conductor',
+    ouvir: (texto) => `Escuchar: ${texto}`,
+    semVoz: 'Este aparato no tiene voz en portugués, por eso no hay botón para escuchar. Muestra la pantalla al conductor.',
+  },
   avisos: {
     semTraducao: 'Sin conexión con la fuente: los lugares siguen en el idioma anterior. Lo intentaremos de nuevo.',
     descartadas: (n) => (n === 1 ? '1 viaje guardado estaba dañado y no se pudo abrir.' : `${n} viajes guardados estaban dañados y no se pudieron abrir.`),

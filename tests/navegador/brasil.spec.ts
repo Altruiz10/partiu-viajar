@@ -22,6 +22,8 @@ const abrirMotorista = async (page: Page) => {
   const parada = page.getByTestId('parada').filter({ hasText: 'Christ the Redeemer' })
   for (let d = 2; d <= 3 && (await parada.count()) === 0; d++) await page.getByRole('button', { name: `Day ${d}`, exact: true }).click()
   await parada.getByRole('button').click()
+  // A foto não pode encolher quando o painel tem muito conteúdo.
+  expect((await page.getByRole('dialog').locator('.fotos').boundingBox())!.height).toBeGreaterThan(180)
   await page.getByRole('button', { name: 'Show to driver' }).click()
   return page.getByRole('dialog', { name: 'Show to driver' })
 }

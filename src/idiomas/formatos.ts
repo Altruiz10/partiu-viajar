@@ -30,3 +30,7 @@ export function nomeDoMes(mes: number, idioma: Idioma): string {
   const nome = new Intl.DateTimeFormat(LOCAL[idioma], { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2027, mes - 1, 1)))
   return nome[0]!.toLocaleUpperCase(LOCAL[idioma]) + nome.slice(1)
 }
+
+/** Dia, mês e ano, para a data de uma conferência. */
+export const dataInteira = (d: Data, idioma: Idioma) =>
+  new Intl.DateTimeFormat(LOCAL[idioma], { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`))
