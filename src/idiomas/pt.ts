@@ -185,6 +185,32 @@ export const pt: Textos = {
     ouvir: (texto) => `Ouvir: ${texto}`,
     semVoz: 'Este aparelho não tem voz em português, por isso não há botão de ouvir. Mostre a tela ao motorista.',
   },
+  instalar: {
+    titulo: 'Instale o Partiu Viajar',
+    botao: 'Instalar app',
+    texto: 'Abra por um ícone, em tela cheia, até sem internet.',
+    safari: 'O Safari pode apagar suas viagens depois de 7 dias sem abrir este site. O app instalado não perde.',
+    depois: 'Agora não',
+    instalar: 'Instalar',
+    outraGaveta: 'O app instalado começa vazio: as viagens feitas no Safari não aparecem nele. Instale antes de planejar.',
+    passos: {
+      ios: {
+        um: 'Toque em Compartilhar, o quadrado com uma seta para cima. Se ele não aparecer, abra antes o menu do navegador.',
+        dois: 'Escolha “Adicionar à Tela de Início”.',
+        tres: 'Toque em “Adicionar”. O ícone aparece junto dos seus outros apps.',
+      },
+      android: {
+        um: 'Abra o menu do navegador, em geral três pontos ou três linhas.',
+        dois: 'Escolha “Instalar app” ou “Adicionar à tela inicial”.',
+        tres: 'Confirme. O ícone aparece junto dos seus outros apps.',
+      },
+      mac: {
+        um: 'No Safari, abra o menu Arquivo.',
+        dois: 'Escolha “Adicionar ao Dock”. É preciso ter o macOS Sonoma 14 ou mais novo.',
+        tres: 'Clique em “Adicionar”. O ícone aparece no Dock.',
+      },
+    },
+  },
   avisos: {
     semTraducao: 'Sem conexão com a fonte: os lugares continuam no idioma anterior. Vamos tentar de novo.',
     descartadas: (n) => (n === 1 ? '1 viagem salva estava danificada e não pôde ser aberta.' : `${n} viagens salvas estavam danificadas e não puderam ser abertas.`),

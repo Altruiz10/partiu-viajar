@@ -1,13 +1,12 @@
 import { expect, test } from 'vitest'
 import { FRASES } from '../../src/dados/frases'
-import { ASSUNTOS, AGUARDANDO_REVISAO, EMERGENCIA, GUIA } from '../../src/dados/guiaBrasil'
+import { ASSUNTOS, EMERGENCIA, GUIA } from '../../src/dados/guiaBrasil'
 import { dataValida } from '../../src/dominio/datas'
 import { IDIOMAS } from '../../src/dominio/tipos'
 
-test('FR-032: o guia tem todos os assuntos pedidos; só espera a dica que depende da revisão do Ruiz', () => {
+test('FR-032: o guia tem todos os assuntos pedidos, na ordem da tela', () => {
   expect([...ASSUNTOS].sort()).toEqual(['dinheiro', 'energia', 'entrada', 'internet', 'saude', 'seguranca', 'transporte'])
-  expect([...GUIA.map((a) => a.id), ...AGUARDANDO_REVISAO].sort()).toEqual([...ASSUNTOS].sort())
-  expect(AGUARDANDO_REVISAO.filter((a) => a !== 'energia')).toEqual([])
+  expect(GUIA.map((a) => a.id)).toEqual([...ASSUNTOS])
   expect(EMERGENCIA.telefones.map((t) => t.numero)).toEqual(['190', '192', '193', '180'])
 })
 

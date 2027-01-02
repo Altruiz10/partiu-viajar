@@ -185,7 +185,7 @@ description: "Lista de tarefas do Partiu Viajar"
 
 - [X] T062 [P] [US5] Implementar os links da rota em `src/dominio/rota.ts` e o botão em `src/telas/Dia.tsx` (FR-034)
 - [X] T063 [P] [US5] Conferir cada fato do guia na fonte e escrever os textos em `src/dados/guiaBrasil.ts` (FR-032, FR-033)
-- [ ] T064 [US5] Enviar ao Ruiz a dica de tomada e voltagem de `src/dados/guiaBrasil.ts` e só mantê-la no app depois da aprovação (FR-033)
+- [X] T064 [US5] Enviar ao Ruiz a dica de tomada e voltagem de `src/dados/guiaBrasil.ts` e só mantê-la no app depois da aprovação (FR-033)
 - [X] T065 [US5] Criar a tela do guia em `src/telas/GuiaBrasil.tsx` (FR-032, FR-033); regras em data-model.md: `Destino.codigoPais`
 - [X] T066 [P] [US5] Criar as frases em `src/dados/frases.ts`, a voz em `src/servicos/voz.ts` e a tela em `src/telas/Motorista.tsx` (FR-035); regras em data-model.md: `Lugar.nomePt`
 - [X] T067 [US5] Guardar telas e tropeços em `docs/caso/historia-5/`
@@ -202,15 +202,15 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Tests for User Story 6 ⚠️
 
-- [ ] T068 [P] [US6] Escrever os testes que falham de quando avisar em `tests/unidade/instalacao.test.ts`: 7 dias, iPhone, já instalado e Safari sem instalar (FR-036, FR-037, FR-046)
+- [X] T068 [P] [US6] Escrever os testes que falham de quando avisar em `tests/unidade/instalacao.test.ts`: 7 dias, iPhone, já instalado e Safari sem instalar (FR-036, FR-037, FR-046)
 
 ### Implementation for User Story 6
 
-- [ ] T069 [P] [US6] Criar os ícones do app em `public/icones/`, com desenho próprio (FR-043)
-- [ ] T070 [US6] Declarar nome, cores e ícones do app instalado em `vite.config.ts` (FR-036)
-- [ ] T071 [P] [US6] Implementar as regras do aviso em `src/dominio/instalacao.ts` e o pedido de armazenamento persistente em `src/servicos/instalacao.ts` (FR-036, FR-037, FR-046)
-- [ ] T072 [US6] Criar o aviso, o botão, o passo a passo e o alerta do Safari em `src/telas/Instalar.tsx` (FR-036, FR-037, FR-046)
-- [ ] T073 [US6] Guardar telas e tropeços em `docs/caso/historia-6/`
+- [X] T069 [P] [US6] Criar os ícones do app em `public/icones/`, com desenho próprio (FR-043)
+- [X] T070 [US6] Declarar nome, cores e ícones do app instalado em `vite.config.ts` (FR-036)
+- [X] T071 [P] [US6] Implementar as regras do aviso em `src/dominio/instalacao.ts` e o pedido de armazenamento persistente em `src/servicos/instalacao.ts` (FR-036, FR-037, FR-046)
+- [X] T072 [US6] Criar o aviso, o botão, o passo a passo e o alerta do Safari em `src/telas/Instalar.tsx` (FR-036, FR-037, FR-046)
+- [X] T073 [US6] Guardar telas e tropeços em `docs/caso/historia-6/`
 
 **Checkpoint**: todas as histórias prontas. Entrega ao Ruiz
 

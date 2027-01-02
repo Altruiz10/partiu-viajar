@@ -7,6 +7,7 @@ import { dataLocal } from '../dominio/datas'
 import type { Destino, Lugar, Viagem, Voto } from '../dominio/tipos'
 import { novaViagem } from '../dominio/viagem'
 import { criarArmazenamento } from '../servicos/armazenamento'
+import { protegerDados } from '../servicos/instalacao'
 import { buscarLugares, completarLugares } from '../servicos/lugares'
 import { buscarTraducao } from '../servicos/traducao'
 import { useTextos } from './contexto'
@@ -16,6 +17,7 @@ import { DeuMatch } from './DeuMatch'
 import { EditarViagem } from './EditarViagem'
 import { GuiaBrasil } from './GuiaBrasil'
 import { Inicio } from './Inicio'
+import { PassosParaInstalar } from './Instalar'
 import { Lista, type Escolha } from './Lista'
 import { Matches } from './Matches'
 import { Motorista } from './Motorista'
@@ -146,6 +148,7 @@ export function App() {
     const existente = armazenamento.ler().viagens.find((v) => v.destino.idGeonames === destino.idGeonames)
     setAviso(undefined)
     guardar(existente ?? novaViagem(destino, idioma, dataLocal(new Date()), crypto.randomUUID()))
+    void protegerDados()
     ir({ tela: 'deslizar' }, trocar)
   }, [guardar, idioma, ir])
   const concluir = useCallback((d: Destino) => partir(d, true), [partir])
@@ -213,6 +216,7 @@ export function App() {
             aoAbrirLista={(passo) => ir({ tela: 'inicio', painel: { tipo: 'lista', passo } })}
             aoPartir={partir}
             aoContinuar={() => navegar('deslizar')}
+            aoInstalar={() => ir({ tela: 'inicio', painel: { tipo: 'instalar' } })}
           />
         )}
         {tela === 'deslizar' && viagem && (
@@ -291,6 +295,7 @@ export function App() {
         />
       )}
       {painel?.tipo === 'motorista' && lugarDoPainel && noBrasil && <Motorista lugar={lugarDoPainel} aoFechar={voltar} />}
+      {painel?.tipo === 'instalar' && <PassosParaInstalar aoFechar={voltar} />}
       {painel?.tipo === 'guia' && noBrasil && <GuiaBrasil aoFechar={voltar} />}
       {painel?.tipo === 'editar' && viagem && (
         <EditarViagem

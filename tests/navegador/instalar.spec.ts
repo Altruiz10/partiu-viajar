@@ -46,6 +46,7 @@ test.describe('iPhone', () => {
     await simularServicos(page)
     await page.goto('/')
     await expect(aviso(page)).toContainText(/Safari may delete your trips after 7 days/)
+    await expect(aviso(page)).toContainText(/trips you made in Safari will not appear/)
     await semFalhas(page)
     await aviso(page).getByRole('button', { name: 'Install', exact: true }).click()
     const passos = page.getByRole('dialog', { name: 'Install app' })

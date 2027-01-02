@@ -12,7 +12,17 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: 'script-defer',
-      manifest: false, // O nome e os ícones do app instalado são da história 6.
+      // O app instalado (FR-036): nome, cores e ícones. O idioma é o que o app abre na primeira vez.
+      manifest: {
+        id: '/', name: 'Partiu Viajar', short_name: 'Partiu Viajar', description: 'Swipe places, get a day-by-day trip plan.', lang: 'en',
+        start_url: '/', scope: '/', display: 'standalone', background_color: '#ffffff', theme_color: '#d3125b',
+        icons: [
+          { src: '/icones/192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icones/512.png', sizes: '512x512', type: 'image/png' },
+          { src: '/icones/mascara-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      includeManifestIcons: false, // Quem usa os ícones é o sistema, na hora de instalar; não precisam ocupar o aparelho.
       workbox: {
         // As quatro fotos são as capas da tela inicial.
         globPatterns: ['**/*.{html,js,css,woff2}', 'icone.svg', 'fotos/{copa,luz,eiffel,bbridge}-1.jpg'],

@@ -43,7 +43,7 @@ test.describe('sem internet', () => {
     await page.getByRole('button', { name: 'Brazil: before you go' }).click()
     const guia = page.getByRole('dialog', { name: 'Brazil: before you go' })
     await expect(guia.getByRole('link', { name: /190/ })).toHaveAttribute('href', 'tel:190')
-    for (const titulo of ['Visa and documents', 'Money and payments', 'Phone and internet', 'Getting around', 'Safety', 'Health']) {
+    for (const titulo of ['Visa and documents', 'Money and payments', 'Phone and internet', 'Plugs and voltage', 'Getting around', 'Safety', 'Health']) {
       const assunto = guia.getByRole('region', { name: titulo })
       await expect(assunto.getByRole('link').first()).toHaveAttribute('href', /^https:/)
       await expect(assunto.getByText(/Checked on .*2027/)).toBeVisible()
