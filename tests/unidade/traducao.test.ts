@@ -16,7 +16,7 @@ function fontes(semRede = false) {
     if (semRede) throw new TypeError('Failed to fetch')
     if (url.startsWith('/destinos/pt/paises')) return json('[["BR","Brasil"]]')
     if (url.startsWith('/destinos/pt/BR')) return json(JSON.stringify({ estados: ['Minas Gerais'], cidades: [[3455671, 'Ouro Preto', 0, -20.38, -43.5]] }))
-    if (url.includes('wikipedia.org')) return json('{"query":{"pages":[]}}')
+    if (/^https:..[a-z]+\.wikipedia/.test(url)) return json('{"query":{"pages":[]}}')
     return json(gravada(decodeURIComponent(url).includes('wikibase:around') ? 'lugares' : 'textos'))
   })
   return { pedidos, deps: { buscar: buscar as unknown as typeof fetch, esperar: async () => {} } }

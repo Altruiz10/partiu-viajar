@@ -4,6 +4,7 @@ import type { Plano } from '../dominio/ajustes'
 import { dataValida } from '../dominio/datas'
 import { CATEGORIAS, COMPANHIAS, ORCAMENTOS, type Viagem } from '../dominio/tipos'
 import { useTextos } from './contexto'
+import { BotoesDeIdioma } from './Idioma'
 import { Painel } from './Painel'
 
 /** Datas e preferências (FR-020). Nada muda antes de "Salvar". */
@@ -47,6 +48,7 @@ export function EditarViagem({ viagem, aoSalvar, aoFechar }: { viagem: Viagem; a
           {ORCAMENTOS.map((o) => <label key={o}><input type="radio" name="orcamento" checked={p.orcamento === o} onChange={() => mudar({ orcamento: o })} />{t.orcamentos[o]}</label>)}
         </fieldset>
         <p className="apoio">{t.viagem.valeDepois}</p>
+        <div className="linha-campo"><span>{t.idioma}</span><BotoesDeIdioma /></div>
       </div>
       <footer className="um"><button type="button" className="botao cheio" disabled={falta || !dataValida(p.inicio)} onClick={() => aoSalvar(p)}>{t.viagem.salvar}</button></footer>
     </Painel>

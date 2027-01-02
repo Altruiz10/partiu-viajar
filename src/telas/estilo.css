@@ -285,3 +285,12 @@ input[type='checkbox'], input[type='radio'] { flex: none; width: 20px; height: 2
 .viagens li { display: flex; align-items: center; gap: 4px; padding-right: 8px; border-radius: 18px; background: var(--superficie); }
 .viagens li > :first-child { flex: 1; min-width: 0; padding: 14px 4px 14px 16px; border-radius: 18px; text-align: left; overflow-wrap: anywhere; }
 .viagens small { display: block; margin-top: 2px; color: var(--apoio); font-size: 0.9rem; }
+
+/* Idioma */
+.idiomas { flex: none; display: flex; gap: 2px; padding: 3px; border-radius: 24px; background: var(--superficie); }
+.idiomas button { min-width: 44px; min-height: 38px; border-radius: 20px; font-size: 0.9rem; font-weight: 700; }
+.idiomas button[aria-pressed='true'] { background: var(--texto); color: var(--fundo); }
+.chamada .nome { flex: 1; min-width: 0; }
+.chamada .idiomas { background: rgb(120 10 40 / 0.55); }
+.chamada .idiomas button { color: #fff; }
+.chamada .idiomas button[aria-pressed='true'] { background: #fff; color: #b00e45; }

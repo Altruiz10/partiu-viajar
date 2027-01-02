@@ -35,7 +35,7 @@ test('FR-029, FR-030 e FR-031: o roteiro muda de idioma, mas não de ordem, e a 
   await expect(page.getByLabel('Anotações')).toHaveValue('Hotel at 2 PM')
   expect(await lugares()).toEqual(antes)
   await page.getByRole('button', { name: /^Dia 1/ }).first().click()
-  await expect(page.getByTestId('parada').first()).toContainText('09:00')
+  await expect(page.getByTestId('parada').first()).toContainText('9:00 – 11:30')
 })
 
 test('FR-030: cidade fora do catálogo tem os lugares traduzidos; sem a fonte, avisa e mantém', async ({ page }) => {
@@ -74,6 +74,8 @@ for (const [botao, abas] of [[/^PT/, ['Deslizar', 'Matches', 'Roteiro']], [/^ES/
     for (const nome of ['', ...abas]) {
       if (nome) await page.locator('nav').getByRole('button', { name: nome }).click()
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), nome).toBe(true)
+      // No fim da página, para a barra de abas não cobrir metade de um botão e falsear o tamanho dele.
+      await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
       const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze()
       expect(violations.map((v) => `${nome}: ${v.id} ${v.nodes[0]?.target}`)).toEqual([])
     }

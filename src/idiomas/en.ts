@@ -4,6 +4,7 @@ import type { Categoria, Companhia, Orcamento, Preco, TipoDeLugar } from '../dom
 /** O inglês é o molde: texto que faltar em pt.ts ou es.ts impede a montagem do site. */
 export const en = {
   app: 'Partiu Viajar',
+  idioma: 'Language',
   abas: { rotulo: 'Main sections', inicio: 'Home', deslizar: 'Swipe', matches: 'Matches', roteiro: 'Itinerary' },
   comum: { fechar: 'Close', voltar: 'Back', desfazer: 'Undo', tentarDeNovo: 'Try again', carregando: 'Loading…' },
   inicio: {
@@ -170,6 +171,7 @@ export const en = {
     descricaoPeloTipo: (tipo: string, cidade: string) => `${tipo} in the ${cidade} area.`,
   },
   avisos: {
+    semTraducao: 'No connection to the source: the places are still in the previous language. We will try again.',
     descartadas: (n: number) => (n === 1 ? '1 saved trip was damaged and could not be opened.' : `${n} saved trips were damaged and could not be opened.`),
     semGuardar: 'This browser is not saving data. Your trip will be lost when you close the app.',
   },

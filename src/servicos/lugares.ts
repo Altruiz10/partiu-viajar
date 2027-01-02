@@ -10,7 +10,7 @@ interface Dependencias {
   buscar: typeof fetch
   esperar: (ms: number) => Promise<void>
 }
-const DO_NAVEGADOR: Dependencias = {
+export const DO_NAVEGADOR: Dependencias = {
   buscar: (...a) => fetch(...a),
   esperar: (ms) => new Promise((r) => setTimeout(r, ms)),
 }
@@ -118,6 +118,30 @@ async function achar(destino: Destino, km: number, fora: Set<string>, deps: Depe
 const limpar = (t: string) => t.replace(/\s+/g, ' ').trim()
 const maiuscula = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
 
+type Textos = Partial<Pick<Lugar, 'nome' | 'nomePt' | 'descricao' | 'paginaTexto'>>
+
+/** Nome, descrição e artigo de cada lugar no idioma, com as reservas de quando falta texto. */
+export async function lerTextos(ids: string[], idioma: Idioma, deps = DO_NAVEGADOR): Promise<(id: string) => Textos> {
+  const textos = new Map<string, string>()
+  for (const campo of await consultar(consultaDeTextos(ids, idioma), deps)) {
+    const id = campo('lugar').split('/').pop()
+    const qual = campo('campo')
+    const valor = limpar(campo('valor'))
+    if (valor) textos.set([id, qual, ...(qual === 'nome' || qual === 'descricao' ? [campo('lingua')] : [])].join(' '), valor)
+  }
+  const primeiro = (id: string, campo: string, ls: string[]) => ls.map((l) => textos.get(`${id} ${campo} ${l}`)).find(Boolean)
+  return (id) => {
+    const nome = primeiro(id, 'nome', linguas(idioma)) ?? textos.get(`${id} original`)
+    const nomePt = primeiro(id, 'nome', ['pt-br', 'pt'])
+    const descricao = primeiro(id, 'descricao', linguas(idioma).slice(0, idioma === 'pt' ? 2 : 1))
+    const artigo = textos.get(`${id} artigo`)
+    return {
+      ...(nome && { nome }), ...(nomePt && { nomePt }), ...(descricao && { descricao: maiuscula(descricao) }),
+      ...(artigo?.startsWith(`https://${idioma}.wikipedia.org/wiki/`) && { paginaTexto: artigo }),
+    }
+  }
+}
+
 /**
  * Lugares turísticos com foto perto da cidade, dos mais conhecidos aos menos. `fora` são ids que já estão no catálogo.
  * Usa só a Wikidata; resumo e crédito chegam depois, com `completarLugares`, para o primeiro cartão não esperar.
@@ -126,27 +150,10 @@ export async function buscarLugares(destino: Destino, idioma: Idioma, deps = DO_
   let achados = await achar(destino, 15, fora, deps)
   if (achados.length < POUCOS) achados = await achar(destino, 50, fora, deps)
   if (achados.length === 0) return []
-
-  const textos = new Map<string, string>()
-  for (const campo of await consultar(consultaDeTextos(achados.map((a) => a.id), idioma), deps)) {
-    const id = campo('lugar').split('/').pop()
-    const qual = campo('campo')
-    const valor = limpar(campo('valor'))
-    if (valor) textos.set([id, qual, ...(qual === 'nome' || qual === 'descricao' ? [campo('lingua')] : [])].join(' '), valor)
-  }
-  const primeiro = (id: string, campo: string, ls: string[]) => ls.map((l) => textos.get(`${id} ${campo} ${l}`)).find(Boolean)
-
+  const textos = await lerTextos(achados.map((a) => a.id), idioma, deps)
   return achados.flatMap((a) => {
-    const nome = primeiro(a.id, 'nome', linguas(idioma)) ?? textos.get(`${a.id} original`)
-    if (!nome) return []
-    const nomePt = primeiro(a.id, 'nome', ['pt-br', 'pt'])
-    const descricao = primeiro(a.id, 'descricao', linguas(idioma).slice(0, idioma === 'pt' ? 2 : 1))
-    const artigo = textos.get(`${a.id} artigo`)
-    return [{
-      ...a, origem: 'wikidata' as const, nome, ...(nomePt && { nomePt }), ...PERFIL[a.tipo],
-      ...(descricao && { descricao: maiuscula(descricao) }),
-      ...(artigo?.startsWith(`https://${idioma}.wikipedia.org/wiki/`) && { paginaTexto: artigo }),
-    }]
+    const { nome, ...resto } = textos(a.id)
+    return nome ? [{ ...a, origem: 'wikidata' as const, nome, ...PERFIL[a.tipo], ...resto }] : []
   })
 }
 
@@ -187,15 +194,24 @@ async function paginas(servidor: string, titulos: string[], porLote: number, par
 const tituloDe = (endereco: string) => decodeURIComponent(endereco.slice(endereco.indexOf('/wiki/') + 6)).replaceAll('_', ' ')
 const textoDe = (x: unknown) => (typeof x === 'string' ? semHtml(x) : '') || undefined
 
+/** Troca a descrição curta pelo resumo da Wikipédia, onde houver artigo. Nunca falha. */
+export async function resumir(lugares: Lugar[], idioma: Idioma, deps = DO_NAVEGADOR): Promise<Lugar[]> {
+  const resumos = await paginas(`${idioma}.wikipedia.org`, lugares.flatMap((l) => (l.paginaTexto ? [tituloDe(l.paginaTexto)] : [])), 20,
+    { prop: 'extracts', exintro: '1', explaintext: '1', exsentences: '2', exlimit: '20', redirects: '1' }, deps)
+  return lugares.map((l) => {
+    const resumo = l.paginaTexto ? textoDe(resumos.get(tituloDe(l.paginaTexto))?.extract) : undefined
+    return resumo ? { ...l, descricao: resumo } : l
+  })
+}
+
 /** Acrescenta resumo da Wikipédia e autor e licença das fotos. Nunca falha: devolve o que conseguiu. */
 export async function completarLugares(lugares: Lugar[], idioma: Idioma, deps = DO_NAVEGADOR): Promise<Lugar[]> {
   const faltam = lugares.filter((l) => l.fotos.some((f) => !f.licenca))
   if (faltam.length === 0) return lugares
-  const [creditos, resumos] = await Promise.all([
+  const [creditos, resumidos] = await Promise.all([
     paginas('commons.wikimedia.org', [...new Set(faltam.flatMap((l) => l.fotos.map((f) => tituloDe(f.pagina))))], 50,
       { prop: 'imageinfo', iiprop: 'extmetadata', iiextmetadatafilter: 'Artist|LicenseShortName|LicenseUrl' }, deps),
-    paginas(`${idioma}.wikipedia.org`, faltam.flatMap((l) => (l.paginaTexto ? [tituloDe(l.paginaTexto)] : [])), 20,
-      { prop: 'extracts', exintro: '1', explaintext: '1', exsentences: '2', exlimit: '20', redirects: '1' }, deps),
+    resumir(faltam, idioma, deps),
   ])
   const completar = (f: Foto): Foto => {
     const dados = creditos.get(tituloDe(f.pagina))?.imageinfo?.[0]?.extmetadata
@@ -205,10 +221,6 @@ export async function completarLugares(lugares: Lugar[], idioma: Idioma, deps = 
     const nova = { ...f, ...(autor && { autor }), ...(licenca && { licenca }), ...(licencaUrl && { licencaUrl }) }
     return fotoSegura(nova) ? nova : f
   }
-  const alvo = new Set(faltam.map((l) => l.id))
-  return lugares.map((l) => {
-    if (!alvo.has(l.id)) return l
-    const resumo = l.paginaTexto ? textoDe(resumos.get(tituloDe(l.paginaTexto))?.extract) : undefined
-    return { ...l, ...(resumo && { descricao: resumo }), fotos: l.fotos.map(completar) }
-  })
+  const prontos = new Map(resumidos.map((l) => [l.id, { ...l, fotos: l.fotos.map(completar) }]))
+  return lugares.map((l) => prontos.get(l.id) ?? l)
 }

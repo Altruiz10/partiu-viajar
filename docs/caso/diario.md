@@ -233,3 +233,18 @@ npm run test:e2e
   nossos, e não vai para o celular da pessoa. A versão que o corrige ainda não existe.
 - **Não conferido:** celular de verdade e leitor de tela. Sem internet, fotos de cidades fora do catálogo aparecem como cartão ilustrado, e o mapa vira desenho.
 - Telas em `docs/caso/historia-3/`.
+
+## História 4: três idiomas (2027-01-02)
+```text
+npm run check
+npm run test:e2e
+```
+- Feito: tarefas T053 a T058. Os testes entraram em envio próprio, falhando, antes do código.
+- A troca muda textos, datas, horas e números na hora. Os lugares das viagens salvas são buscados de novo no outro idioma, e só os textos deles mudam: votos, ordem,
+  roteiro e anotações ficam iguais. Sem rede, o app avisa, mantém o idioma anterior nos lugares e tenta de novo quando a rede volta.
+- **Tropeço 25:** três testes novos estavam errados, e não o app. Um confundia a Wikipédia com uma consulta à Wikidata que cita o endereço dela; outro esperava "09:00", e
+  o formato do português é "9:00"; no terceiro, a barra de abas cobria metade de um botão e o verificador o via pequeno demais.
+- **Decisão:** ao trocar de idioma, país e estado já tocados na tela inicial são esquecidos. As listas mudam de ordem em cada idioma, e guardar a posição levaria à
+  cidade errada.
+- **Não conferido:** revisão dos textos em espanhol por uma pessoa que fale o idioma; leitor de tela com as três vozes.
+- Telas em `docs/caso/historia-4/`.

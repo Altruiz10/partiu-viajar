@@ -4,6 +4,7 @@ import type { Destino, Viagem } from '../dominio/tipos'
 import { useTextos } from './contexto'
 import { Capa } from './Foto'
 import { Marca } from './Icone'
+import { BotoesDeIdioma } from './Idioma'
 import type { Escolha } from './Lista'
 import type { Passo } from './navegacao'
 import { Viagens } from './Viagens'
@@ -32,7 +33,7 @@ export function Inicio({ escolha, atual, viagens, aoAbrirViagem, aoExcluir, aoAb
   return (
     <div className="inicio">
       <section className="chamada">
-        <p className="nome"><Marca /> {t.app}</p>
+        <div className="topo"><p className="nome"><Marca /> {t.app}</p><BotoesDeIdioma /></div>
         <h1 tabIndex={-1}>{t.inicio.chamada}</h1>
         {campos.map((c) => (
           <button key={c.passo} type="button" className="campo" disabled={!c.livre} aria-haspopup="dialog" onClick={() => aoAbrirLista(c.passo)}>

@@ -160,10 +160,10 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Implementation for User Story 4
 
-- [ ] T055 [P] [US4] Implementar a escolha e a memória do idioma em `src/servicos/idioma.ts` (FR-028)
-- [ ] T056 [P] [US4] Implementar a tradução dos lugares salvos em `src/servicos/traducao.ts`, com aviso quando faltar rede (FR-030); regras em data-model.md: `Viagem.idiomaLugares`, `Viagem.nota`, `Viagem.tarefas`
-- [ ] T057 [US4] Criar os botões EN, PT e ES em `src/telas/Idioma.tsx`, na tela inicial e nos ajustes da viagem (FR-028)
-- [ ] T058 [US4] Guardar as mesmas telas nos três idiomas e os tropeços em `docs/caso/historia-4/`
+- [X] T055 [P] [US4] Implementar a escolha e a memória do idioma em `src/servicos/idioma.ts` (FR-028)
+- [X] T056 [P] [US4] Implementar a tradução dos lugares salvos em `src/servicos/traducao.ts`, com aviso quando faltar rede (FR-030); regras em data-model.md: `Viagem.idiomaLugares`, `Viagem.nota`, `Viagem.tarefas`
+- [X] T057 [US4] Criar os botões EN, PT e ES em `src/telas/Idioma.tsx`, na tela inicial e nos ajustes da viagem (FR-028)
+- [X] T058 [US4] Guardar as mesmas telas nos três idiomas e os tropeços em `docs/caso/historia-4/`
 
 **Checkpoint**: app completo em três idiomas. Entrega ao Ruiz
 
