@@ -5,7 +5,7 @@ import { CATEGORIAS, IDIOMAS, TIPOS_DE_LUGAR } from '../../src/dominio/tipos'
 
 /** Lista "caminho → texto"; função vira o resultado dela com valores de exemplo. */
 function folhas(valor: unknown, caminho = ''): [string, unknown][] {
-  if (typeof valor === 'function') return [[caminho, (valor as (...a: unknown[]) => unknown)(2, 3)]]
+  if (typeof valor === 'function') return [[caminho, (valor as (...a: unknown[]) => unknown)(2, 3, 4)]]
   if (valor && typeof valor === 'object') return Object.entries(valor).flatMap(([k, v]) => folhas(v, `${caminho}.${k}`))
   return [[caminho, valor]]
 }

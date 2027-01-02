@@ -1,23 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test } from '@playwright/test'
+import { aba, gerar, votarNoRio } from '../apoio/passos'
 import { simularServicos } from '../apoio/servicos'
-
-const aba = (page: Page, nome: string) => page.getByRole('navigation', { name: 'Main sections' }).getByRole('button', { name: nome })
-
-async function votarNoRio(page: Page, quantos: number) {
-  await page.goto('/')
-  await page.getByRole('button', { name: /^Rio de Janeiro/ }).click()
-  await expect(page.getByTestId('cartao')).toBeVisible()
-  for (let i = 0; i < quantos; i++) {
-    await page.getByRole('button', { name: 'Want to go', exact: true }).click()
-    if (i === 0) await page.getByRole('button', { name: 'Keep swiping' }).click()
-  }
-}
-async function gerar(page: Page) {
-  await aba(page, 'Itinerary').click()
-  await page.getByRole('button', { name: 'Create itinerary' }).click()
-  await expect(page.getByRole('heading', { name: 'Your 3 days in Rio de Janeiro' })).toBeVisible()
-}
 
 test('SC-002: da tela inicial ao roteiro com 5 votos', async ({ page }) => {
   const barrados = await simularServicos(page)

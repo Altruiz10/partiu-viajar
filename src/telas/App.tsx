@@ -1,9 +1,9 @@
 import { Heart, House, Layers, Route, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { lugaresDoCatalogo, repetidosDoCatalogo } from '../dados/catalogo'
+import { mudarPlano } from '../dominio/ajustes'
 import { baralho, desfazerUltimo, desfazerVoto, matches, votar } from '../dominio/baralho'
 import { dataLocal } from '../dominio/datas'
-import { gerarRoteiro } from '../dominio/roteiro'
 import type { Destino, Lugar, Viagem, Voto } from '../dominio/tipos'
 import { novaViagem } from '../dominio/viagem'
 import { criarArmazenamento } from '../servicos/armazenamento'
@@ -12,6 +12,7 @@ import { useTextos } from './contexto'
 import { Deslizar, type Busca } from './Deslizar'
 import { Detalhes } from './Detalhes'
 import { DeuMatch } from './DeuMatch'
+import { EditarViagem } from './EditarViagem'
 import { Inicio } from './Inicio'
 import { Lista, type Escolha } from './Lista'
 import { Matches } from './Matches'
@@ -40,7 +41,12 @@ function useViagens(aoNaoGuardar: () => void) {
     const v = agora.current.find((x) => x.id === id)
     if (v) guardar(f(v))
   }, [guardar])
-  return { viagens, guardar, mudar }
+  const excluir = useCallback((id: string) => {
+    armazenamento.excluir(id)
+    agora.current = armazenamento.ler().viagens
+    setViagens(agora.current)
+  }, [])
+  return { viagens, guardar, mudar, excluir }
 }
 
 export function App() {
@@ -49,7 +55,7 @@ export function App() {
   const [escolha, setEscolha] = useState<Escolha>({})
   const [aviso, setAviso] = useState<Aviso | undefined>(() => (guardado.descartadas > 0 ? { texto: t.avisos.descartadas(guardado.descartadas) } : undefined))
   const avisarSemGuardar = useCallback(() => setAviso({ texto: t.avisos.semGuardar }), [t])
-  const { viagens, guardar, mudar } = useViagens(avisarSemGuardar)
+  const { viagens, guardar, mudar, excluir } = useViagens(avisarSemGuardar)
   const [buscas, setBuscas] = useState<Record<string, Busca>>({})
   const emCurso = useRef(new Set<string>())
   const principal = useRef<HTMLElement>(null)
@@ -136,7 +142,23 @@ export function App() {
     })
   }
 
-  const lugarDoPainel = painel && painel.tipo !== 'lista' ? todos.find((l) => l.id === painel.lugarId) : undefined
+  const lugarDoPainel = painel && 'lugarId' in painel ? todos.find((l) => l.id === painel.lugarId) : undefined
+  const excluirViagem = (v: Viagem) => {
+    const aberta = viagens[0]!
+    excluir(v.id)
+    setAviso({
+      texto: t.viagem.excluida(v.destino.nome),
+      desfazer: () => {
+        setAviso(undefined)
+        guardar(v)
+        if (aberta.id !== v.id) guardar(aberta) // A que estava aberta continua sendo a primeira.
+      },
+    })
+  }
+  const abrirViagem = (v: Viagem) => {
+    guardar(v)
+    navegar(v.roteiro ? 'roteiro' : 'deslizar')
+  }
   const detalhar = (l: Lugar) => ir({ ...local, painel: { tipo: 'detalhes', lugarId: l.id } })
   const abas = [
     { tela: 'inicio', nome: t.abas.inicio, Icone: House },
@@ -152,6 +174,9 @@ export function App() {
           <Inicio
             escolha={escolha}
             atual={viagem}
+            viagens={viagens}
+            aoAbrirViagem={abrirViagem}
+            aoExcluir={excluirViagem}
             aoAbrirLista={(passo) => ir({ tela: 'inicio', painel: { tipo: 'lista', passo } })}
             aoPartir={partir}
             aoContinuar={() => navegar('deslizar')}
@@ -173,6 +198,7 @@ export function App() {
             aoVerMatches={() => navegar('matches')}
             aoPlanejar={() => navegar('roteiro')}
             aoTrocarCidade={() => navegar('inicio')}
+            aoEditar={() => ir({ ...local, painel: { tipo: 'editar' } })}
           />
         )}
         {tela === 'matches' && (
@@ -187,12 +213,16 @@ export function App() {
         )}
         {tela === 'roteiro' && viagem && (
           <TelaRoteiro
+            key={viagem.id}
             viagem={viagem}
+            doCatalogo={doCatalogo}
             lugares={todos}
             quantosMatches={escolhidos.length}
-            dia={local.dia}
-            aoCriar={() => mudar(viagem.id, (v) => ({ ...v, roteiro: gerarRoteiro(v, doCatalogo, v.lugares) }))}
-            aoAbrirDia={(dia) => ir({ tela: 'roteiro', ...(dia !== undefined && { dia }) })}
+            local={local}
+            ir={ir}
+            voltar={voltar}
+            aoMudar={(f) => mudar(viagem.id, f)}
+            avisar={(texto, desfazer) => setAviso({ texto, ...(desfazer && { desfazer: () => { setAviso(undefined); desfazer() } }) })}
             aoAbrir={detalhar}
             aoDeslizar={() => navegar('deslizar')}
           />
@@ -223,6 +253,13 @@ export function App() {
           lugar={lugarDoPainel}
           destino={viagem.destino}
           aoVotar={viagem.votos.some((x) => x.lugarId === lugarDoPainel.id) ? undefined : (valor) => darVoto(lugarDoPainel, valor, true)}
+          aoFechar={voltar}
+        />
+      )}
+      {painel?.tipo === 'editar' && viagem && (
+        <EditarViagem
+          viagem={viagem}
+          aoSalvar={(plano) => { mudar(viagem.id, (v) => mudarPlano(v, plano, doCatalogo, v.lugares)); voltar() }}
           aoFechar={voltar}
         />
       )}

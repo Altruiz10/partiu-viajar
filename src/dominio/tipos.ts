@@ -79,6 +79,10 @@ export interface Dia {
 
 export interface Roteiro {
   dias: Dia[]
+  /** Sugestões que perderam o lugar quando a viagem encurtou. Os matches de fora não são guardados: são calculados. */
+  sobras?: Parada[]
+  /** A pessoa mexeu à mão: refazer pede confirmação. */
+  ajustado?: boolean
 }
 
 export interface Viagem {

@@ -1,5 +1,5 @@
-import { ChevronRight, CircleAlert, RefreshCw } from 'lucide-react'
-import { useMemo } from 'react'
+import { ChevronRight, CircleAlert, Copy, RefreshCw } from 'lucide-react'
+import { useMemo, type ReactNode } from 'react'
 import { deslocamento } from '../dominio/distancia'
 import { CATEGORIAS, type Data, type Lugar } from '../dominio/tipos'
 import { dataCurta, distancia } from '../idiomas/formatos'
@@ -10,13 +10,17 @@ import { corDoDia, Mapa } from './Mapa'
 interface Props {
   dias: Lugar[][]
   datas: Data[]
+  /** Nome do feriado, por data. */
+  feriados: Map<Data, string>
   fora: Lugar[]
   aoAbrirDia: (dia: number) => void
   aoAbrir: (lugar: Lugar) => void
+  aoCopiar: () => void
   aoRefazer: () => void
+  children: ReactNode
 }
 
-export function VisaoGeral({ dias, datas, fora, aoAbrirDia, aoAbrir, aoRefazer }: Props) {
+export function VisaoGeral({ dias, datas, feriados, fora, aoAbrirDia, aoAbrir, aoCopiar, aoRefazer, children }: Props) {
   const { idioma, t } = useTextos()
   const trajetos = useMemo(() => dias.map((ls, i) => ({ cor: corDoDia(i), pontos: ls.map((l) => ({ lat: l.lat, lng: l.lng, rotulo: String(i + 1) })) })), [dias])
   const todos = dias.flat()
@@ -39,7 +43,7 @@ export function VisaoGeral({ dias, datas, fora, aoAbrirDia, aoAbrir, aoRefazer }
             <button type="button" onClick={() => aoAbrirDia(i)}>
               <b style={{ background: corDoDia(i) }} aria-hidden="true">{i + 1}</b>
               <span>
-                <strong>{t.roteiro.dia(i + 1)}</strong> <small>{dataCurta(datas[i]!, idioma)}</small>
+                <strong>{t.roteiro.dia(i + 1)}</strong> <small>{dataCurta(datas[i]!, idioma)}</small>{feriados.has(datas[i]!) && <em>{feriados.get(datas[i]!)}</em>}
                 <span>{ls.map((l) => l.nome).join(' · ') || t.roteiro.diaVazio}</span>
               </span>
               <ChevronRight aria-hidden="true" />
@@ -59,6 +63,8 @@ export function VisaoGeral({ dias, datas, fora, aoAbrirDia, aoAbrir, aoRefazer }
           </ul>
         </section>
       )}
+      <button type="button" className="botao neutro" onClick={aoCopiar}><Copy aria-hidden="true" size={18} /> {t.ajustes.copiar}</button>
+      {children}
       <button type="button" className="botao neutro" onClick={aoRefazer}><RefreshCw aria-hidden="true" size={18} /> {t.roteiro.refazer}</button>
     </>
   )

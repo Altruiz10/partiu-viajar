@@ -24,3 +24,9 @@ export const dataCurta = (d: Data, idioma: Idioma) =>
 /** Hora do dia a partir de minutos desde a meia-noite. */
 export const hora = (minutos: number, idioma: Idioma) =>
   new Intl.DateTimeFormat(LOCAL[idioma], { hour: 'numeric', minute: '2-digit', timeZone: 'UTC' }).format(new Date(minutos * 60_000)).replace(/\u202f/g, ' ')
+
+/** Nome do mês, com a primeira letra maiúscula. */
+export function nomeDoMes(mes: number, idioma: Idioma): string {
+  const nome = new Intl.DateTimeFormat(LOCAL[idioma], { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2027, mes - 1, 1)))
+  return nome[0]!.toLocaleUpperCase(LOCAL[idioma]) + nome.slice(1)
+}

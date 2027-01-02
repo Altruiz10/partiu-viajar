@@ -1,4 +1,4 @@
-import { Compass, Heart, Info, MapPinOff, PartyPopper, Undo2, WifiOff, X } from 'lucide-react'
+import { Compass, Heart, Info, MapPinOff, PartyPopper, SlidersHorizontal, Undo2, WifiOff, X } from 'lucide-react'
 import { useEffect, useState, type ReactNode } from 'react'
 import type { Lugar, Viagem, Voto } from '../dominio/tipos'
 import { Cartao } from './Cartao'
@@ -22,6 +22,7 @@ interface Props {
   aoVerMatches: () => void
   aoPlanejar: () => void
   aoTrocarCidade: () => void
+  aoEditar: () => void
 }
 
 function Recado({ icone, titulo, texto, children }: { icone: ReactNode; titulo: string; texto: string; children: ReactNode }) {
@@ -81,7 +82,10 @@ export function Deslizar(p: Props) {
 
   return (
     <div className="deslizar">
-      <h1 tabIndex={-1}>{t.deslizar.titulo(cidade)}</h1>
+      <div className="topo">
+        <h1 tabIndex={-1}>{t.deslizar.titulo(cidade)}</h1>
+        <button type="button" className="redondo" aria-label={t.viagem.editar} aria-haspopup="dialog" onClick={p.aoEditar}><SlidersHorizontal aria-hidden="true" size={20} /></button>
+      </div>
       <p className="so-leitor">{t.deslizar.teclas}</p>
       <p className="so-leitor" aria-live="polite">{topo && t.deslizar.agora(topo.nome)}</p>
       <div className="pilha">

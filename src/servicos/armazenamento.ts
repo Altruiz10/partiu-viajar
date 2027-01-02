@@ -2,7 +2,7 @@ import { dataValida } from '../dominio/datas'
 import { fotoSegura } from '../dominio/fotos'
 import {
   CATEGORIAS, COMPANHIAS, IDIOMAS, ORCAMENTOS, TIPOS_DE_LUGAR,
-  type Destino, type Foto, type Lugar, type Roteiro, type Viagem, type Voto,
+  type Destino, type Foto, type Lugar, type Parada, type Roteiro, type Viagem, type Voto,
 } from '../dominio/tipos'
 
 // Contrato: specs/001-planejar-viagem/contracts/armazenamento.md
@@ -36,9 +36,11 @@ const destino = (x: unknown): x is Destino =>
 
 const voto = (x: unknown): x is Voto => objeto(x) && texto(x.lugarId) && um(['quero', 'passo'], x.valor)
 
+const parada = (x: unknown): x is Parada => objeto(x) && texto(x.lugarId) && um(['match', 'sugestao'], x.origem)
+
 const roteiro = (x: unknown): x is Roteiro =>
-  objeto(x) && Array.isArray(x.dias) && x.dias.every((d) =>
-    objeto(d) && Array.isArray(d.paradas) && d.paradas.every((p) => objeto(p) && texto(p.lugarId) && um(['match', 'sugestao'], p.origem)))
+  objeto(x) && Array.isArray(x.dias) && x.dias.every((d) => objeto(d) && lista(d.paradas, parada)) &&
+  (x.sobras === undefined || lista(x.sobras, parada)) && (x.ajustado === undefined || typeof x.ajustado === 'boolean')
 
 const tarefa = (x: unknown): x is Viagem['tarefas'][number] => objeto(x) && typeof x.texto === 'string' && typeof x.feita === 'boolean'
 
