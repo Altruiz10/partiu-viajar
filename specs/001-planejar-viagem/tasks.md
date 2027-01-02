@@ -134,14 +134,14 @@ description: "Lista de tarefas do Partiu Viajar"
 
 ### Implementation for User Story 3
 
-- [ ] T045 [P] [US3] Implementar os ajustes do roteiro em `src/dominio/ajustes.ts` (FR-021, FR-022, FR-023); regras em data-model.md: `Roteiro.dias`
-- [ ] T046 [P] [US3] Implementar feriados, luz do dia e clima típico em `src/dominio/contexto.ts` e `src/dados/clima.ts` (FR-024)
-- [ ] T047 [P] [US3] Criar o editor de datas e preferências em `src/telas/EditarViagem.tsx` (FR-020); regras em data-model.md: `Viagem.inicio`, `Viagem.dias`, `Viagem.companhia`, `Viagem.interesses`, `Viagem.orcamento`
-- [ ] T048 [P] [US3] Criar o modo de edição do dia em `src/telas/EditarDia.tsx`, com botões para subir, descer, mover, remover e adicionar (FR-021, FR-022)
-- [ ] T049 [US3] Criar nota e lista de tarefas em `src/telas/Anotacoes.tsx`, e juntar feriados, clima e luz do dia a `src/telas/VisaoGeral.tsx` (FR-024); regras em data-model.md: `Viagem.nota`, `Viagem.tarefas`
-- [ ] T050 [US3] Criar a lista de viagens em `src/telas/Viagens.tsx`, com excluir e desfazer, e a cópia do roteiro em texto em `src/dominio/textoDoRoteiro.ts` (FR-025, FR-026)
-- [ ] T051 [US3] Configurar o uso sem internet em `vite.config.ts`: app, fontes, textos e listas já abertas ficam guardados; blocos do mapa, não (FR-038)
-- [ ] T052 [US3] Guardar telas e tropeços em `docs/caso/historia-3/`
+- [X] T045 [P] [US3] Implementar os ajustes do roteiro em `src/dominio/ajustes.ts` (FR-021, FR-022, FR-023); regras em data-model.md: `Roteiro.dias`
+- [X] T046 [P] [US3] Implementar feriados, luz do dia e clima típico em `src/dominio/contexto.ts` e `src/dados/clima.ts` (FR-024)
+- [X] T047 [P] [US3] Criar o editor de datas e preferências em `src/telas/EditarViagem.tsx` (FR-020); regras em data-model.md: `Viagem.inicio`, `Viagem.dias`, `Viagem.companhia`, `Viagem.interesses`, `Viagem.orcamento`
+- [X] T048 [P] [US3] Criar o modo de edição do dia em `src/telas/EditarDia.tsx`, com botões para subir, descer, mover, remover e adicionar (FR-021, FR-022)
+- [X] T049 [US3] Criar nota e lista de tarefas em `src/telas/Anotacoes.tsx`, e juntar feriados, clima e luz do dia a `src/telas/VisaoGeral.tsx` (FR-024); regras em data-model.md: `Viagem.nota`, `Viagem.tarefas`
+- [X] T050 [US3] Criar a lista de viagens em `src/telas/Viagens.tsx`, com excluir e desfazer, e a cópia do roteiro em texto em `src/dominio/textoDoRoteiro.ts` (FR-025, FR-026)
+- [X] T051 [US3] Configurar o uso sem internet em `vite.config.ts`: app, fontes, textos e listas já abertas ficam guardados; blocos do mapa, não (FR-038)
+- [X] T052 [US3] Guardar telas e tropeços em `docs/caso/historia-3/`
 
 **Checkpoint**: viagem ajustável e guardada. Entrega ao Ruiz
 

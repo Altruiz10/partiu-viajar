@@ -208,3 +208,28 @@ npm run test:e2e
 ## Aprovação da história 2 (2027-01-02, 02:43)
 - O Ruiz aprovou a história 2. Em seguida, no chat do projeto, aprovou também as próximas: "Aprova as seguintes também". As histórias 3 a 6 seguem sem
   parar entre uma e outra, cada uma com telas e pedido de junção próprios. A publicação do app continua dependendo da revisão do Ruiz.
+
+## História 3: ajustar e guardar a viagem (2027-01-02)
+```text
+npm install -D vite-plugin-pwa
+npm run check
+npm run test:e2e
+```
+- Feito: tarefas T041 a T052. Os testes entraram em envio próprio, falhando, antes do código.
+- **Feriados:** a regra de cada país foi conferida com o calendário de 2027: portaria federal (Brasil), service-public.fr (França) e um tribunal federal (Estados
+  Unidos, porque a página do órgão oficial só ia até 2020). Nos Estados Unidos o app mostra a data do feriado, e não a da folga.
+- **Clima:** médias do INMET, da Météo-France e da NOAA, lidas nas tabelas da Wikipédia, porque os sites do INMET e da OMM não abrem neste servidor. Só São Paulo, em
+  janeiro, foi conferida direto em uma página do INMET, e bateu. As médias do Rio são de 1981 a 2010; as outras, de 1991 a 2020.
+- **Luz do dia:** calculada pela latitude e pela data, sem fonte externa. Paris deu cerca de 16 h 10 em junho, como esperado.
+- **Tropeço 19:** o teste com viagens sorteadas achou um lugar que sumia: recusado no baralho, posto à mão no roteiro e perdido ao encurtar a viagem. Corrigido.
+- **Tropeço 20:** "Otimizar" pode encurtar o caminho e aumentar o tempo, quando troca um trecho de carro por dois a pé. O FR-022 não dizia qual medida vale. Ficou: a
+  distância, que é o total mostrado na tela. O teste, que exigia as duas, mudou junto.
+- **Tropeço 21:** a primeira conta da luz do dia errava perto dos equinócios. Trocada por um modelo que considera a órbita da Terra.
+- **Tropeço 22:** o aviso com "Desfazer" cobria o botão "Done", sem jeito de rolar a tela. Um teste no navegador ficou preso e mostrou isso.
+- **Tropeço 23:** dois testes de uso sem internet falharam por erro deles: recarregar a mesma aba volta à tela em que a pessoa estava. Passaram a abrir uma aba nova.
+- **Tropeço 24:** as telas mostraram um roteiro sem fotos quando a internet caía logo após a primeira visita. O app passou a guardar as fotos do roteiro.
+- **Modelo de dados:** o roteiro ganhou dois campos, `sobras` e `ajustado`, para o FR-023 e para a confirmação antes de refazer.
+- **Aviso de segurança aceito:** a ferramenta do uso sem internet depende de um pacote com falha moderada (`glob`). Ele só roda na montagem do site, com nomes de arquivos
+  nossos, e não vai para o celular da pessoa. A versão que o corrige ainda não existe.
+- **Não conferido:** celular de verdade e leitor de tela. Sem internet, fotos de cidades fora do catálogo aparecem como cartão ilustrado, e o mapa vira desenho.
+- Telas em `docs/caso/historia-3/`.

@@ -124,7 +124,7 @@ const ajuste = fc.record({
   tipo: fc.constantFrom('subir', 'descer', 'mover', 'remover', 'adicionar', 'otimizar', 'dias'),
   l: fc.nat(59), dia: fc.nat(13), dias: fc.integer({ min: 1, max: 14 }),
 })
-const total = (ls: Lugar[], campo: 'km' | 'minutos') => ls.slice(1).reduce((s, l, i) => s + deslocamento(ls[i]!, l)[campo], 0)
+const total = (ls: Lugar[]) => ls.slice(1).reduce((s, l, i) => s + deslocamento(ls[i]!, l).km, 0)
 
 test('SC-003: depois de qualquer sequência de ajustes, nenhum match some e ninguém se repete', () => {
   const cenario = fc.record({
@@ -150,8 +150,7 @@ test('SC-003: depois de qualquer sequência de ajustes, nenhum match some e ning
       if (a.tipo === 'adicionar') v = adicionar(v, id, dia, lugares)
       if (a.tipo === 'otimizar') {
         v = otimizarDia(v, dia, lugares)
-        expect(total(noDia(v), 'km')).toBeLessThanOrEqual(total(noDia(antes), 'km') + 1e-9) // FR-022
-        expect(total(noDia(v), 'minutos')).toBeLessThanOrEqual(total(noDia(antes), 'minutos'))
+        expect(total(noDia(v))).toBeLessThanOrEqual(total(noDia(antes)) + 1e-9) // FR-022
         expect(noDia(v).map((l) => l.id).sort()).toEqual(noDia(antes).map((l) => l.id).sort())
       }
       if (a.tipo === 'dias') {

@@ -130,6 +130,8 @@ for (const tema of ['light', 'dark'] as const) {
   test(`FR-041: telas de ajuste sem falha automática de acessibilidade, tema ${tema}`, async ({ page }) => {
     await page.emulateMedia({ colorScheme: tema, reducedMotion: 'reduce' })
     const conferir = async (onde: string) => {
+      // No fim da página, para a barra de abas não cobrir metade de um botão e falsear o tamanho dele.
+      await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
       const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze()
       expect(violations.map((v) => `${onde}: ${v.id} ${v.nodes[0]?.target}`)).toEqual([])
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), onde).toBe(true)

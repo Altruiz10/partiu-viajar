@@ -3,10 +3,13 @@ import { useCallback, useSyncExternalStore } from 'react'
 export type Tela = 'inicio' | 'deslizar' | 'matches' | 'roteiro'
 export type Passo = 'pais' | 'estado' | 'cidade'
 export type Painel = { tipo: 'lista'; passo: Passo } | { tipo: 'detalhes'; lugarId: string } | { tipo: 'match'; lugarId: string }
+  | { tipo: 'editar' } | { tipo: 'refazer' } | { tipo: 'adicionar' } | { tipo: 'mover'; lugarId: string }
 export interface Local {
   tela: Tela
   /** Dia aberto no roteiro, a partir de 0; ausente na visão geral. */
   dia?: number
+  /** O dia está aberto para mudar as paradas. */
+  editando?: boolean
   painel?: Painel
 }
 const INICIO: Local = { tela: 'inicio' }

@@ -49,6 +49,8 @@ Tudo vive no aparelho. Datas são locais, no formato `AAAA-MM-DD`, sem hora nem 
 - `dias`: lista de Dia; cada Dia tem `paradas`, em ordem.
 - **Parada**: `lugarId` e `origem` (`match` ou `sugestao`). Horários não são guardados: são recalculados a partir da ordem.
 - "Ficaram de fora" não é guardado: são os matches que não estão em nenhum dia. Assim, a lista nunca fica errada (FR-011).
+- `sobras` (pode faltar): sugestões que perderam o lugar quando a viagem encurtou. Aparecem em "Ficaram de fora" depois dos matches (FR-023).
+- `ajustado` (pode faltar): a pessoa mexeu à mão. Refazer o roteiro pede confirmação.
 
 ## Mudanças de estado
 

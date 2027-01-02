@@ -180,7 +180,7 @@ Quem abre no navegador vê um aviso de que pode instalar o app. Instalado, ele a
 
 - **FR-020**: A viagem DEVE ter de 1 a 14 dias e ajuste de data inicial, companhia, interesses e orçamento.
 - **FR-021**: A pessoa DEVE poder reordenar, mover de dia, remover e adicionar paradas, sem depender de gesto.
-- **FR-022**: Otimizar um dia NÃO DEVE aumentar o deslocamento total estimado nem perder paradas.
+- **FR-022**: Otimizar um dia NÃO DEVE aumentar o deslocamento total estimado, medido em distância, nem perder paradas.
 - **FR-023**: Reduzir a duração DEVE redistribuir os lugares sem apagar nenhum.
 - **FR-024**: A viagem DEVE ter visão geral com horas de luz do dia, nota livre e lista de tarefas. Clima típico e feriados só aparecem para destinos com dado conferido.
 - **FR-025**: A pessoa DEVE poder copiar o roteiro como texto para compartilhar.

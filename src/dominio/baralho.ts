@@ -1,4 +1,4 @@
-import type { Lugar, Orcamento, Viagem, Voto } from './tipos'
+import type { Lugar, Orcamento, Roteiro, Viagem, Voto } from './tipos'
 
 const TETO: Record<Orcamento, number> = { economico: 1, padrao: 2, semLimite: 3 }
 
@@ -36,15 +36,20 @@ export function baralho(v: Viagem, doCatalogo: Lugar[], encontrados: Lugar[]): L
   return intercalar([doCatalogo, encontrados].map((g) => g.filter(combina(v)))).filter((l) => !votados.has(l.id))
 }
 
+/** Dizer "passo" a uma sugestão que tinha ficado de fora também a tira de lá. */
+const semSobra = (r: Roteiro, lugarId: string): Roteiro => (r.sobras ? { ...r, sobras: r.sobras.filter((p) => p.lugarId !== lugarId) } : r)
+
 export const votar = (v: Viagem, lugarId: string, valor: Voto['valor']): Viagem => ({
-  ...v, votos: [...v.votos.filter((x) => x.lugarId !== lugarId), { lugarId, valor }],
+  ...v,
+  votos: [...v.votos.filter((x) => x.lugarId !== lugarId), { lugarId, valor }],
+  roteiro: v.roteiro && valor === 'passo' ? semSobra(v.roteiro, lugarId) : v.roteiro,
 })
 
 /** Tira o voto e, se o lugar entrou no roteiro como match, a parada dele. Sugestão continua sugestão. */
 export const desfazerVoto = (v: Viagem, lugarId: string): Viagem => ({
   ...v,
   votos: v.votos.filter((x) => x.lugarId !== lugarId),
-  roteiro: v.roteiro && { dias: v.roteiro.dias.map((d) => ({ paradas: d.paradas.filter((p) => p.lugarId !== lugarId || p.origem !== 'match') })) },
+  roteiro: v.roteiro && { ...v.roteiro, dias: v.roteiro.dias.map((d) => ({ paradas: d.paradas.filter((p) => p.lugarId !== lugarId || p.origem !== 'match') })) },
 })
 
 export function desfazerUltimo(v: Viagem): Viagem {
